@@ -6,19 +6,19 @@ pfff, is mainly an OCaml API to write static analysis, dynamic analysis, code vi
 
 pfff is also made of few tools:
 
-* pfff, which allows to test the different parsers on a single file
-* pfff_db_light, which does some global analysis on a set of source files and
-   store the data in a marshalled form in a file somewhere (e.g. /tmp/light_db)
-* pfff_db, which does language specific global analysis on a set
+* `pfff`, which allows to test the different parsers on a single file
+* `pfff_db_light`, which does some global analysis on a set of source files and
+   store the data in a marshalled form in a file somewhere (e.g. `/tmp/light_db`)
+* `pfff_db`, which does language specific global analysis on a set
    of source files and store the data in a database somewhere 
-   (e.g. /tmp/pfff_db)
-* pfff_visual, which is a gtk and cairo based source code 
+   (e.g. `/tmp/pfff_db`)
+* `pfff_visual`, which is a gtk and cairo based source code 
    visualizer/navigator/searcher leveraging
-   the information computed previously by pfff_db_light and pfff_db
-* sgrep, a syntactical grep
-* spatch, a syntacitcal patch
-* scheck, a bug finder
-* pfff_tags, an Emacs tag generator
+   the information computed previously by `pfff_db_light` and `pfff_db`
+* `sgrep`, a syntactical grep
+* `spatch`, a syntacitcal patch
+* `scheck`, a bug finder
+* `pfff_tags`, an Emacs tag generator
 
 
 # Screenshots
@@ -34,4 +34,5 @@ Screenshots are available here [[http://padator.org/software/pfff/]]
 # Videos
 
 part1: [[http://www.youtube.com/watch?v=HRZjBGD3osw]]
+
 part2: [[http://www.youtube.com/watch?v=993pmNLY_VU]]
