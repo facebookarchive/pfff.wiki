@@ -6,10 +6,8 @@ pfff, is mainly an OCaml API to write static analysis, dynamic analysis, code vi
 
 pfff is also made of few tools:
 
-* 
-* Bullet list itempfff, which allows to test the different parsers on a single file
-* 
-* Bullet list itempfff_db_light, which does some global analysis on a set of source files and
+* pfff, which allows to test the different parsers on a single file
+* pfff_db_light, which does some global analysis on a set of source files and
    store the data in a marshalled form in a file somewhere (e.g. /tmp/light_db)
 * pfff_db, which does language specific global analysis on a set
    of source files and store the data in a database somewhere 
