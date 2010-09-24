@@ -5,30 +5,30 @@ Welcome to the pfff wiki!
 pfff, is mainly an OCaml API to write static analysis, dynamic analysis, code visualizations, code navigations, or style-preserving source-to-source transformations such as refactorings on source code. For now the effort is focused on PHP but there is preliminary support for Javascript, and C++ code. There is also preliminary support for OCaml code so that the infrastructure can be used on the code of pfff itself.
 
 pfff is also made of few tools:
- * pfff, which allows to test the different parsers on a single file
- * pfff_db_light, which does some global analysis on a set of source files and
+* pfff, which allows to test the different parsers on a single file
+* pfff_db_light, which does some global analysis on a set of source files and
    store the data in a marshalled form in a file somewhere (e.g. /tmp/light_db)
- * pfff_db, which does language specific global analysis on a set
+* pfff_db, which does language specific global analysis on a set
    of source files and store the data in a database somewhere 
    (e.g. /tmp/pfff_db)
- * pfff_visual, which is a gtk and cairo based source code 
+* pfff_visual, which is a gtk and cairo based source code 
    visualizer/navigator/searcher leveraging
    the information computed previously by pfff_db_light and pfff_db
- * sgrep, a syntactical grep
- * spatch, a syntacitcal patch
- * scheck, a bug finder
- * pfff_tags, an Emacs tag generator
+* sgrep, a syntactical grep
+* spatch, a syntacitcal patch
+* scheck, a bug finder
+* pfff_tags, an Emacs tag generator
 
 
 # Screenshots
-http://padator.org/software/pfff/
 
+Screenshots are available here http://padator.org/software/pfff/
 
-http://padator.org/software/pfff/pfff_linux_source.jpg
-http://padator.org/software/pfff/pfff_ocaml_source.jpg
-http://padator.org/software/pfff/pfff_ocaml_source2.jpg
-http://padator.org/software/pfff/pfff_ocaml_source3.jpg
-http://padator.org/software/pfff/pfff_pfff_source.jpg
+[[http://padator.org/software/pfff/pfff_linux_source.jpg]]
+[[http://padator.org/software/pfff/pfff_ocaml_source.jpg]]
+[[http://padator.org/software/pfff/pfff_ocaml_source2.jpg]]
+[[http://padator.org/software/pfff/pfff_ocaml_source3.jpg]]
+[[http://padator.org/software/pfff/pfff_pfff_source.jpg]]
 
 # Videos
 
