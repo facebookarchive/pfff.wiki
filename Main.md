@@ -5,6 +5,7 @@ Welcome to the pfff wiki!
 pfff, is mainly an OCaml API to write static analysis, dynamic analysis, code visualizations, code navigations, or style-preserving source-to-source transformations such as refactorings on source code. For now the effort is focused on PHP but there is preliminary support for Javascript, and C++ code. There is also preliminary support for OCaml code so that the infrastructure can be used on the code of pfff itself.
 
 pfff is also made of few tools:
+
 * 
 * Bullet list itempfff, which allows to test the different parsers on a single file
 * 
@@ -24,7 +25,7 @@ pfff is also made of few tools:
 
 # Screenshots
 
-Screenshots are available here http://padator.org/software/pfff/
+Screenshots are available here [[http://padator.org/software/pfff/]]
 
 [[http://padator.org/software/pfff/pfff_linux_source.jpg]]
 [[http://padator.org/software/pfff/pfff_ocaml_source.jpg]]
