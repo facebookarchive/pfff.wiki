@@ -1,4 +1,4 @@
-Welcome to the pfff wiki!
+Welcome to the pfff Wiki!
 
 # Introduction
 
