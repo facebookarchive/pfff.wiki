@@ -11,3 +11,6 @@ PDFS= $(TOP)/docs/manual/pfff.pdf \
 update_pdf:
 	cp $(PDFS) .
 
+update_all: update_pdf
+	cp $(TOP)/changes.txt Changes.org
+

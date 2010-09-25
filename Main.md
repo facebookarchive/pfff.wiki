@@ -31,7 +31,7 @@ pfff is also made of few tools:
 Entry point: TODO [[Pfff manual|pfff.pdf]]
 
 ## The visualizer 
-- work in progress: [[Visualize manual|Visual.pdf]]
+- work in progress: [[Visualizer manual|Visual.pdf]]
 
 ## PHP parsing and analysis
 
