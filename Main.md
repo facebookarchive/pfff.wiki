@@ -22,20 +22,24 @@ pfff is also made of few tools:
 
 # Documentation
 
-Entry point: [[pfff.pdf]]
+Entry point: [[Pfff manual|pfff.pdf]]
 
 ## The visualizer 
-- work in progress: [[Visual.pdf]]
+- work in progress: [[Visualize manual|Visual.pdf]]
 
 ## PHP parsing and analysis
 
-- [[Parsing_php.pdf]]
-- work in progress: [[Analyze_php.pdf]]
+- [[Parsing PHP|Parsing_php.pdf]]
+- work in progress: [[Analyzing PHP|Analyze_php.pdf]]
+
+## Libraries
+
+- work in progress: [[Commons library|Commons.pdf]]
+- work in progress: [[Treemap library|Treemap.pdf]]
 
 ## OCaml
 
-- work in progress: [[OCaml.pdf]]
-- work in progress: [[Commons.pdf]]
+- work in progress: [[OCaml|OCaml.pdf]]
 
 # Screenshots
 

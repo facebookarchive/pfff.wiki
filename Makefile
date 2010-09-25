@@ -5,6 +5,8 @@ PDFS= $(TOP)/docs/manual/pfff.pdf \
   $(TOP)/docs/manual/Commons.pdf \
   $(TOP)/docs/manual/Parsing_php.pdf \
   $(TOP)/docs/manual/Analyze_php.pdf \
+  $(TOP)/docs/manual/Treemap.pdf \
+  $(TOP)/docs/manual/Visual.pdf \
 
 update_pdf:
 	cp $(PDFS) .
