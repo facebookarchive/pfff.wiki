@@ -1,10 +1,11 @@
 
-PDFS= ../manual/pfff.pdf \
-  ../manual/OCaml.pdf \
-  ../manual/Commons.pdf \
-  ../manual/Parsing_php.pdf \
-  ../manual/Analyze_php.pdf \
+TOP=/home/pad/pfff
+PDFS= $(TOP)/docs/manual/pfff.pdf \
+  $(TOP)/docs/manual/OCaml.pdf \
+  $(TOP)/docs/manual/Commons.pdf \
+  $(TOP)/docs/manual/Parsing_php.pdf \
+  $(TOP)/docs/manual/Analyze_php.pdf \
 
 update_pdf:
-	echo TODO
+	cp $(PDFS) .
 
