@@ -27,11 +27,12 @@ complex patterns, for instance all the methods with specific
 arguments, in a class that inherits from a specific class. One could
 write this sgrep query:
 
-```class X extends MySpecificClass {
+```php
+class X extends MySpecificClass {
   ...
   function M(..., $X:MySpecificType, ...) { ... }
  ...
-}'''
+}```
 
 that is generalizing sgrep patterns to the full PHP language (including XHP).
 
