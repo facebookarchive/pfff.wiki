@@ -1,23 +1,36 @@
-Vison
+Vision
+
+# Analyze
 
 Analyze php/javascript/css/sql as well as their interactions, holistically.
+
 Analyze ocaml code so can apply the ideas to my own code :)
 
 Analyze statically and dynamically.
-Mine all code artifacts: code, git, org, mailing lists, documentation
- for useful specifications, coupling, etc.
 
-Visualize/Search/Navigate/Analyze.
+# Mine all code artifacts: 
 
-Big todo:
- - dataflow
- - interprocedural analysis
- - context sensitive analysis
- - type inference
+- code, 
+- git, 
+- org, 
+- mailing lists, 
+- documentation
 
-inspiration:
- - OCaml environment. Good library, good tools.
- - DrScheme. Make it easy to learn the language and excellent API
+for useful specifications, coupling, etc.
+
+# Visualize/Search/Navigate/Analyze.
+
+# Big todo:
+
+- dataflow
+- interprocedural analysis
+- context sensitive analysis
+- type inference
+
+# Inspiration:
+
+- OCaml environment. Good library, good tools.
+- DrScheme. Make it easy to learn the language and excellent API
    documentation.
- - Perl. Good documentation, with examples of use for each func.
+- Perl. Good documentation, with examples of use for each func.
 
