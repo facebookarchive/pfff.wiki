@@ -20,16 +20,23 @@ pfff is also made of few tools:
 * `scheck`, a bug finder
 * `pfff_tags`, an Emacs tag generator
 
+# Documentation
+
+## The visualizer 
+
+## PHP parsing and analysis
+[[Parsing PHP|Parsing_php.pdf]]
+[[Analyzing PHP|Analyze_php.pdf]]
 
 # Screenshots
-
-Screenshots are available here [[http://padator.org/software/pfff/]]
 
 [[http://padator.org/software/pfff/pfff_linux_source.jpg]]
 [[http://padator.org/software/pfff/pfff_ocaml_source.jpg]]
 [[http://padator.org/software/pfff/pfff_ocaml_source2.jpg]]
 [[http://padator.org/software/pfff/pfff_ocaml_source3.jpg]]
 [[http://padator.org/software/pfff/pfff_pfff_source.jpg]]
+
+Screenshots are also available here [[http://padator.org/software/pfff/]]
 
 # Videos
 
