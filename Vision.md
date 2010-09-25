@@ -20,13 +20,6 @@ for useful specifications, coupling, etc.
 
 # Visualize/Search/Navigate/Analyze.
 
-# Big todo:
-
-- dataflow
-- interprocedural analysis
-- context sensitive analysis
-- type inference
-
 # Inspiration:
 
 - OCaml environment. Good library, good tools.
