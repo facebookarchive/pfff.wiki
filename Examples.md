@@ -8,12 +8,15 @@ Examples
 
 ## Linux 0.01
 
-
-# Firefox
-
 # Emacs
 
-# Eclipse
+## top directory
+
+## C part
+
+# OCaml
+
+[[images/pfff_ocaml_source.jpg]]
 
 # git
 
@@ -21,15 +24,20 @@ Examples
 
 # Quake
 
+# Firefox
+
+
+# Chromium
+
+# NetBSD
+
+# Eclipse
+
 # Mysql
 
 # Apache
 
 # Rails
-
-# OCaml
-
-[[images/pfff_ocaml_source.jpg]]
 
 # Facebook
 
