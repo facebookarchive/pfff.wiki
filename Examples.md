@@ -20,6 +20,8 @@ Examples
 
 # Apache
 
+# Rails
+
 # OCaml
 
 [[images/pfff_ocaml_source.jpg]]
