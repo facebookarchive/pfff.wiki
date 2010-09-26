@@ -21,10 +21,10 @@ pfff is also made of few tools:
 * `pfff_visual`, which is a gtk and cairo based source code 
    visualizer/navigator/searcher leveraging
    the information computed previously by `pfff_db_light` and `pfff_db`
-* `sgrep`, a syntactical grep
-* `spatch`, a syntacitcal patch
+* `sgrep`, [[a syntactical grep|Sgrep]]
+* `spatch`, [[a syntacitcal patch|Spatch]]
 * `scheck`, a bug finder
-* `pfff_tags`, an Emacs tag generator
+* `pfff_tags`, an [[Emacs tag generator|PfffTags]]
 
 # Documentation
 
