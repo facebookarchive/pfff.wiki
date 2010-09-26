@@ -57,9 +57,6 @@ Entry point: TODO [[Pfff manual|pfff.pdf]]
 
 See also [[Examples]].
 
-Screenshots are also available here [[http://padator.org/software/pfff/]]
-
-
 # Videos
 
 part1: [[http://www.youtube.com/watch?v=HRZjBGD3osw]]
