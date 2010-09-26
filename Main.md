@@ -55,7 +55,10 @@ Entry point: TODO [[Pfff manual|pfff.pdf]]
 [[http://padator.org/software/pfff/pfff_ocaml_source3.jpg]]
 [[http://padator.org/software/pfff/pfff_pfff_source.jpg]]
 
+See also [[Examples]].
+
 Screenshots are also available here [[http://padator.org/software/pfff/]]
+
 
 # Videos
 
