@@ -49,13 +49,24 @@ Entry point: TODO [[Pfff manual|pfff.pdf]]
 
 # Screenshots
 
-[[http://padator.org/software/pfff/pfff_linux_source.jpg]]
-[[http://padator.org/software/pfff/pfff_ocaml_source.jpg]]
-[[http://padator.org/software/pfff/pfff_ocaml_source2.jpg]]
-[[http://padator.org/software/pfff/pfff_ocaml_source3.jpg]]
-[[http://padator.org/software/pfff/pfff_pfff_source.jpg]]
+See  [[Examples]].
 
-See also [[Examples]].
+## Linux kernel
+
+[[images/pfff_linux_source.jpg]]
+[[images/pfff_linux_0.01_source.jpg]]
+
+## OCaml Compiler
+
+[[images/pfff_ocaml_source.jpg]]
+
+[[images/pfff_ocaml_source2.jpg]]
+
+[[images/pfff_ocaml_source3.jpg]]
+
+## Pfff itself
+
+[[images/pfff_pfff_source.jpg]]
 
 # Videos
 
