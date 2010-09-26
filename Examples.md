@@ -2,7 +2,12 @@ Examples
 
 # Linux
 
+## Linux 2.6
+
 [[images/pfff_linux_source.jpg]]
+
+## Linux 0.01
+
 
 # Firefox
 
