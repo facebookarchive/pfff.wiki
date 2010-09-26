@@ -6,12 +6,26 @@ Examples
 
 # Firefox
 
-# pfff
+# Emacs
 
-[[images/pfff_pfff_source.jpg]]
+# Eclipse
 
-# Facebook
+# git
+
+# make
+
+# Quake
+
+# Mysql
+
+# Apache
 
 # OCaml
 
 [[images/pfff_ocaml_source.jpg]]
+
+# Facebook
+
+# pfff
+
+[[images/pfff_pfff_source.jpg]]
