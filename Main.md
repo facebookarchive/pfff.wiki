@@ -6,7 +6,7 @@ pfff, is mainly an OCaml API to write static analysis, dynamic
 analysis, code visualizations, code navigations, or style-preserving
 source-to-source transformations such as refactorings on source code.
 For now the effort is focused on PHP but there is preliminary support
-for Javascript, and C++ code. There is also preliminary support for
+for Javascript, Sql, C++, Java, and even TeX. There is also preliminary support for
 OCaml code so that the infrastructure can be used on the code of pfff
 itself.
 
@@ -14,7 +14,7 @@ pfff is also made of few tools:
 
 * `pfff`, which allows to test the different parsers on a single file
 * `pfff_db_light`, which does some global analysis on a set of source files and
-   store the data in a marshalled form in a file somewhere (e.g. `/tmp/light_db`)
+   store the data in a marshalled form in a file somewhere (e.g. `/tmp/light_db.db`)
 * `pfff_db`, which does language specific global analysis on a set
    of source files and store the data in a database somewhere 
    (e.g. `/tmp/pfff_db`)
