@@ -1,8 +1,11 @@
 Roadmap
+============
 
-# Long
+Long
+-----------------------
 
-## Static Analysis for PHP
+Static Analysis for PHP
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 - type-inference, 
 - dataflow analysis, 
@@ -16,11 +19,13 @@ queries (you could search for function calls that have an argument
 with a specific type). With better interprocedural static analysis we
 could try to enforce certain security/privacy rules.
 
-## Dynamic Analysis
+Dynamic Analysis
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 More work on the tainted analysis in HPHP (in C++).
 
-## Sgrep
+Sgrep
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Sgrep helps only finding expressions. People would like to find more
 complex patterns, for instance all the methods with specific
@@ -37,23 +42,27 @@ class X extends MySpecificClass {
 
 that is generalizing sgrep patterns to the full PHP language (including XHP).
 
-## Spatch
+Spatch
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 spatch (syntactical patch) where the goal is to help refactor PHP code
 by just writing sgrep patterns annotated with - and + (like in a
 patch) to transform generically code.
 
-## Javascript support
+Javascript support
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Doing all those kinds of work but for Javascript instead of PHP (I've
 already started the javascript parser).
 
-## C++ Support
+C++ Support
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Doing all those kinds of work but for C++ (again, I already have a
 good start at the C++ parser).
 
-## Visualizer
+Visualizer
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Integrate some of the dynamic analysis we have (e.g. coverage) with
 the visualizer so we could visually track for instance request to
@@ -70,6 +79,8 @@ Extending the visualizer to make more analysis accessible to the
 developer, for instance to visually see the dead code, to visually see
 all the callers to a function, to navigate this callgraph, etc.
 
-# Medium
+Medium
+-----------------------
 
-# Easy
+Easy
+-----------------------
