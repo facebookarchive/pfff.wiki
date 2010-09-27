@@ -1,5 +1,8 @@
 Examples
 
+Those screenshots of pfff_visual were taken with the -ss 1 flag to generate small screen size windows. Using pfff_visual
+on a big monitor will give better pictures and will also allow you to interactively navigate and search the codebase.
+
 # Linux
 
 ## Linux 2.6
