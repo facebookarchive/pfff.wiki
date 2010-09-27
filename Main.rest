@@ -18,13 +18,13 @@ pfff is also made of few tools:
 
 * `pfff`, which allows to test the different parsers on a single file
 * `pfff_db_light`, which does some global analysis on a set of source files and
-   store the data in a marshalled form in a file somewhere (e.g. `/tmp/light_db.db`)
+store the data in a marshalled form in a file somewhere (e.g. `/tmp/light_db.db`)
 * `pfff_db`, which does language specific global analysis on a set
-   of source files and store the data in a database somewhere 
-   (e.g. `/tmp/pfff_db`)
+of source files and store the data in a database somewhere 
+(e.g. `/tmp/pfff_db`)
 * `pfff_visual`, which is a gtk and cairo based source code 
-   visualizer/navigator/searcher leveraging
-   the information computed previously by `pfff_db_light` and `pfff_db`
+visualizer/navigator/searcher leveraging
+the information computed previously by `pfff_db_light` and `pfff_db`
 * `sgrep`, [[a syntactical grep|Sgrep]]
 * `spatch`, [[a syntactical patch|Spatch]]
 * `scheck`, a bug finder
@@ -33,22 +33,28 @@ pfff is also made of few tools:
 Documentation
 ------------------
 
-Entry point: TODO [[Pfff manual|pfff.pdf]]
+Entry point: 
+~~~~~~~~~~~~~~~
+TODO [[Pfff manual|pfff.pdf]]
 
 The visualizer 
+~~~~~~~~~~~~~~~
 - work in progress: [[Visualizer manual|Visual.pdf]]
 
 PHP parsing and analysis
+~~~~~~~~~~~~~~~
 
 - [[Parsing PHP|Parsing_php.pdf]]
 - [[Analyzing PHP|Analyze_php.pdf]]
 
 Libraries
+~~~~~~~~~~~~~~~
 
 - work in progress: [[Commons library|Commons.pdf]]
 - work in progress: [[Treemap library|Treemap.pdf]]
 
 OCaml
+~~~~~~~~~~~~~~~
 
 - work in progress: [[OCaml|OCaml.pdf]]
 
@@ -58,11 +64,13 @@ Screenshots
 See  [[Examples]].
 
 Linux kernel
+~~~~~~~~~~~~~~~
 
 [[images/pfff_linux_source.jpg]]
 [[images/pfff_linux_0.01_source.jpg]]
 
 OCaml Compiler
+~~~~~~~~~~~~~~~
 
 [[images/pfff_ocaml_source.jpg]]
 
@@ -71,6 +79,7 @@ OCaml Compiler
 [[images/pfff_ocaml_source3.jpg]]
 
 Pfff itself
+~~~~~~~~~~~~~~~
 
 [[images/pfff_pfff_source.jpg]]
 
