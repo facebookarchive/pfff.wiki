@@ -1,8 +1,15 @@
 .. contents::
 
-Section Header
+Foo
 ==============
 
-Subsection Header
+Foo2
+-----------------
+
+
+Bar
+==============
+
+Bar2
 -----------------
 
