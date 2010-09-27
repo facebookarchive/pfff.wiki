@@ -1,6 +1,7 @@
 Welcome to the pfff Wiki!
 
-# Introduction
+Introduction
+===============
 
 pfff, is mainly an OCaml API to write static analysis, dynamic
 analysis, code visualizations, code navigations, or style-preserving
@@ -26,7 +27,8 @@ pfff is also made of few tools:
 * `scheck`, a bug finder
 * `pfff_tags`, an [[Emacs tag generator|PfffTags]]
 
-# Documentation
+Documentation
+===============
 
 Entry point: TODO [[Pfff manual|pfff.pdf]]
 
@@ -47,7 +49,8 @@ Entry point: TODO [[Pfff manual|pfff.pdf]]
 
 - work in progress: [[OCaml|OCaml.pdf]]
 
-# Screenshots
+Screenshots
+===============
 
 See  [[Examples]].
 
@@ -68,13 +71,15 @@ See  [[Examples]].
 
 [[images/pfff_pfff_source.jpg]]
 
-# Videos
+Videos
+===============
 
 part1: [[http://www.youtube.com/watch?v=HRZjBGD3osw]]
 
 part2: [[http://www.youtube.com/watch?v=993pmNLY_VU]]
 
-# About OCaml
+About OCaml
+===============
 
 OCaml may seem to be a weird choice. It's not a very popular language. But actually in the static analysis world, it is one of the most popular langage. Researchers in Berkeley and Stanford are using OCaml for performing analysis of C code (e.g. Necula with CIL at Berkeley, Aiken with Saturn at Stanford), some type inferers for Ruby are written in OCaml (DRuby), the Windows Device verifiers (based on work from Microsoft Research by Thomas Ball on SLAM) is written in OCaml, people in the Linux kernel are using the Coccinelle tool to perform some complex refactoring and to find bugs, also written in OCaml. In fact one of the latest programming language of Microsoft, F#, is directly inspired (one could say copy) from OCaml. 
 
