@@ -67,9 +67,15 @@ on a big monitor will give better pictures and will also allow you to interactiv
 
 # Minix 3
 
+[[images/pfff_minix3_source.jpg]]
+
 # xv6
 
+[[images/pfff_xv6_source.jpg]]
+
 # LLVM
+
+[[images/pfff_llvm_source.jpg]]
 
 # Eclipse
 
@@ -101,6 +107,12 @@ on a big monitor will give better pictures and will also allow you to interactiv
 # coreutils
 
 # findutils
+
+# Coccinelle
+
+[[images/pfff_coccinelle_source.jpg]]
+
+# Unison
 
 # Facebook
 
