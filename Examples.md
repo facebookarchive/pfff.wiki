@@ -42,6 +42,8 @@ on a big monitor will give better pictures and will also allow you to interactiv
 
 [[images/pfff_make_source.jpg]]
 
+# TeX
+
 # Quake 3
 
 [[images/pfff_ioquake3_source.jpg]]
@@ -62,6 +64,12 @@ on a big monitor will give better pictures and will also allow you to interactiv
 # NetBSD
 
 [[images/pfff_netbsd_source.jpg]]
+
+# Minix 3
+
+# xv6
+
+# LLVM
 
 # Eclipse
 
@@ -89,6 +97,10 @@ on a big monitor will give better pictures and will also allow you to interactiv
 # Rails
 
 [[images/pfff_rails_source.jpg]]
+
+# coreutils
+
+# findutils
 
 # Facebook
 
