@@ -4,7 +4,7 @@
 Visualization Examples
 =======================
 
-Visualization Examples
+Kernels
 =======================
 
 Those screenshots of pfff_visual were taken with the -ss 1 flag to
@@ -12,13 +12,12 @@ generate small screen size windows. Using pfff_visual on a big monitor
 will give better pictures and will also allow you to interactively
 navigate and search the codebase.
 
-Kernels
+Linux
 -----------------------
 
-Linux
+Linux 2.6
 ~~~~~~~~~~~~~~~~~~~~~~
 
-### Linux 2.6
 [[images/pfff_linux_source.jpg]]
 
 Linux 0.01
@@ -26,6 +25,8 @@ Linux 0.01
 
 [[images/pfff_linux_0.01_source.jpg]]
 
+Editors
+=======================
 
 Emacs
 -----------------------
