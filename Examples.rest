@@ -1,5 +1,6 @@
 .. contents::
 
+=======================
 Visualization Examples
 =======================
 
@@ -8,11 +9,13 @@ generate small screen size windows. Using pfff_visual on a big monitor
 will give better pictures and will also allow you to interactively
 navigate and search the codebase.
 
-Linux
+Kernels
 -----------------------
 
-Linux 2.6
+Linux
 ~~~~~~~~~~~~~~~~~~~~~~
+
+### Linux 2.6
 [[images/pfff_linux_source.jpg]]
 
 Linux 0.01
@@ -156,4 +159,4 @@ pfff
 [[images/pfff_pfff_source.jpg]]
 
 Misc
-======
+=====
