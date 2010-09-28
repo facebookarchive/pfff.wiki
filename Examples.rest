@@ -25,6 +25,21 @@ Linux 0.01
 
 [[images/pfff_linux_0.01_source.jpg]]
 
+NetBSD
+-----------------------
+
+[[images/pfff_netbsd_source.jpg]]
+
+Minix 3
+-----------------------
+
+[[images/pfff_minix3_source.jpg]]
+
+xv6
+-----------------------
+
+[[images/pfff_xv6_source.jpg]]
+
 Editors
 =======================
 
@@ -41,6 +56,14 @@ C part
 
 [[images/pfff_emacs_source2.jpg]]
 
+
+Eclipse
+-----------------------
+
+
+Compilers
+=======================
+
 OCaml
 -----------------------
 
@@ -49,6 +72,20 @@ OCaml
 [[images/pfff_ocaml_source2.jpg]]
 
 [[images/pfff_ocaml_source3.jpg]]
+
+gcc
+-----------------------
+
+[[images/pfff_gcc_source.jpg]]
+
+LLVM
+-----------------------
+
+[[images/pfff_llvm_source.jpg]]
+
+
+Programmer tools
+=======================
 
 git
 -----------------------
@@ -62,19 +99,22 @@ Make
 
 [[images/pfff_make_source.jpg]]
 
+Text processors
+=======================
+
 TeX
 -----------------------
+
+Games
+=======================
 
 Quake 3
 -----------------------
 
 [[images/pfff_ioquake3_source.jpg]]
 
-gcc
------------------------
-
-[[images/pfff_gcc_source.jpg]]
-
+Browsers
+=======================
 
 Firefox
 -----------------------
@@ -86,28 +126,9 @@ Chromium
 
 [[images/pfff_chromium_source.jpg]]
 
-NetBSD
------------------------
 
-[[images/pfff_netbsd_source.jpg]]
-
-Minix 3
------------------------
-
-[[images/pfff_minix3_source.jpg]]
-
-xv6
------------------------
-
-[[images/pfff_xv6_source.jpg]]
-
-LLVM
------------------------
-
-[[images/pfff_llvm_source.jpg]]
-
-Eclipse
------------------------
+Servers
+=======================
 
 Mysql
 -----------------------
@@ -119,26 +140,32 @@ Apache
 
 [[images/pfff_apache_source.jpg]]
 
+Rails
+-----------------------
+
+[[images/pfff_rails_source.jpg]]
+
+
+Libraries
+=======================
+
 Gtk
 -----------------------
 
 [[images/pfff_gtk_source.jpg]]
+
+Emulators
+=======================
 
 Qemu
 -----------------------
 
 [[images/pfff_qemu_source.jpg]]
 
-Hadoop
------------------------
-
-[[images/pfff_hadoop_common_source.jpg]]
 
 
-Rails
------------------------
-
-[[images/pfff_rails_source.jpg]]
+Misc
+=====
 
 coreutils
 -----------------------
@@ -146,21 +173,23 @@ coreutils
 findutils
 -----------------------
 
+Unison
+-----------------------
+
 Coccinelle
 -----------------------
 
 [[images/pfff_coccinelle_source.jpg]]
 
-Unison
+Hadoop
 -----------------------
+
+[[images/pfff_hadoop_common_source.jpg]]
 
 Facebook
 -----------------------
 
 pfff
------------------------
+=======
 
 [[images/pfff_pfff_source.jpg]]
-
-Misc
-=====
