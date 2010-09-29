@@ -92,7 +92,6 @@ git
 
 [[images/pfff_git_source.jpg]]
 
-[[images/pfff_git_source2.jpg]]
 
 Make
 -----------------------
