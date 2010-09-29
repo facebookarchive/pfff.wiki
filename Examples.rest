@@ -140,12 +140,6 @@ Apache
 
 [[images/pfff_apache_source.jpg]]
 
-Rails
------------------------
-
-[[images/pfff_rails_source.jpg]]
-
-
 Libraries
 =======================
 
@@ -153,6 +147,15 @@ Gtk
 -----------------------
 
 [[images/pfff_gtk_source.jpg]]
+
+Web stuff
+=======================
+
+Rails
+-----------------------
+
+[[images/pfff_rails_source.jpg]]
+
 
 Emulators
 =======================
