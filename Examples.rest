@@ -23,7 +23,7 @@ Linux 2.6
 Linux 0.01
 ~~~~~~~~~~~~~~~~~~~~~~
 
-[[images/pfff_linux_0.01_with_dbinfo.jpg]]
+[[images/pfff_linux_0.01_with_dbinfo2.jpg]]
 
 NetBSD
 -----------------------
@@ -38,7 +38,7 @@ Minix 3
 xv6
 -----------------------
 
-[[images/pfff_xv6_with_dbinfo.jpg]]
+[[images/pfff_xv6_with_dbinfo2.jpg]]
 
 hurd
 -----------------------
