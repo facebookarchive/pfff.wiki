@@ -118,6 +118,19 @@ tiniCC
 
 [[images/pfff_tinycc.jpg]]
 
+Hardware
+=======================
+
+Qemu
+-----------------------
+
+[[images/pfff_qemu.jpg]]
+
+bootloader
+-----------------------
+
+[[images/pfff_grub.jpg]]
+
 
 Programmer tools
 =======================
@@ -137,6 +150,30 @@ Gdb
 -----------------------
 
 [[images/pfff_gdb.jpg]]
+
+X
+=======================
+
+NanoX
+----------
+
+[[images/pfff_nanoX.jpg]]
+
+Libraries
+=======================
+
+uclibc
+-----------------------
+
+[[images/pfff_uclibc.jpg]]
+
+
+Gtk
+-----------------------
+
+[[images/pfff_gtk.jpg]]
+
+
 
 Text processors
 =======================
@@ -180,15 +217,19 @@ Chromium
 
 [[images/pfff_chromium.jpg]]
 
-X
+Office
 =======================
 
-NanoX
-----------
+PIM
+=======================
 
-[[images/pfff_nanoX.jpg]]
+Media
+=======================
 
+Vlc
+-----------------------
 
+[[images/pfff_vlc.jpg]]
 
 Servers
 =======================
@@ -203,20 +244,6 @@ Apache
 
 [[images/pfff_apache.jpg]]
 
-Libraries
-=======================
-
-uclibc
------------------------
-
-[[images/pfff_uclibc.jpg]]
-
-
-Gtk
------------------------
-
-[[images/pfff_gtk.jpg]]
-
 Web stuff
 =======================
 
@@ -225,32 +252,11 @@ Rails
 
 [[images/pfff_rails.jpg]]
 
-Media
-=======================
-
-Vlc
------------------------
-
-[[images/pfff_vlc.jpg]]
-
-
-Emulators
-=======================
-
-Qemu
------------------------
-
-[[images/pfff_qemu.jpg]]
 
 
 
 Misc
 =====
-
-bootloader
------------------------
-
-[[images/pfff_grub.jpg]]
 
 coreutils
 -----------------------
@@ -292,3 +298,4 @@ pfff
 =======
 
 [[images/pfff_pfff_source.jpg]]
+
