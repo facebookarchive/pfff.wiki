@@ -77,8 +77,9 @@ See  [[Examples]].
 Linux kernel
 ~~~~~~~~~~~~~~~
 
-[[images/pfff_linux_source.jpg]]
-[[images/pfff_linux_0.01_source.jpg]]
+[[images/pfff_linux.jpg]]
+
+[[images/pfff_linux_0.01_with_dbinfo2.jpg]]
 
 OCaml Compiler
 ~~~~~~~~~~~~~~~
