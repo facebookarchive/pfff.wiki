@@ -37,6 +37,19 @@ pfff is also made of few tools:
 
 * `pfff_tags`, an [[Emacs tag generator|PfffTags]]
 
+
+Download
+------------------
+
+Click on the "Download Source" button in the top right of this window.
+
+Bugs/Feedback
+------------------
+
+
+Email to  pad at  facebook dot com
+
+
 Documentation
 ------------------
 
