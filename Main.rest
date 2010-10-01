@@ -84,7 +84,7 @@ Linux kernel
 OCaml Compiler
 ~~~~~~~~~~~~~~~
 
-[[images/pfff_ocaml_source.jpg]]
+[[images/pfff_ocaml.jpg]]
 
 [[images/pfff_ocaml_source2.jpg]]
 
