@@ -6,3 +6,6 @@ Pfff:PHP
 
 Introduction
 =======================
+
+- [[Parsing PHP|Parsing_php.pdf]]
+- [[Analyzing PHP|Analyze_php.pdf]]
