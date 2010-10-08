@@ -56,7 +56,10 @@ Documentation
 
 Entry point: 
 ~~~~~~~~~~~~~~~
-TODO [[Pfff manual|pfff.pdf]]
+
+- TODO [[Pfff manual|pfff.pdf]]
+- [[Vision]]
+- [[Features]]
 
 The visualizer 
 ~~~~~~~~~~~~~~~
