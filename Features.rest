@@ -141,13 +141,13 @@ Visualization
 
 - source highlighting
 
-  * token-based source highlighting
-  * identifier highlighting; usually requires parsing to disambiguate 
-    the multiple uses of identifiers in a program (for class, function,
-    parameter, locals)
-  * local/global/parameter highlighting
-  * semantic highlighting, visual feedback on importance of entities 
-    (anamorphic entities)
+   * token-based source highlighting
+   * identifier highlighting; usually requires parsing to disambiguate 
+     the multiple uses of identifiers in a program (for class, function,
+     parameter, locals)
+   * local/global/parameter highlighting
+   * semantic highlighting, visual feedback on importance of entities 
+     (anamorphic entities)
 
 - visual feedback on bad smell
 
