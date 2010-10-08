@@ -147,7 +147,7 @@ Visualization
     parameter, locals)
   * local/global/parameter highlighting
   * semantic highlighting, visual feedback on importance of entities 
-   (anamorphic entities)
+    (anamorphic entities)
 
 - visual feedback on bad smell
 
