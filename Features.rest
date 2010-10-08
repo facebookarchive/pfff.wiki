@@ -24,7 +24,7 @@ Basic analysis
 - SEMI data flow
 - SEMI simplified AST a la CIL
 
-- tags generator
+- emacs TAGS file generator
 
 Global analysis
 =================
@@ -105,6 +105,7 @@ Visualization
 
 - code overview (treemap + thumbnails) "google maps on source code" where
   can see when permit both the macro and micro organization of a project
+
    * architecture/category of a file using color scheme
    * label with different size and alpha value
    * thumbnail source view
@@ -116,6 +117,7 @@ Visualization
      
 
 - code search and navigation
+
    * entity search, with completion (with integration for builtins too)
    * file/dir search
    * code navigation, directory/file navigation
@@ -127,15 +129,18 @@ Visualization
    * TODO callers/callees navigation
 
 - visual grep
+
    * micro-level visual grep
    * TODO macro-level visual grep
    * TODO sgrep integration
 
 - editor integration with line-precision file opening
+
    * emacs
    * TODO: other
 
 - source highlighting
+
   * token-based source highlighting
   * identifier highlighting; usually requires parsing to disambiguate 
     the multiple uses of identifiers in a program (for class, function,
@@ -145,6 +150,7 @@ Visualization
    (anamorphic entities)
 
 - visual feedback on bad smell
+
    * dangerous functions
    * dangerous patterns
    * use of globals
@@ -158,5 +164,7 @@ Misc
 =================
 
 - integration with version control system
+- SEMI integration with documentation (e.g. document builtins)
+- TODO integration with mailing list
 - preprocessor
 - closure by source-to-source transformation
