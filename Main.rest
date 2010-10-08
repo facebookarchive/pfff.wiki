@@ -66,11 +66,33 @@ Language specifics analysis and tools
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 - good support: 
-    * [[Pfff:PHP]]
+    * [[Pfff:PHP]]: parsing, xhp parsing builtin support, 
+      global callgraph analysis, global 
+      class/define use/def analysis, bug finder (unused variable, 
+      use of undefined variable, etc), sgrep, deadcode 
+      analysis, code coverage (using phpunit and xdebug), control flow, 
+      experimental data flow, highlighter, semantic visual feedback 
+      in pfff_visual (important functions/classes/methods, bad smells
+      (specific to facebook for now))
+      
 
 - preliminary support: 
-    * [Pfff:OCaml]]
-    * [[Pfff:Javascript]]
+    * [[Pfff:OCaml]]: parsing, hacky global analysis for callgraphs,
+      highlighter, experimental semantic visual feedback in pfff_visual
+    * [[Pfff:Javascript]]: parsing, hacky global analysis for callgraphs,
+      highlighter, hack class analysis, semantic visual feedback in pfff_visual
+      (important function/classes/methods)
+
+- experimental:
+    * [[Pfff:C]], [[Pfff:C++]]: parsing, hacky global analysis for callgraph,
+      highlighter, experimental semantic visual feedback in pfff_visual
+    * [[Pfff:Java]]: parsing
+    * [[Pfff:TeX]], [[Pfff:Noweb]]: parsing, hacky highlighter
+    * [[Pfff:SQL]]: parsing
+
+- todo:
+    * [[Pfff:Python]]
+    * [[Pfff:Ruby]]
 
 
 Libraries
