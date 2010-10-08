@@ -4,6 +4,9 @@
 Features
 =======================
 
+For now only PHP has support for the following features. The other
+programming languages have partial support.
+
 Parsing
 ============
 
