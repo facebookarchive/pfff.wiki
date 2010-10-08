@@ -6,13 +6,13 @@ Welcome to the pfff Wiki!
 Introduction
 ------------------
 
-pfff, is mainly an OCaml API to write static analysis, dynamic
+pfff is mainly an OCaml API to write static analysis, dynamic
 analysis, code visualizations, code navigations, or style-preserving
 source-to-source transformations such as refactorings on source code.
 For now the effort is focused on PHP but there is preliminary support
 for Javascript, C, C++, Java, Sql, and even TeX. There is also
-preliminary support for OCaml code so that the infrastructure can be
-used on the code of pfff itself.
+preliminary support for OCaml code so that pfff can be used on the
+code of pfff itself.
 
 pfff is also made of few tools:
 
@@ -65,9 +65,13 @@ The visualizer
 Language specifics analysis and tools 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-- [[Pfff:PHP]]
-- [[Pfff:OCaml]]
-- [[Pfff:Javascript]]
+- good support: 
+    * [[Pfff:PHP]]
+
+- preliminary support: 
+    * [Pfff:OCaml]]
+    * [[Pfff:Javascript]]
+
 
 Libraries
 ~~~~~~~~~~~~~~~
