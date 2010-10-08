@@ -74,14 +74,15 @@ Language specifics analysis and tools
       class/define use/def analysis, bug finder (unused variable, 
       use of undefined variable, etc), sgrep, deadcode 
       analysis, code coverage (using phpunit and xdebug), control flow, 
-      experimental data flow, highlighter, semantic visual feedback 
+      experimental data flow, emacs TAGS, highlighter, semantic visual feedback 
       in pfff_visual (important functions/classes/methods, bad smells
       (specific to facebook for now))
       
 
 - preliminary support: 
     * [[Pfff:OCaml]]: parsing, hacky global analysis for callgraphs,
-      highlighter, experimental semantic visual feedback in pfff_visual
+      emacs TAGS, highlighter, experimental semantic visual feedback 
+      in pfff_visual (important functions, bad smells (use of globals))
     * [[Pfff:Javascript]]: parsing, hacky global analysis for callgraphs,
       highlighter, hack class analysis, semantic visual feedback in pfff_visual
       (important function/classes/methods)
@@ -89,8 +90,9 @@ Language specifics analysis and tools
 - experimental:
     * [[Pfff:C]], [[Pfff:C++]]: parsing, hacky global analysis for callgraph,
       highlighter, experimental semantic visual feedback in pfff_visual
-    * [[Pfff:Java]]: parsing
+      (important functions)
     * [[Pfff:TeX]], [[Pfff:Noweb]]: parsing, hacky highlighter
+    * [[Pfff:Java]]: parsing
     * [[Pfff:SQL]]: parsing
 
 - todo:
