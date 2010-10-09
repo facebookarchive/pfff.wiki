@@ -161,4 +161,41 @@ M-x sgrep
 FAQ
 ======
 
+How to match method calls ? 
+------------------------------
 
+Short answer: use the $V special lvalue metavariable, as in 
+
+   $ sgrep -e '$V->addPreparable(...)'
+
+Long answer: If you want to know why you can't use X->addpPreparable
+or should not use $X->addPreparable, then read what follows:
+
+You can not find method calls with sgrep -e 'addPreparable(...)'
+because this will be parsed as a function call, not a method call. To
+match methods you need to use the -> syntax and so find something on
+the left of the arrow. You can not use
+
+   $ sgrep -e 'X->addPreparable(...)'  
+
+because X match PHP expressions but only lvalue expressions can be on
+the left of an arrow. So you would have to do
+
+   $ sgrep -e '$X->addPreparable(...)'
+
+
+But this will match only code like $foo->addPreparable() and not
+$this->foo->addPreparable(). For this last case, you muse use the
+special lvalue metavariable $V (or $V_whatever) and do:
+
+   $ sgrep -e '$V->addPreparable(...)' 
+
+because $V will match any kind of lvalue expression. 
+
+Future work 
+=============
+
+It can be extended to allow more complex patterns, or to match over
+statements, not just expressions, or functions. It can be extended
+to allow to not just match but also transform, to not have only a
+syntactical grep but also a syntactical patch.
