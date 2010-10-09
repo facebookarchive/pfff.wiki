@@ -24,7 +24,7 @@ pfff is also made of few tools:
 
 * `pfff_db`, which does language specific global analysis on a set
   of source files and store the data in a database somewhere 
-  (e.g. `/tmp/pfff_db`)
+  (e.g. `/tmp/pfff_db/`)
 
 * `pfff_visual`, which is a gtk and cairo based source code 
   visualizer/navigator/searcher leveraging
@@ -126,7 +126,7 @@ On OCaml development
 Screenshots
 ------------------
 
-See  [[Examples]].
+See also [[Examples]].
 
 Linux kernel
 ~~~~~~~~~~~~~~~
