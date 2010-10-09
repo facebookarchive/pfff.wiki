@@ -89,7 +89,7 @@ will find all binary And operations where both operands are the same.
 *NEW*: You can also use the -pvar flag of sgrep to print not the matched
 code but the matched metavariables. For instance
 
-   $ sgrep_php -pvar X -e 'X && X' *.php
+   $ sgrep -pvar X -e 'X && X' *.php
 
 will print the content of the matched metavariable X. 
 
@@ -134,14 +134,18 @@ Examples
 You can write any expression as a pattern e.g.:
 
     $ sgrep -e '1+X'  *.php
-    $ sgrep_php -e 'foo(bar(foobar(X, ...), ..., 2, "large", $X, $Y)))' *.php
+
+    $ sgrep -e 'foo(bar(foobar(X, ...), ..., 2, "large", $X, $Y)))' *.php
 
 Here are example to find bugs: 
 
    $ sgrep -e 'strstr(...) == false'
-   $ sgrep_php -e 'fbt($X)'
-   $ sgrep_php -e 'fbt(X . $Y)'
-   $ sgrep_php -e 'fbt($X . Y)'
+
+   $ sgrep -e 'fbt($X)'
+
+   $ sgrep -e 'fbt(X . $Y)'
+
+   $ sgrep -e 'fbt($X . Y)'
 
 Speeding up things 
 ====================
@@ -168,7 +172,7 @@ Short answer: use the $V special lvalue metavariable, as in
 
    $ sgrep -e '$V->addPreparable(...)'
 
-Long answer: If you want to know why you can't use X->addpPreparable
+Long answer: If you want to know why you can't use X->addPreparable
 or should not use $X->addPreparable, then read what follows:
 
 You can not find method calls with sgrep -e 'addPreparable(...)'
@@ -185,7 +189,7 @@ the left of an arrow. So you would have to do
 
 
 But this will match only code like $foo->addPreparable() and not
-$this->foo->addPreparable(). For this last case, you muse use the
+$this->foo->addPreparable(). For this last case, you must use the
 special lvalue metavariable $V (or $V_whatever) and do:
 
    $ sgrep -e '$V->addPreparable(...)' 
