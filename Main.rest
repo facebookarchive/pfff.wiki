@@ -32,13 +32,20 @@ pfff is also made of few tools:
   See  [[Examples]] for screenshots of the tool applied to lots of
   different open source projects.
 
-* `sgrep`, [[a syntactical grep|Sgrep]]
+* `sgrep`, [[a syntactical grep|Sgrep]], to make it easy to find precise
+  code patterns
 
-* `spatch`, [[a syntactical patch|Spatch]]
+* `spatch`, [[a syntactical patch|Spatch]], to make it easy to refactor
+   code
 
-* `scheck`, a bug finder
+* `scheck`, a lint-like bug finder
 
-* `pfff_tags`, an [[Emacs tag generator|PfffTags]]
+* `pfff_tags`, a more precise [[Emacs tag generator|PfffTags]]
+
+* other command line tools leveraging the information computed by
+ `pfff_db` such as a deadcode reaper, a test coverage generator, etc.
+  
+
 
 Download
 ------------------
