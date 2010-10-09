@@ -48,7 +48,7 @@ Click on the "Download Source" button in the top right of this window.
 Bugs/Feedback
 ------------------
 
-Email to  pad at  facebook dot com
+Email to  pad at  facebook dot com or click on "Issues" in the github project bar above.
 
 
 Documentation
