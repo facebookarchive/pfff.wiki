@@ -1,1 +1,3 @@
 Syntactical grep
+
+This is a wonderful tool.  `foo bar `
