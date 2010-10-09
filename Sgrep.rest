@@ -1,3 +1,164 @@
-Syntactical grep
+.. contents::
 
-This is a wonderful tool.  `foo bar `
+=======================
+Syntactical grep
+=======================
+
+Introduction
+=======================
+
+The goal of a syntactical grep is to allow programmers to
+express complex code patterns while using a syntax they
+already are familiar with. For instance to find all comparisons
+of 'strstr' to false one can simply write:
+
+   $ sgrep -e 'strstr(...) == false' *.c
+
+This will work even if the expression is splitted on multiple lines or
+has extra spaces between == and false, because sgrep works at the
+abstract syntax tree level, not at the token or string level like
+grep.
+
+Motivations
+=======================
+
+A current solution when one wants to find code is to use grep. It is
+fine when the pattern is simple, such as the name of a function, but
+very tedious to use when one wants to find certain kinds of calls. For
+instance to find all calls to foo where the second argument is 1 one could
+write the 'foo(.*, 1, .*)' regexp but this would not handle function
+calls splitted on multiple lines, or using different amount of space,
+or function having nested function calls as arguments. Working at
+a string-level is not the adequate level. With sgrep one can simply do:
+
+   $ sgrep -e 'foo(X, 1, ...)' *.c
+
+Another solution is to use a compiler frontend and write a visitor on
+the abstract syntax tree that recognizes the complex pattern.
+Unfortunately this is also tedious to write as a compiler frontend is
+usually a large software and the abstract syntax tree is a complex
+structure.
+
+The idea of sgrep is to mix the convenience of grep with the correctness
+and precision of a compiler frontend.
+
+Note that sgrep is for very precise matching. Most of the time you would
+be fine with grep, but for the very few occasions where you need precise
+matching, then sgrep can be a useful "refiner".
+
+Synopsis
+=======================
+
+The synopsis is:
+
+   $ sgrep [-lang <lang>] [ -pvar <var> ] -e <pattern>  <files_or_dirs>
+
+For instance to find certain patterns of use of strstr, do: 
+
+   $ sgrep -e 'strstr(...) == false' *.php
+
+For now only PHP is supported.
+
+Features
+=======================
+
+Metavariables
+-------------------
+
+Expression Metavariables 
+~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+You can use *metavariables* that match any expression. 
+
+    $ sgrep -e 'foo(X)'   *.php 
+
+This will match code such as foo(1+1). 
+
+The metavariable has to start with a upper case letter (so that you
+can also match regular constants if you want) and optionally
+followed by _XXX.
+
+*NEW*: You can use multiple times the same metavariable in which case
+the pattern will match only if all the occurences of the metavariable
+have the same value. For instance
+
+   $ sgrep -e 'X && X' *.php
+
+will find all binary And operations where both operands are the same. 
+
+*NEW*: You can also use the -pvar flag of sgrep to print not the matched
+code but the matched metavariables. For instance
+
+   $ sgrep_php -pvar X -e 'X && X' *.php
+
+will print the content of the matched metavariable X. 
+
+Variable Metavariables 
+~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+If you want to match function calls with a PHP variable, use $X, $Y,
+or any uppercase letter as in the previous section (except $V as
+explained in the next section) as in:
+
+   $ sgrep -e 'foo($X)' *.php
+
+this will match foo($a), foo($b), but not foo(1) !! use foo(X) to
+match any expression.
+
+Lvalue Metavariables 
+~~~~~~~~~~~~~~~~~~~~~~~
+
+If you want to match not only variable but any kind of thing that can
+be a lvalue expression (variable, property access, field access), use
+$V as in
+
+   $ sgrep -e '$V->meth(...)' *.php
+
+this will match $foo->meth(1), $this->foo->meth(1). 
+
+Optional arguments 
+--------------------
+
+You can also use *'...'* in arguments at the end to say you dont care
+about the other args as in:
+
+    $ sgrep -e 'foo(1, ...)' 
+
+this will match foo(1), foo(1,2), etc. 
+
+
+Examples 
+===========
+
+
+You can write any expression as a pattern e.g.:
+
+    $ sgrep -e '1+X'  *.php
+    $ sgrep_php -e 'foo(bar(foobar(X, ...), ..., 2, "large", $X, $Y)))' *.php
+
+Here are example to find bugs: 
+
+   $ sgrep -e 'strstr(...) == false'
+   $ sgrep_php -e 'fbt($X)'
+   $ sgrep_php -e 'fbt(X . $Y)'
+   $ sgrep_php -e 'fbt($X . Y)'
+
+Speeding up things 
+====================
+
+sgrep is significantly slower than grep because it works on a more
+complex structure than a stream of characters, the abstract syntax
+tree. Nevertheless you can combine it with git grep piped to xargs
+to speedup things:
+
+  $ git grep -l foo |xargs sgrep -e 'foo(X, "large", ...)' 
+
+Emacs
+=======
+
+M-x sgrep
+
+FAQ
+======
+
+
