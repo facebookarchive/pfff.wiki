@@ -34,17 +34,17 @@ Global analysis
 
 - function callgraph
 - def/use of entities (functions, classes, methods, fields)
-- methods callgraph (handling self/parent, and ambiguities because
+- method callgraph (handling self/parent, and ambiguities because
   of imprecise analysis)
 - include analysis (can require to define an environment
   containing global settings to a project)
 - builtins analysis
+- TODO class analysis (requires dataflow in general)
+- TODO type inference (requires simplified IL and dataflow)
 
 - TODO interprocedural bottom-up analysis
 - TODO summary-based interprocedural analysis
 - TODO context sensitive interprocedural analysis
-- TODO class analysis (requires dataflow in general)
-- TODO type inference (requires simplified IL and dataflow)
 
 - emacs TAGS file generator
 - persistent storage (using berkeley DB or just single marshalled file)
@@ -98,13 +98,20 @@ Sgrep
 
 - expression matcher
 - metavariables
-- '...'
+- '...' in function calls
 - linear patterns
 - metavariables printing
+- TODO typed metavariables
+- TODO statement matcher
+- TODO full language matcher
+- TODO '...' between statements or entities
+
 
 Spatch
 =================
 
+- TODO syntactical sed for expressions
+- TODO +/- on any constructions (a la coccinelle)
 
 
 Visualization
@@ -114,7 +121,7 @@ Visualization
   Can see both the macro and micro organization of a project.
 
    * architecture/category of a file using color scheme
-   * label with different size and alpha value
+   * labels with different size and alpha value
    * thumbnail source view
    * summary of important entities of a file in the thumbnail source view
    * TODO anamorphic representation using importance of a file instead of
