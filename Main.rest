@@ -159,8 +159,8 @@ part2: [[http://www.youtube.com/watch?v=993pmNLY_VU]]
 Related work
 ------------------
 
-pfff is partially inspired by coccinelle, an advanced refactoring tool for C: 
-  [[http://coccinelle.lip6.fr/]]
+pfff is partially inspired by coccinelle, an advanced refactoring tool 
+for C [[http://coccinelle.lip6.fr/]]
 
 
 About OCaml
