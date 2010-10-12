@@ -162,6 +162,11 @@ Related work
 pfff is partially inspired by coccinelle, an advanced refactoring tool 
 for C [[http://coccinelle.lip6.fr/]]
 
+In the press
+------------------
+
+- [[http://lucato.it/pfff]]
+
 
 About OCaml
 ------------------
