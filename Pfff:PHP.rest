@@ -10,9 +10,9 @@ Introduction
 Tutorial
 =============
 
-Follow the installation instructions in install.txt.
-
-To search for PHP code patterns do for instance:
+Follow the installation instructions in install.txt in the source of pfff.
+Once pfff is compiled, to search for PHP code patterns 
+simply do for instance:
 
   $ ./sgrep -lang php -e 'false !== error_log(...)' /path/to/php/project/
 

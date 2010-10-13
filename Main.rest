@@ -26,9 +26,9 @@ pfff is also made of few tools:
   of source files and store the data in a database somewhere 
   (e.g. `/tmp/pfff_db/`)
 
-* `pfff_visual`, which is a gtk and cairo based source code 
-  visualizer/navigator/searcher leveraging
-  the information computed previously by `pfff_db_light`.
+* `pfff_visual`, a gtk and cairo based 
+  [[semantic source code visualizer/navigator/searcher|Pfff_visual]]
+  leveraging the information computed previously by `pfff_db_light`.
   See  [[Examples]] for screenshots of the tool applied to lots of
   different open source projects.
 
