@@ -1,1 +1,11 @@
-Pfff visual
+.. contents::
+
+=========================
+Semantic code visualizer
+=========================
+
+Introduction
+=======================
+
+pfff_visual is a semantic source code visualizer.
+
