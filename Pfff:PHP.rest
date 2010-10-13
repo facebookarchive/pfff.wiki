@@ -49,6 +49,8 @@ of the processed project. It should ouput something like
 You can also use the -with_info option if you decided to store the
 light database in a non-default location.
 
+See [[Pfff_visual]] for more information about pfff_visual.
+
 
 References
 =============
