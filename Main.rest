@@ -163,15 +163,18 @@ pfff is partially inspired by coccinelle, an advanced refactoring tool
 for C [[http://coccinelle.lip6.fr/]]
 
 Related research work:
+
 - [[http://research.microsoft.com/en-us/groups/hip/]]
 - SeeSoft
 
 Related old-school Unix tools:
+
 - ctags
 - cscope
 - lxr
 
 Related tools:
+
 - Source Insight
 
 In the press
