@@ -9,7 +9,7 @@ Introduction
 
 A recurring problem with the C/C++ parser included in pfff is
 the failure of the parser on code using certain cpp idioms.
-For instance with:
+For instance with::
 
      $ cat class.cpp 
      #define SLOT
@@ -19,7 +19,8 @@ For instance with:
      };
      int main() {}
 
-The parser will choke with:
+The parser will choke with::
+
      $ /pfff -dump_cpp_ml class.cpp > /dev/null
      parse error 
       = File "class.cpp", line 3, column 8,  charpos = 31
