@@ -30,8 +30,8 @@ Here are the pfff tools:
 * ``pfff_visual``, a gtk and cairo based semantic source code
   [[visualizer/navigator/searcher|Pfff_visual]]
   leveraging the information computed previously by ``pfff_db_light``.
-  See  [[Examples]] for screenshots of the tool applied to lots of
-  different open source projects.
+  See  [[Examples]] and [[Examples2]] for screenshots of the tool applied to 
+  lots of different open source projects.
 
 * ``sgrep``, [[a syntactical grep|Sgrep]], to make it easy to find precise
   code patterns
