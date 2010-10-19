@@ -19,8 +19,8 @@ Here are the pfff tools:
 * ``pfff``, a small command line program to test the
   different programming language parsers
 
-* ``pfff_db_light``, which does some global analysis on a set of source files
-  and store the data in a marshalled form in a file somewhere
+* ``pfff_db_light``, which does some simple global analysis on a set of source
+  files and store the data in a marshalled form in a file somewhere
   (e.g. ``/tmp/PFFF_DB.db``)
 
 * ``pfff_db``, which does some heavy language specific global analysis on a set
