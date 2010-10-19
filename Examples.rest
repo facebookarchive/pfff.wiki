@@ -35,6 +35,18 @@ Linux 0.01 (edu)
 
 [[images/pfff_linux_0.01_with_dbinfo2.jpg]]
 
+Linux 1.0 to 2.4
+~~~~~~~~~~~~~~~~~~~~~~
+
+[[images/pfff_linux_1.0_bl.jpg]]
+
+[[images/pfff_linux_2.0_bl.jpg]]
+
+[[images/pfff_linux_2.2_bl.jpg]]
+
+[[images/pfff_linux_2.4_bl.jpg]]
+
+
 NetBSD
 -----------------------
 
@@ -53,6 +65,8 @@ Hurd
 
 Xnu, MacOS
 -----------------------
+
+[[images/pfff_xnu_bl3.jpg]]
 
 Windows
 -----------------------
@@ -87,6 +101,8 @@ Minix 3 (edu)
 Racket/DrScheme
 -----------------------
 
+[[images/pfff_racket_bl3.jpg]]
+
 Squeak
 -----------------------
 
@@ -94,14 +110,22 @@ Squeak
 House (haskell OS)
 -----------------------
 
+[[images/pfff_lighthouse_bl.jpg]]
+
 Funk (OCaml OS)
 -----------------------
+
+[[images/pfff_funk_bl.jpg]]
 
 Mirage
 -----------------------
 
+[[images/pfff_mirage_bl3.jpg]]
+
 BeOS/Haiku
 -----------------------
+
+[[images/pfff_haiku_beos_bl.jpg]]
 
 
 Editors
@@ -118,6 +142,8 @@ Eclipse
 
 Nano (edu)
 -----------------------
+
+[[images/pfff_nano_with_dbinfo2.jpg]]
 
 Compilers
 =======================
@@ -151,6 +177,11 @@ Ghc
 
 [[images/pfff_ghc.jpg]]
 
+Hugs
+-----------------------
+
+[[images/pfff_hugs_bl3.jpg]]
+
 lcc (edu)
 -----------------------
 
@@ -164,23 +195,33 @@ tiniCC (edu)
 Merd
 -----------------------
 
+[[images/pfff_merd_bis.jpg]]
+
 Full development toolset
 =========================
 
-Mono
+Gnu
 ----------------------
-
-Jdk
-----------------------
-
-
-Mix development kit (edu)
----------------------------
 
 Bruce Evans dev86 (edu)
 ----------------------
 
 [[images/pfff_as_ld_bcc_86.jpg]]
+
+Mono
+----------------------
+
+[[images/pfff_mono_bl2.jpg]]
+
+Jdk
+----------------------
+
+[[images/pfff_openjdk_bl3.jpg]]
+
+Mix development kit (edu)
+---------------------------
+
+[[images/pfff_mdk_bis_bl.jpg]]
 
 Hardware
 =======================
@@ -189,6 +230,16 @@ Qemu
 -----------------------
 
 [[images/pfff_qemu.jpg]]
+
+Spim (edu)
+-----------------------
+
+[[images/pfff_spim_bl3.jpg]]
+
+znes
+-----------------------
+
+[[images/pfff_znes_bl3.jpg]]
 
 bootloader
 -----------------------
@@ -199,10 +250,26 @@ bootloader
 Programmer tools
 =======================
 
+darcs
+--------
+
+[[images/pfff_darcs_alt_bl.jpg]]
+
 git
 -----------------------
 
 [[images/pfff_git.jpg]]
+
+subversion
+-----------------------
+
+[[images/pfff_subversion_bl.jpg]]
+
+cvs
+-----------------------
+
+rcs
+-----------------------
 
 
 Make
@@ -215,42 +282,69 @@ Gdb
 
 [[images/pfff_gdb.jpg]]
 
+Valgrind
+-----------------------
+
+[[images/pfff_valgrind.jpg]]
+
 Coccinelle
 -----------------------
 
-..old: [[images/pfff_coccinelle_source.jpg]]
+.. old: [[images/pfff_coccinelle_source.jpg]]
 
 [[images/pfff_coccinelle_alt.jpg]]
 
-X
-=======================
-
-NanoX
-----------
-
-[[images/pfff_nanoX.jpg]]
-
-Libraries
+Core Libraries
 =======================
 
 glibc
 -----------------------
 
-dietlibc
+[[images/pfff_glibc_without_few_stuff.jpg]]
+
+dietlibc (edu)
 -----------------------
 
-uclibc
+[[images/pfff_dietlibc.jpg]]
+
+uclibc (edu)
 -----------------------
 
 [[images/pfff_uclibc.jpg]]
+
+Other Libraries
+=======================
 
 Gtk
 -----------------------
 
 [[images/pfff_gtk.jpg]]
 
+Mesa
+-----------------------
+
+TinyGL (edu)
+-----------------------
+
+[[images/pfff_tinyGL_with_dbinfo.jpg]]
+
+X
+=======================
+
+Xorg
+----------
+
+[[images/pfff_xorg_bl3.jpg]]
+
+
+NanoX (edu)
+--------------
+
+[[images/pfff_nanoX.jpg]]
+
+
 pfff
-=======
+======================
 
 [[images/pfff_pfff_source.jpg]]
 

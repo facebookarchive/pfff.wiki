@@ -13,6 +13,8 @@ Full desktop
 Kde
 ---------
 
+[[images/pfff_kde_3.jpg]]
+
 Gnome
 ---------
 
@@ -38,10 +40,15 @@ Descent
 Doom (edu)
 -----------------------
 
-Xpilot
+[[images/pfff_doom_with_dbinfo2.jpg]]
+
+Xpilot (edu)
 -----------------------
 
 [[images/pfff_xpilot.jpg]]
+
+Frozen bubble
+-----------------------
 
 
 Text processors
@@ -66,8 +73,12 @@ Chromium
 elinks (edu?)
 -----------------------
 
+[[images/pfff_elinks_bl3.jpg]]
+
 NCSA mosaic (edu)
 -----------------------
+
+[[images/pfff_ncsa_mosaic.jpg]]
 
 Office
 =======================
@@ -75,15 +86,24 @@ Office
 Koffice
 ---------
 
+[[images/pfff_koffice_3.jpg]]
+
 
 OpenOffice
 -----------
+
+[[images/pfff_open_office.jpg]]
 
 Microsoft Office
 ------------------
 
 PIM
 =======================
+
+Graphics
+=======================
+
+[[images/pfff_gimp.jpg]]
 
 Media
 =======================
@@ -93,6 +113,10 @@ Vlc
 
 [[images/pfff_vlc.jpg]]
 
+ffmpeg
+-----------------------
+
+[[images/pfff_ffmpeg.jpg]]
 
 Servers
 =======================
@@ -121,6 +145,11 @@ Sqlite
 Web stuff
 =======================
 
+dokuwiki
+-----------------------
+
+[[images/pfff_dokuwiki_alt_bl.jpg]]
+
 Rails
 -----------------------
 
@@ -142,6 +171,13 @@ findutils
 
 curl
 -----------------------
+
+[[images/pfff_curl_bis_bl.jpg]]
+
+Transmission
+-----------------------
+
+images/pfff_transmission_bl3.jpg
 
 Unison
 -----------------------
