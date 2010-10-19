@@ -127,7 +127,7 @@ On OCaml development
 Screenshots
 ------------------
 
-See also [[Examples]].
+See also [[Examples]] and [[Examples2]].
 
 Linux kernel
 ~~~~~~~~~~~~~~~
