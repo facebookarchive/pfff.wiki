@@ -98,15 +98,6 @@ Minix 3 (edu)
 
 [[images/pfff_minix3.jpg]]
 
-Racket/DrScheme
------------------------
-
-[[images/pfff_racket_bl3.jpg]]
-
-Squeak
------------------------
-
-
 House (haskell OS)
 -----------------------
 
@@ -217,6 +208,15 @@ Jdk
 ----------------------
 
 [[images/pfff_openjdk_bl3.jpg]]
+
+Racket/DrScheme
+-----------------------
+
+[[images/pfff_racket_bl3.jpg]]
+
+Squeak
+-----------------------
+
 
 Mix development kit (edu)
 ---------------------------
