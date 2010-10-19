@@ -6,7 +6,7 @@ Welcome to the pfff Wiki!
 Introduction
 ------------------
 
-pfff is mainly an OCaml API to write static analysis, dynamic
+pfff is a set of tools and APIs to write static analysis, dynamic
 analysis, code visualizations, code navigations, or style-preserving
 source-to-source transformations such as refactorings on source code.
 For now the effort is focused on PHP but there is preliminary support
@@ -14,36 +14,36 @@ for Javascript, C, C++, Java, Sql, and even TeX. There is also
 preliminary support for OCaml code so that pfff can be used on the
 code of pfff itself.
 
-pfff is also made of few tools:
+Here are the pfff tools:
 
-* `pfff`, which allows to test the different parsers on a single file
+* ``pfff``, which allows to test the different parsers on a single file
 
-* `pfff_db_light`, which does some global analysis on a set of source files and
-  store the data in a marshalled form in a file somewhere
-  (e.g. `/tmp/light_db.db`)
+* ``pfff_db_light``, which does some global analysis on a set of source files
+  and store the data in a marshalled form in a file somewhere
+  (e.g. ``/tmp/light_db.db``)
 
-* `pfff_db`, which does some heavy language specific global analysis on a set
+* ``pfff_db``, which does some heavy language specific global analysis on a set
   of source files and store the data in a database somewhere 
-  (e.g. `/tmp/pfff_db/`)
+  (e.g. ``/tmp/pfff_db/``)
 
-* `pfff_visual`, a gtk and cairo based 
+* ``pfff_visual``, a gtk and cairo based 
   [[semantic source code visualizer/navigator/searcher|Pfff_visual]]
-  leveraging the information computed previously by `pfff_db_light`.
+  leveraging the information computed previously by ``pfff_db_light``.
   See  [[Examples]] for screenshots of the tool applied to lots of
   different open source projects.
 
-* `sgrep`, [[a syntactical grep|Sgrep]], to make it easy to find precise
+* ``sgrep``, [[a syntactical grep|Sgrep]], to make it easy to find precise
   code patterns
 
-* `spatch`, [[a syntactical patch|Spatch]], to make it easy to refactor
+* ``spatch``, [[a syntactical patch|Spatch]], to make it easy to refactor
   code
 
-* `scheck`, a lint-like bug finder
+* ``scheck``, a lint-like bug finder
 
-* `pfff_tags`, a more precise [[Emacs tag generator|PfffTags]]
+* ``pfff_tags``, a more precise [[Emacs tag generator|PfffTags]]
 
 * other command line tools leveraging the information computed by
-  `pfff_db` such as a deadcode reaper, a test coverage generator, etc.
+  ``pfff_db`` such as a deadcode reaper, a test coverage generator, etc.
   
 
 
@@ -52,7 +52,7 @@ Download
 
 Click on the "Download Source" button in the top right of this window.
 
-If you have git installed on your machine you can also do:
+If you have git installed on your machine you can also do::
 
     $ git clone git://github.com/facebook/pfff.git
 
@@ -187,7 +187,7 @@ About OCaml
 ------------------
 
 OCaml may seem to be a weird choice. It's not a very popular language.
-But actually in the static analysis world, it is one of the most
+Nevertheless in the "static analysis world", it is one of the most
 popular langage. Researchers in Berkeley and Stanford are using OCaml
 for performing analysis of C code (e.g. Necula with CIL at Berkeley,
 Aiken with Saturn at Stanford), some type inferers for Ruby are
