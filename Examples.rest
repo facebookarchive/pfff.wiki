@@ -307,7 +307,7 @@ dietlibc (edu)
 
 [[images/pfff_dietlibc.jpg]]
 
-uclibc (edu)
+uclibc
 -----------------------
 
 [[images/pfff_uclibc.jpg]]
