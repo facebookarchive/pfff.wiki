@@ -35,6 +35,37 @@ NetBSD
 
 [[images/pfff_netbsd.jpg]]
 
+FreeBSD
+-----------------------
+
+OpenSolaris
+-----------------------
+
+hurd
+-----------------------
+
+[[images/pfff_hurd.jpg]]
+
+Xnu, MacOS
+-----------------------
+
+Windows
+-----------------------
+
+
+Full operating systems
+=======================
+
+Plan9
+-----------------------
+
+[[images/pfff_plan9.jpg]]
+
+[[images/pfff_plan9_cmd.jpg]]
+
+QNX
+-----------------------
+
 Minix 3
 -----------------------
 
@@ -45,17 +76,30 @@ xv6
 
 [[images/pfff_xv6_with_dbinfo2.jpg]]
 
-hurd
+Xinu
 -----------------------
 
-[[images/pfff_hurd.jpg]]
-
-Plan9
+Racket/DrScheme
 -----------------------
 
-[[images/pfff_plan9.jpg]]
+Squeak
+-----------------------
 
-[[images/pfff_plan9_cmd.jpg]]
+
+House
+-----------------------
+
+Efuns
+-----------------------
+
+[[images/pfff_efuns.jpg]]
+
+Mirage
+-----------------------
+
+BeOS/Haiku
+-----------------------
+
 
 Editors
 =======================
@@ -69,11 +113,8 @@ Emacs
 Eclipse
 -----------------------
 
-Efuns
+Nano
 -----------------------
-
-[[images/pfff_efuns.jpg]]
-
 
 Compilers
 =======================
@@ -116,6 +157,27 @@ tiniCC
 -----------------------
 
 [[images/pfff_tinycc.jpg]]
+
+Merd
+-----------------------
+
+Full development toolset
+=========================
+
+Mono
+----------------------
+
+Jdk
+----------------------
+
+
+Mix development kit
+----------------------
+
+Bruce Evans dev86
+----------------------
+
+[[images/pfff_as_ld_bcc_86.jpg]]
 
 Hardware
 =======================
@@ -161,6 +223,12 @@ NanoX
 Libraries
 =======================
 
+glibc
+-----------------------
+
+dietlibc
+-----------------------
+
 uclibc
 -----------------------
 
@@ -171,7 +239,6 @@ Gtk
 -----------------------
 
 [[images/pfff_gtk.jpg]]
-
 
 
 Text processors
@@ -216,6 +283,12 @@ Chromium
 
 [[images/pfff_chromium.jpg]]
 
+elinks
+-----------------------
+
+NCSA mosaic
+-----------------------
+
 Office
 =======================
 
@@ -229,6 +302,16 @@ Vlc
 -----------------------
 
 [[images/pfff_vlc.jpg]]
+
+Full desktop
+=======================
+
+Kde
+---------
+
+Gnome
+---------
+
 
 Servers
 =======================
@@ -267,13 +350,18 @@ findutils
 
 [[images/pfff_findutils.jpg]]
 
+curl
+-----------------------
+
 Unison
 -----------------------
 
 Coccinelle
 -----------------------
 
-[[images/pfff_coccinelle_source.jpg]]
+..old: [[images/pfff_coccinelle_source.jpg]]
+
+[[images/pfff_coccinelle_alt.jpg]]
 
 Hadoop
 -----------------------
