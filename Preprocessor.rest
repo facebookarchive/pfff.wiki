@@ -47,20 +47,57 @@ attributes, etc. This is documented here:
 http://padator.org/papers/yacfe-cc09.pdf
 
 
-The macro file
+Supported idioms
+=================
+
+The macro file hook
 =======================
 
 TODO Use -D or -macro_file.
 
-Infering the macro file
-=========================
+TODO new semantics for the -macro_file option, by default now expand macros
+only when necessary. 
 
-TODO 
+Partial expansion
+----------------------
+
+TODO Handling of expanded code containing ##. Now compute the 
+result.
+
+TODO do expansion of macros only when needed when
+have actually a parse error and also leverage the definition of macros
+in the parsed file (or in a optional_standard.h file passed as a parameter).
+This should reduce the need for many hardcoded definitions in standard.h
+
+Special macro keywords 
+----------------------
+
+TODO YACFE_IDENT_BUILDER
+
+The macro file "builtins"
+==========================
+
+TODO To force use the -macro_file_builtins option instead.
+
+
+Help generating the macro file
+===============================
+
+TODO top 10 recurring problematic macros
+Consider the ident tokens also in the 2 lines before the error line for the 
+10-most-problematic-parsing-errors diagnostic
+
+TODO a new -extract_macros command line action to help the parser. Works with
+  the -macro_file option. e.g. 
+    $ ./spatch -extract_macros ~/linux > /tmp/alldefs.h
+    $ ./spatch -macro_file /tmp/alldefs.h -sp_file foo.cocci -dir ~/linux
+
 
 Debugging parsing errors
 ==========================
 
-TODO
+TODO -verbose_parsing 
+
 
 
 References
