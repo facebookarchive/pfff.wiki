@@ -7,12 +7,17 @@ Visualization Examples
 Introduction
 =======================
 
-Those screenshots of pfff_visual were taken with the -ss 1 flag to
+The screenshots below of pfff_visual were taken with the -ss 1 flag to
 generate small screen size windows. Using pfff_visual on a big monitor
 will give better pictures and will also allow you to interactively
 navigate and search the codebase.
 
-See also [[Main]].
+Some software below have the ``(edu)`` tag meaning they have IMHO an
+educational value by being small and/or elegant.
+
+This page contains more developer-oriented and core software.
+See [[Examples2]] for more user-oriented software.
+See also [[Main]] for documentation on pfff.
 
 Kernels
 =======================
@@ -25,7 +30,7 @@ Linux 2.6
 
 [[images/pfff_linux.jpg]]
 
-Linux 0.01
+Linux 0.01 (edu)
 ~~~~~~~~~~~~~~~~~~~~~~
 
 [[images/pfff_linux_0.01_with_dbinfo2.jpg]]
@@ -41,7 +46,7 @@ FreeBSD
 OpenSolaris
 -----------------------
 
-hurd
+Hurd
 -----------------------
 
 [[images/pfff_hurd.jpg]]
@@ -66,18 +71,18 @@ Plan9
 QNX
 -----------------------
 
-Minix 3
------------------------
-
-[[images/pfff_minix3.jpg]]
-
-xv6
+Xv6 (edu)
 -----------------------
 
 [[images/pfff_xv6_with_dbinfo2.jpg]]
 
-Xinu
+Xinu (edu)
 -----------------------
+
+Minix 3 (edu)
+-----------------------
+
+[[images/pfff_minix3.jpg]]
 
 Racket/DrScheme
 -----------------------
@@ -86,13 +91,11 @@ Squeak
 -----------------------
 
 
-House
+House (haskell OS)
 -----------------------
 
-Efuns
+Funk (OCaml OS)
 -----------------------
-
-[[images/pfff_efuns.jpg]]
 
 Mirage
 -----------------------
@@ -113,7 +116,7 @@ Emacs
 Eclipse
 -----------------------
 
-Nano
+Nano (edu)
 -----------------------
 
 Compilers
@@ -148,12 +151,12 @@ Ghc
 
 [[images/pfff_ghc.jpg]]
 
-lcc
+lcc (edu)
 -----------------------
 
 [[images/pfff_lcc.jpg]]
 
-tiniCC
+tiniCC (edu)
 -----------------------
 
 [[images/pfff_tinycc.jpg]]
@@ -171,10 +174,10 @@ Jdk
 ----------------------
 
 
-Mix development kit
-----------------------
+Mix development kit (edu)
+---------------------------
 
-Bruce Evans dev86
+Bruce Evans dev86 (edu)
 ----------------------
 
 [[images/pfff_as_ld_bcc_86.jpg]]
@@ -212,6 +215,13 @@ Gdb
 
 [[images/pfff_gdb.jpg]]
 
+Coccinelle
+-----------------------
+
+..old: [[images/pfff_coccinelle_source.jpg]]
+
+[[images/pfff_coccinelle_alt.jpg]]
+
 X
 =======================
 
@@ -234,152 +244,10 @@ uclibc
 
 [[images/pfff_uclibc.jpg]]
 
-
 Gtk
 -----------------------
 
 [[images/pfff_gtk.jpg]]
-
-
-Text processors
-=======================
-
-TeX
------------------------
-
-Graphviz
------------------------
-
-[[images/pfff_graphviz.jpg]]
-
-Games
-=======================
-
-Quake 3
------------------------
-
-[[images/pfff_quake3.jpg]]
-
-Descent
------------------------
-
-[[images/pfff_descent.jpg]]
-
-Xpilot
------------------------
-
-[[images/pfff_xpilot.jpg]]
-
-Browsers
-=======================
-
-Firefox
------------------------
-
-[[images/pfff_firefox.jpg]]
-
-Chromium
------------------------
-
-[[images/pfff_chromium.jpg]]
-
-elinks
------------------------
-
-NCSA mosaic
------------------------
-
-Office
-=======================
-
-PIM
-=======================
-
-Media
-=======================
-
-Vlc
------------------------
-
-[[images/pfff_vlc.jpg]]
-
-Full desktop
-=======================
-
-Kde
----------
-
-Gnome
----------
-
-
-Servers
-=======================
-
-Mysql
------------------------
-
-[[images/pfff_mysql.jpg]]
-
-Apache
------------------------
-
-[[images/pfff_apache.jpg]]
-
-Web stuff
-=======================
-
-Rails
------------------------
-
-[[images/pfff_rails.jpg]]
-
-
-
-
-Misc
-=====
-
-coreutils
------------------------
-
-[[images/pfff_coreutils.jpg]]
-
-findutils
------------------------
-
-[[images/pfff_findutils.jpg]]
-
-curl
------------------------
-
-Unison
------------------------
-
-Coccinelle
------------------------
-
-..old: [[images/pfff_coccinelle_source.jpg]]
-
-[[images/pfff_coccinelle_alt.jpg]]
-
-Hadoop
------------------------
-
-[[images/pfff_hadoop.jpg]]
-
-Lucene
------------------------
-
-[[images/pfff_lucene.jpg]]
-
-Sqlite
------------------------
-
-[[images/pfff_sqlite.jpg]]
-
-Facebook
------------------------
 
 pfff
 =======
