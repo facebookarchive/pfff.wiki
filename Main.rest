@@ -6,7 +6,7 @@ Welcome to the pfff Wiki!
 Introduction
 ------------------
 
-pfff is a set of tools and APIs to write static analysis, dynamic
+pfff is a set of tools and APIs to perform some static analysis, dynamic
 analysis, code visualizations, code navigations, or style-preserving
 source-to-source transformations such as refactorings on source code.
 For now the effort is focused on PHP but there is preliminary support
@@ -16,18 +16,19 @@ code of pfff itself.
 
 Here are the pfff tools:
 
-* ``pfff``, which allows to test the different parsers on a single file
+* ``pfff``, a small command line program to test the
+  different programming language parsers
 
 * ``pfff_db_light``, which does some global analysis on a set of source files
   and store the data in a marshalled form in a file somewhere
-  (e.g. ``/tmp/light_db.db``)
+  (e.g. ``/tmp/PFFF_DB.db``)
 
 * ``pfff_db``, which does some heavy language specific global analysis on a set
   of source files and store the data in a database somewhere 
   (e.g. ``/tmp/pfff_db/``)
 
-* ``pfff_visual``, a gtk and cairo based 
-  [[semantic source code visualizer/navigator/searcher|Pfff_visual]]
+* ``pfff_visual``, a gtk and cairo based semantic source code
+  [[visualizer/navigator/searcher|Pfff_visual]]
   leveraging the information computed previously by ``pfff_db_light``.
   See  [[Examples]] for screenshots of the tool applied to lots of
   different open source projects.
