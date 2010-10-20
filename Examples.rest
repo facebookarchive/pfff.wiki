@@ -173,8 +173,17 @@ Efuns (OCaml editor)
 
 [[images/pfff_efuns.jpg]]
 
+images/pfff_cameleon.jpg
+
+Cameleon (OCaml editor)
+-----------------------
+
+[[images/pfff_cameleon.jpg]]
+
 Yi (Haskell editor)
 -----------------------
+
+[[images/pfff_yi.jpg]]
 
 Compilers
 =======================
