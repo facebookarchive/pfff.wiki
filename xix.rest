@@ -1,1 +1,101 @@
-xix
+.. contents::
+
+=======================
+XiX
+=======================
+
+Introduction
+=======================
+
+Xix is Xix.
+
+Existing software
+=======================
+
+[[images/pfff_EDU.jpg]]
+
+[[images/pfff_EDU2.jpg]]
+
+
+.. [[images/pfff_all.jpg]]
+
+[[images/pfff_all2.jpg]]
+
+Good basis
+=======================
+
+Spim (edu)
+-----------------------
+
+.. images/pfff_spim.jpg
+
+[[images/pfff_spim_bl3.jpg]]
+
+Xv6 (edu)
+-----------------------
+
+.. [[images/pfff_xv6_with_dbinfo2.jpg]]
+
+[[images/pfff_xix_xv6_4.jpg]]
+
+Bruce Evans dev86 (edu)
+----------------------
+
+[[images/pfff_as_ld_bcc_86.jpg]]
+
+
+
+lcc (edu)
+-----------------------
+
+.. [[images/pfff_lcc.jpg]]
+
+[[images/pfff_lcc_with_dbinfo2.jpg]]
+
+Min-caml (edu)
+-----------------------
+
+[[images/pfff_mincaml2.jpg]]
+
+.. [[images/pfff_mincaml.jpg]]
+
+Mix development kit (edu)
+---------------------------
+
+.. images/pfff_mdk.jpg
+
+[[images/pfff_mdk_bis_bl.jpg]]
+
+dietlibc (edu)
+-----------------------
+
+[[images/pfff_dietlibc.jpg]]
+
+NanoX (edu)
+--------------
+
+[[images/pfff_nanoX.jpg]]
+
+Efuns (edu)
+-----------------------
+
+[[images/pfff_efuns.jpg]]
+
+Pfff (edu)
+-----------------------
+
+[[images/pfff_pfff_source.jpg]]
+
+Xpilot (edu)
+-----------------------
+
+[[images/pfff_xpilot.jpg]]
+
+elinks (edu?)
+-----------------------
+
+.. images/pfff_elinks.jpg
+.. images/pfff_elinks_bl.jpg
+
+[[images/pfff_elinks_bl3.jpg]]
+

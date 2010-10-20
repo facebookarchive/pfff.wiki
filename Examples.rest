@@ -262,7 +262,9 @@ tinyCC (edu)
 Min-caml (edu)
 -----------------------
 
-[[images/pfff_mincaml.jpg]]
+[[images/pfff_mincaml2.jpg]]
+
+.. [[images/pfff_mincaml.jpg]]
 
 
 
