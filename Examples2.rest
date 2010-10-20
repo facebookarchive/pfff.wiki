@@ -20,6 +20,7 @@ Kde
 Gnome
 ---------
 
+
 Efuns (edu)
 -----------------------
 
@@ -48,9 +49,6 @@ Xpilot (edu)
 -----------------------
 
 [[images/pfff_xpilot.jpg]]
-
-Frozen bubble
------------------------
 
 
 Text processors
@@ -107,12 +105,37 @@ Microsoft Office
 PIM
 =======================
 
+.. kdepim, evolution ? opie ?
+
+Groupware
+=======================
+
+Evolution
+-----------
+
+[[images/pfff_evolution.jpg]]
+
+
+Mono Calendar
+--------------
+
+[[images/pfff_monocalendar.jpg]]
+
+
+Art creation
+=======================
+
+Blender
+----------
+
+.. images/pfff_blender.jpg
+[[images/pfff_blender_bl.jpg]]
+
+
 Graphics
 =======================
 
-[[images/pfff_gimp.jpg]]
-
-Media
+Media players
 =======================
 
 Vlc
@@ -125,12 +148,18 @@ ffmpeg
 
 [[images/pfff_ffmpeg.jpg]]
 
+Gimp 
+-----
+
+[[images/pfff_gimp.jpg]]
+
 xmms
 -------
 
 .. images/pfff_xmms.jpg
 
 [[images/pfff_xmms_bl3.jpg]]
+
 
 Servers
 =======================
@@ -161,29 +190,26 @@ Sqlite
 
 [[images/pfff_sqlite.jpg]]
 
-Web framework
-=======================
+Web infrastructure
+====================
 
-dokuwiki
+Hadoop
 -----------------------
 
-.. images/pfff_dokuwiki_bl2.jpg
-.. images/pfff_dokuwiki_bl.jpg
+[[images/pfff_hadoop.jpg]]
 
-[[images/pfff_dokuwiki_alt_bl.jpg]]
-
-Rails
+Lucene
 -----------------------
 
-[[images/pfff_rails.jpg]]
+[[images/pfff_lucene.jpg]]
 
-Igniter
----------
+Glimpse
+-----------------------
 
-.. images/pfff_code_igniter.jpg
-[[images/pfff_codeigniter_bl.jpg]]
+[[images/pfff_glimpse.jpg]]
 
-Web tools
+
+Network tools
 =======================
 
 curl
@@ -201,6 +227,59 @@ Transmission
 [[images/pfff_transmission_bl3.jpg]]
 
 
+Web framework
+=======================
+
+Rails
+-----------------------
+
+[[images/pfff_rails.jpg]]
+
+Django
+---------
+
+Igniter
+---------
+
+.. images/pfff_code_igniter.jpg
+[[images/pfff_codeigniter_bl.jpg]]
+
+
+Other compilers/interpreters
+===============================
+
+R
+---
+
+.. images/pfff_r_project.jpg
+.. images/pfff_r_project_bl.jpg
+
+[[images/pfff_r_project_bl3.jpg]]
+
+Bigloo
+----------
+
+.. ugly images/pfff_bigloo.jpg
+
+Guile
+----------
+
+.. images/pfff_guile.jpg
+
+[[images/pfff_guile_bl.jpg]]
+
+Jikes
+-------
+
+[[images/pfff_jikes.jpg]]
+
+.. acl2
+.. images/pfff_acl2.jpg
+.. images/pfff_acl2_bl.jpg
+
+.. spin
+.. images/pfff_spin.jpg
+
 Misc
 =====
 
@@ -212,30 +291,18 @@ Graphviz
 
 [[images/pfff_graphviz.jpg]]
 
-Hadoop
------------------------
-
-[[images/pfff_hadoop.jpg]]
-
-Lucene
------------------------
-
-[[images/pfff_lucene.jpg]]
-
-R
----
-
-.. images/pfff_r_project.jpg
-.. images/pfff_r_project_bl.jpg
-
-[[images/pfff_r_project_bl3.jpg]]
-
-
 Wine
 -----------------------
 
 .. images/pfff_wine.jpg
 [[images/pfff_wine_bl3.jpg]]
+
+Mame
+-----------------------
+
+.. images/pfff_mame.jpg
+
+[[images/pfff_mame_bl.jpg]]
 
 Facebook
 -----------------------

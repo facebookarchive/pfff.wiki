@@ -87,6 +87,8 @@ Funk (OCaml kernel)
 .. images/pfff_funk.jpg
 [[images/pfff_funk_bl.jpg]]
 
+.. pebble
+.. images/pfff_pebble_os.jpg
 
 Full operating systems
 =======================
@@ -160,6 +162,14 @@ Nano (edu)
 [[images/pfff_nano_with_dbinfo2.jpg]]
 
 Qemacs
+-----------------------
+
+Efuns (OCaml editor)
+-----------------------
+
+[[images/pfff_efuns.jpg]]
+
+Yi (Haskell editor)
 -----------------------
 
 Compilers
@@ -264,6 +274,11 @@ Racket/DrScheme
 Squeak
 -----------------------
 
+Mjolner/Beta
+-----------------------
+
+[[images/pfff_mjolner_beta.jpg]]
+
 
 Mix development kit (edu)
 ---------------------------
@@ -356,6 +371,16 @@ Ctags/scsope
 ..	images/pfff_cscope.jpg
 .. images/pfff_ctags.jpg
 
+.. sparse
+.. images/pfff_sparse.jpg
+
+dokuwiki
+-----------------------
+
+.. images/pfff_dokuwiki_bl2.jpg
+.. images/pfff_dokuwiki_bl.jpg
+
+[[images/pfff_dokuwiki_alt_bl.jpg]]
 
 
 Coccinelle
