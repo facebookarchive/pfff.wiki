@@ -226,7 +226,7 @@ lcc (edu)
 
 [[images/pfff_lcc_with_dbinfo2.jpg]]
 
-tiniCC (edu)
+tinyCC (edu)
 -----------------------
 
 [[images/pfff_tinycc.jpg]]
