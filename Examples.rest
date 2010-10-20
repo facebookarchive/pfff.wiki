@@ -15,7 +15,7 @@ navigate and search the codebase.
 Some software below have the ``(edu)`` tag meaning they have IMHO an
 educational value by being small and/or elegant.
 
-This page contains more developer-oriented and core software.
+This page contains developer-oriented and core software.
 See [[Examples2]] for more user-oriented software.
 See also [[Main]] for documentation on pfff.
 
@@ -85,7 +85,8 @@ Plan9
 Xv6 (edu)
 -----------------------
 
-[[images/pfff_xv6_with_dbinfo2.jpg]]
+.. [[images/pfff_xv6_with_dbinfo2.jpg]]
+[[images/pfff_xix_xv6_4.jpg]]
 
 Xinu (edu)
 -----------------------
