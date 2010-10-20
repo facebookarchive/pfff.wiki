@@ -219,6 +219,13 @@ Hugs
 
 [[images/pfff_hugs_bl3.jpg]]
 
+Merd
+-----------------------
+
+.. images/pfff_merd.jpg
+
+[[images/pfff_merd_bis.jpg]]
+
 lcc (edu)
 -----------------------
 
@@ -231,12 +238,6 @@ tinyCC (edu)
 
 [[images/pfff_tinycc.jpg]]
 
-Merd
------------------------
-
-.. images/pfff_merd.jpg
-
-[[images/pfff_merd_bis.jpg]]
 
 Full development toolset
 =========================
@@ -309,13 +310,6 @@ Spim (edu)
 
 [[images/pfff_spim_bl3.jpg]]
 
-znes
------------------------
-
-.. images/pfff_zsnes.jpg
-
-[[images/pfff_znes_bl3.jpg]]
-
 bootloader
 -----------------------
 
@@ -382,7 +376,7 @@ Ctags/scsope
 .. sparse
 .. images/pfff_sparse.jpg
 
-dokuwiki
+Dokuwiki
 -----------------------
 
 .. images/pfff_dokuwiki_bl2.jpg

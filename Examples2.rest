@@ -306,6 +306,14 @@ Mame
 
 [[images/pfff_mame_bl.jpg]]
 
+znes
+-----------------------
+
+.. images/pfff_zsnes.jpg
+
+[[images/pfff_znes_bl3.jpg]]
+
+
 Facebook
 -----------------------
 
