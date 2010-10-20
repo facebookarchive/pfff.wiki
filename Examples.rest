@@ -115,6 +115,8 @@ Xv6 (edu)
 Xinu (edu)
 -----------------------
 
+[[images/pfff_xinu.jpg]]
+
 Minix 3 (edu)
 -----------------------
 
@@ -150,6 +152,8 @@ Emacs
 
 Vim
 -----------------------
+
+[[images/pfff_vim.jpg]]
 
 Eclipse
 -----------------------
@@ -240,7 +244,9 @@ Full development toolset
 Gnu
 ----------------------
 
-[[images/pfff_binutils.jpg]]
+.. [[images/pfff_binutils.jpg]]
+
+[[images/pfff_gnu_dev.jpg]]
 
 Bruce Evans dev86 (edu)
 ----------------------
@@ -371,6 +377,8 @@ Ctags/scsope
 ..	images/pfff_cscope.jpg
 .. images/pfff_ctags.jpg
 
+[[images/pfff_ctags_cscope.jpg]]
+
 .. sparse
 .. images/pfff_sparse.jpg
 
@@ -459,6 +467,9 @@ Gnu utilities
 
 .. [[images/pfff_coreutils.jpg]]
 .. [[images/pfff_findutils.jpg]]
+.. + sed, tar, gzip, etc
+
+[[images/pfff_gnu_utils.jpg]]
 
 
 pfff
