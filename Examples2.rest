@@ -13,6 +13,8 @@ Full desktop
 Kde
 ---------
 
+.. images/pfff_kde.jpg
+
 [[images/pfff_kde_3.jpg]]
 
 Gnome
@@ -73,6 +75,9 @@ Chromium
 elinks (edu?)
 -----------------------
 
+.. images/pfff_elinks.jpg
+.. images/pfff_elinks_bl.jpg
+
 [[images/pfff_elinks_bl3.jpg]]
 
 NCSA mosaic (edu)
@@ -85,6 +90,8 @@ Office
 
 Koffice
 ---------
+
+.. images/pfff_koffice.jpg
 
 [[images/pfff_koffice_3.jpg]]
 
@@ -118,6 +125,13 @@ ffmpeg
 
 [[images/pfff_ffmpeg.jpg]]
 
+xmms
+-------
+
+.. images/pfff_xmms.jpg
+
+[[images/pfff_xmms_bl3.jpg]]
+
 Servers
 =======================
 
@@ -137,16 +151,24 @@ Mysql
 Postgres
 -----------------------
 
+.. images/pfff_postgres.jpg
+.. images/pfff_postgres_bl.jpg
+
+[[images/pfff_postgres_bl3.jpg]]
+
 Sqlite
 -----------------------
 
 [[images/pfff_sqlite.jpg]]
 
-Web stuff
+Web framework
 =======================
 
 dokuwiki
 -----------------------
+
+.. images/pfff_dokuwiki_bl2.jpg
+.. images/pfff_dokuwiki_bl.jpg
 
 [[images/pfff_dokuwiki_alt_bl.jpg]]
 
@@ -155,29 +177,32 @@ Rails
 
 [[images/pfff_rails.jpg]]
 
+Igniter
+---------
 
-Misc
-=====
+.. images/pfff_code_igniter.jpg
+[[images/pfff_codeigniter_bl.jpg]]
 
-coreutils
------------------------
-
-[[images/pfff_coreutils.jpg]]
-
-findutils
------------------------
-
-[[images/pfff_findutils.jpg]]
+Web tools
+=======================
 
 curl
 -----------------------
 
+.. images/pfff_curl.jpg
 [[images/pfff_curl_bis_bl.jpg]]
 
 Transmission
 -----------------------
 
-images/pfff_transmission_bl3.jpg
+.. images/pfff_transmission.jpg
+.. images/pfff_transmission_bis.jpg
+
+[[images/pfff_transmission_bl3.jpg]]
+
+
+Misc
+=====
 
 Unison
 -----------------------
@@ -197,6 +222,20 @@ Lucene
 
 [[images/pfff_lucene.jpg]]
 
+R
+---
+
+.. images/pfff_r_project.jpg
+.. images/pfff_r_project_bl.jpg
+
+[[images/pfff_r_project_bl3.jpg]]
+
+
+Wine
+-----------------------
+
+.. images/pfff_wine.jpg
+[[images/pfff_wine_bl3.jpg]]
 
 Facebook
 -----------------------

@@ -33,6 +33,8 @@ Linux 2.6
 Linux 0.01 (edu)
 ~~~~~~~~~~~~~~~~~~~~~~
 
+.. images/pfff_linux_0.01.jpg
+
 [[images/pfff_linux_0.01_with_dbinfo2.jpg]]
 
 Linux 1.0 to 2.4
@@ -46,6 +48,12 @@ Linux 1.0 to 2.4
 
 [[images/pfff_linux_2.4_bl.jpg]]
 
+
+.. images/pfff_linux_1.0.jpg
+.. images/pfff_linux_2.0.jpg
+.. images/pfff_linux_2.2.jpg
+.. images/pfff_linux_2.4.jpg
+.. images/pfff_linux_bl.jpg
 
 NetBSD
 -----------------------
@@ -66,10 +74,18 @@ Hurd
 Xnu, MacOS
 -----------------------
 
+.. images/pfff_xnu.jpg
+
 [[images/pfff_xnu_bl3.jpg]]
 
 Windows
 -----------------------
+
+Funk (OCaml kernel)
+-----------------------
+
+.. images/pfff_funk.jpg
+[[images/pfff_funk_bl.jpg]]
 
 
 Full operating systems
@@ -82,10 +98,16 @@ Plan9
 
 [[images/pfff_plan9_cmd.jpg]]
 
+BeOS/Haiku
+-----------------------
+
+[[images/pfff_haiku_beos_bl.jpg]]
+
 Xv6 (edu)
 -----------------------
 
 .. [[images/pfff_xv6_with_dbinfo2.jpg]]
+
 [[images/pfff_xix_xv6_4.jpg]]
 
 Xinu (edu)
@@ -99,22 +121,19 @@ Minix 3 (edu)
 House (haskell OS)
 -----------------------
 
+.. images/pfff_lighthouse.jpg
+.. images/pfff_lighthouse_bis.jpg
+
 [[images/pfff_lighthouse_bl.jpg]]
 
-Funk (OCaml OS)
------------------------
+Mirage (OCaml "platform")
+--------------------------
 
-[[images/pfff_funk_bl.jpg]]
-
-Mirage
------------------------
+.. images/pfff_mirage_bl.jpg
+.. images/pfff_mirage_without_ocaml.jpg
 
 [[images/pfff_mirage_bl3.jpg]]
 
-BeOS/Haiku
------------------------
-
-[[images/pfff_haiku_beos_bl.jpg]]
 
 
 Editors
@@ -123,8 +142,12 @@ Editors
 Emacs
 -----------------------
 
-[[images/pfff_emacs.jpg]]
+.. [[images/pfff_emacs.jpg]]
 
+[[images/pfff_emacs_bl.jpg]]
+
+Vim
+-----------------------
 
 Eclipse
 -----------------------
@@ -135,6 +158,9 @@ Nano (edu)
 -----------------------
 
 [[images/pfff_nano_with_dbinfo2.jpg]]
+
+Qemacs
+-----------------------
 
 Compilers
 =======================
@@ -153,10 +179,13 @@ gcc
 
 [[images/pfff_gcc.jpg]]
 
-binutils
+Flex/bison
 -----------------------
 
-[[images/pfff_binutils.jpg]]
+.. images/pfff_flex_bison.jpg
+
+[[images/pfff_flex_bison_bis.jpg]]
+
 
 LLVM
 -----------------------
@@ -171,12 +200,17 @@ Ghc
 Hugs
 -----------------------
 
+.. images/pfff_hugs.jpg
+.. images/pfff_hugs_bis.jpg
+
 [[images/pfff_hugs_bl3.jpg]]
 
 lcc (edu)
 -----------------------
 
-[[images/pfff_lcc.jpg]]
+.. [[images/pfff_lcc.jpg]]
+
+[[images/pfff_lcc_with_dbinfo2.jpg]]
 
 tiniCC (edu)
 -----------------------
@@ -186,6 +220,8 @@ tiniCC (edu)
 Merd
 -----------------------
 
+.. images/pfff_merd.jpg
+
 [[images/pfff_merd_bis.jpg]]
 
 Full development toolset
@@ -193,6 +229,8 @@ Full development toolset
 
 Gnu
 ----------------------
+
+[[images/pfff_binutils.jpg]]
 
 Bruce Evans dev86 (edu)
 ----------------------
@@ -202,15 +240,24 @@ Bruce Evans dev86 (edu)
 Mono
 ----------------------
 
+.. images/pfff_mono.jpg
+.. images/pfff_mono_bl.jpg
+
 [[images/pfff_mono_bl2.jpg]]
 
 Jdk
 ----------------------
 
+.. images/pfff_openjdk.jpg
+.. images/pfff_openjdk_bl.jpg
+
 [[images/pfff_openjdk_bl3.jpg]]
 
 Racket/DrScheme
 -----------------------
+
+.. images/pfff_racket.jpg
+.. images/pfff_racket_bl.jpg
 
 [[images/pfff_racket_bl3.jpg]]
 
@@ -221,7 +268,10 @@ Squeak
 Mix development kit (edu)
 ---------------------------
 
+.. images/pfff_mdk.jpg
+
 [[images/pfff_mdk_bis_bl.jpg]]
+
 
 Hardware
 =======================
@@ -234,10 +284,14 @@ Qemu
 Spim (edu)
 -----------------------
 
+.. images/pfff_spim.jpg
+
 [[images/pfff_spim_bl3.jpg]]
 
 znes
 -----------------------
+
+.. images/pfff_zsnes.jpg
 
 [[images/pfff_znes_bl3.jpg]]
 
@@ -253,6 +307,9 @@ Programmer tools
 darcs
 --------
 
+.. images/pfff_darcs.jpg
+.. images/pfff_darcs_bl.jpg
+
 [[images/pfff_darcs_alt_bl.jpg]]
 
 git
@@ -263,13 +320,19 @@ git
 subversion
 -----------------------
 
+.. images/pfff_subversion.jpg
+
 [[images/pfff_subversion_bl.jpg]]
 
 cvs
 -----------------------
 
+[[images/pfff_cvs.jpg]]
+
 rcs
 -----------------------
+
+[[images/pfff_rcs_with_dbinfo2.jpg]]
 
 
 Make
@@ -287,6 +350,14 @@ Valgrind
 
 [[images/pfff_valgrind.jpg]]
 
+Ctags/scsope
+-----------------------
+
+..	images/pfff_cscope.jpg
+.. images/pfff_ctags.jpg
+
+
+
 Coccinelle
 -----------------------
 
@@ -302,23 +373,26 @@ glibc
 
 [[images/pfff_glibc_without_few_stuff.jpg]]
 
-dietlibc (edu)
------------------------
-
-[[images/pfff_dietlibc.jpg]]
-
 uclibc
 -----------------------
 
 [[images/pfff_uclibc.jpg]]
 
+dietlibc (edu)
+-----------------------
+
+[[images/pfff_dietlibc.jpg]]
+
 Other Libraries
 =======================
 
-Gtk
+Cairo
 -----------------------
 
-[[images/pfff_gtk.jpg]]
+Dbus
+-----------------------
+
+[[images/pfff_dbus.jpg]]
 
 Mesa
 -----------------------
@@ -328,11 +402,20 @@ TinyGL (edu)
 
 [[images/pfff_tinyGL_with_dbinfo.jpg]]
 
+Gtk
+-----------------------
+
+[[images/pfff_gtk.jpg]]
+
 X
 =======================
 
 Xorg
 ----------
+
+.. images/pfff_xorg.jpg
+.. images/pfff_xorg_bis.jpg
+.. images/pfff_xorg_bl.jpg
 
 [[images/pfff_xorg_bl3.jpg]]
 
@@ -343,8 +426,19 @@ NanoX (edu)
 [[images/pfff_nanoX.jpg]]
 
 
+Core utilities
+=======================
+
+Gnu utilities
+---------------
+
+.. [[images/pfff_coreutils.jpg]]
+.. [[images/pfff_findutils.jpg]]
+
+
 pfff
 ======================
 
 [[images/pfff_pfff_source.jpg]]
+
 
