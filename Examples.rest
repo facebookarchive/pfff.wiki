@@ -105,6 +105,15 @@ BeOS/Haiku
 
 [[images/pfff_haiku_beos_bl.jpg]]
 
+Android
+-----------------------
+
+[[images/pfff_android.jpg]]
+
+GPE
+-----------------------
+
+
 Xv6 (edu)
 -----------------------
 
@@ -165,17 +174,19 @@ Nano (edu)
 
 [[images/pfff_nano_with_dbinfo2.jpg]]
 
-Qemacs
+Qemacs (edu)
 -----------------------
+
+[[images/pfff_qemacs.jpg]]
 
 Efuns (OCaml editor)
 -----------------------
 
-[[images/pfff_efuns.jpg]]
+[[images/pfff_efuns_efuns.jpg]]
 
-images/pfff_cameleon.jpg
+.. [[images/pfff_efuns.jpg]]
 
-Cameleon (OCaml editor)
+Cameleon (OCaml IDE)
 -----------------------
 
 [[images/pfff_cameleon.jpg]]
@@ -425,6 +436,8 @@ Other Libraries
 Cairo
 -----------------------
 
+[[images/pfff_cairo.jpg]]
+
 Dbus
 -----------------------
 
@@ -432,6 +445,8 @@ Dbus
 
 Mesa
 -----------------------
+
+[[images/pfff_mesa.jpg]]
 
 TinyGL (edu)
 -----------------------
