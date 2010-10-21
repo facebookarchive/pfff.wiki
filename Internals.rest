@@ -1,6 +1,10 @@
 .. contents::
 
+===========================
 Internals
+===========================
+
+Architecture
 ===========================
 
 .. [[images/pfff_pfff_source.jpg]]
@@ -11,7 +15,7 @@ Extending pfff
 ===========================
 
 Adding a new language
-~~~~~~~~~~~~~~~~~~~~~~~~~
+-----------------------
 
 You can use the code in lang_lisp/, the simplest language, 
 as inspiration. Then Do in order:
