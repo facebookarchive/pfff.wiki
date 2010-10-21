@@ -17,20 +17,23 @@ Extending pfff
 Adding a new language
 -----------------------
 
-You can use the code in lang_lisp/, the simplest language, 
-as inspiration. Then Do in order:
+You can use the code in lang_lisp/ (the simplest language)
+as a source of inspiration. Then do in order:
 
-- simple lexer 
-  (``lang_xxx/parsing/lexer_xxx.mll``)
-- AST with just the tokens 
-  (``lang_xxx/parsing/ast_xxx.ml``)
-- token-based highlighter => instant gratification
-  (``lang_xxx/analyze/highlight_xxx.ml``)
-- simple parser
-  (``lang_xxx/parsing/parser_xxx.mly``)
-- ast-based highlighter => can convey more semantic information
+- a simple lexer 
+  (in ``lang_xxx/parsing/lexer_xxx.mll``)
+- an AST with just the tokens 
+  (in ``lang_xxx/parsing/ast_xxx.ml``)
+- a token-based highlighter => instant gratification
+  (in ``lang_xxx/analyze/highlight_xxx.ml`` and few modifications in
+   ``visual/parsing2.ml``)
+- a simple grammar and parser
+  (in ``lang_xxx/parsing/parser_xxx.mly``)
+- an ast-based highlighter => can convey more information
   (again in ``lang_xxx/analyze/highlight_xxx.ml``)
-- simple global analysis
-  (``lang_xxx/analyze/database_light_xxx.ml``)
+- a simple global analysis to compute the most important functions
+  (in ``lang_xxx/analyze/database_light_xxx.ml``)
+- a semantic-based highlighter => can convey even more information
+  (in ``visual/analyze/highlight_xxx.ml``)
 
 
