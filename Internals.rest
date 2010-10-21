@@ -1,1 +1,32 @@
+.. contents::
+
 Internals
+===========================
+
+.. [[images/pfff_pfff_source.jpg]]
+.. [[images/pfff_pfff_source_large.jpg]]
+[[images/pfff_pfff_source_large2.jpg]]
+
+Extending pfff
+===========================
+
+Adding a new language
+~~~~~~~~~~~~~~~~~~~~~~~~~
+
+You can use the code in lang_lisp/, the simplest language, 
+as inspiration. Then Do in order:
+
+- simple lexer 
+  (``lang_xxx/parsing/lexer_xxx.mll``)
+- AST with just the tokens 
+  (``lang_xxx/parsing/ast_xxx.ml``)
+- token-based highlighter => instant gratification
+  (``lang_xxx/analyze/highlight_xxx.ml``)
+- simple parser
+  (``lang_xxx/parsing/parser_xxx.mly``)
+- ast-based highlighter => can convey more semantic information
+  (again in ``lang_xxx/analyze/highlight_xxx.ml``)
+- simple global analysis
+  (``lang_xxx/analyze/database_light_xxx.ml``)
+
+

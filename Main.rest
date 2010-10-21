@@ -105,12 +105,14 @@ Language specifics analysis and tools
       highlighter, experimental semantic visual feedback in pfff_visual
       (important functions)
     * [[Pfff:TeX]], [[Pfff:Noweb]]: parsing, hacky highlighter
+    * [[Pfff:Lisp]], [[Pfff:Scheme]]: lexing
     * [[Pfff:Java]]: parsing
     * [[Pfff:SQL]]: parsing
 
 - todo:
     * [[Pfff:Python]]
     * [[Pfff:Ruby]]
+    * [[Pfff:C#]]
 
 
 Libraries
