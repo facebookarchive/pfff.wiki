@@ -46,7 +46,7 @@ as a source of inspiration. Then do in order:
 
 - a token-based highlighter => instant gratification
   (in ``lang_xxx/analyze/highlight_xxx.ml`` and few modifications in
-   ``visual/parsing2.ml``)
+  ``visual/parsing2.ml``)
 
    * mostly keywords highlighting a la emacs
 
