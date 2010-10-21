@@ -38,7 +38,7 @@ as a source of inspiration. Then do in order:
 - an AST with just the tokens 
   (in ``lang_xxx/parsing/ast_xxx.ml``)
 
-  [[http://github.com/facebook/pfff/commit/dd50723c307fd1ba5868fd4004d2d88feaa423e5]]
+  [[http://commit/dd50723c307fd1ba5868fd4004d2d88feaa423e5]]
 
   [[http://github.com/facebook/pfff/commit/fe5281af39e5bffd5181bc19de13981e45d588e1]]
 
