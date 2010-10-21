@@ -27,13 +27,13 @@ as a source of inspiration. Then do in order:
 
     [[http://github.com/facebook/pfff/commit/270df0000a13b9cbb24b60ae335421e431285211]]
 
-  * a -tokens_lisp command line action
+  * a -tokens_xxx command line action
 
     [[http://github.com/facebook/pfff/commit/dd50723c307fd1ba5868fd4004d2d88feaa423e5]]
 
     [[http://github.com/facebook/pfff/commit/fe5281af39e5bffd5181bc19de13981e45d588e1]]
 
-  * skeleton for -parse_lisp
+  * skeleton for -parse_xxx
 
     [[http://github.com/facebook/pfff/commits/master]]
 
