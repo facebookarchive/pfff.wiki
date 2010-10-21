@@ -24,7 +24,9 @@ as a source of inspiration. Then do in order:
   (in ``lang_xxx/parsing/lexer_xxx.mll``)
 
   * skeleton
+
     [[http://github.com/facebook/pfff/commit/270df0000a13b9cbb24b60ae335421e431285211]]
+
   * a -tokens_lisp command line action
 
     [[http://github.com/facebook/pfff/commit/dd50723c307fd1ba5868fd4004d2d88feaa423e5]]
@@ -38,13 +40,21 @@ as a source of inspiration. Then do in order:
 - an AST with just the tokens 
   (in ``lang_xxx/parsing/ast_xxx.ml``)
 
-  [[http://commit/dd50723c307fd1ba5868fd4004d2d88feaa423e5]]
+  [[http://github.com/facebook/pfff/commit/dd50723c307fd1ba5868fd4004d2d88feaa423e5]]
 
   [[http://github.com/facebook/pfff/commit/fe5281af39e5bffd5181bc19de13981e45d588e1]]
 
 - a token-based highlighter => instant gratification
   (in ``lang_xxx/analyze/highlight_xxx.ml`` and few modifications in
    ``visual/parsing2.ml``)
+
+   * mostly keywords highlighting a la emacs
+
+    [[http://github.com/facebook/pfff/commit/e0fb08fac390769c471b1453ee7566ce3b6ebd65]]
+
+   * highlight entities (function definitions, globals)
+
+    [[http://github.com/facebook/pfff/commit/279be8b22691940311ed49ade088efeaf17a9606]]
 
 - a simple grammar and parser
   (in ``lang_xxx/parsing/parser_xxx.mly``)
