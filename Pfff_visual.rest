@@ -9,3 +9,7 @@ Introduction
 
 pfff_visual is a semantic source code visualizer.
 
+
+See also [[Features#Visualization]].
+
+
