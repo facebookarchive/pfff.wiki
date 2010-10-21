@@ -48,11 +48,11 @@ as a source of inspiration. Then do in order:
   (in ``lang_xxx/analyze/highlight_xxx.ml`` and few modifications in
   ``visual/parsing2.ml``)
 
-   * mostly keywords highlighting a la emacs
+  * mostly keywords highlighting a la emacs
 
     [[http://github.com/facebook/pfff/commit/e0fb08fac390769c471b1453ee7566ce3b6ebd65]]
 
-   * highlight entities (function definitions, globals)
+  * highlight entities (function definitions, globals)
 
     [[http://github.com/facebook/pfff/commit/279be8b22691940311ed49ade088efeaf17a9606]]
 
