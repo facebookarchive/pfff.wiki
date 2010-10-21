@@ -1,1 +1,25 @@
-Spatch
+.. contents::
+
+=======================
+Syntactical patch
+=======================
+
+Introduction
+=======================
+
+The goal of ``spatch`` is to make it easy to write refactorings.
+
+
+Manual low-level refactoring
+===============================
+
+TODO implementing in OCaml using pfff AST APIs.
+parse, visit and modify the transfo field, unparse. -apply_patch.
+
+Domain specific language
+===============================
+
+Related work
+===============================
+
+coccinelle
