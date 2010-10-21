@@ -126,6 +126,10 @@ On OCaml development
 
 - work in progress: [[OCaml|OCaml.pdf]]
 
+Internals 
+~~~~~~~~~~~~~~~
+- [[Internals]]
+
 Screenshots
 ------------------
 
@@ -158,6 +162,11 @@ Videos
 part1: [[http://www.youtube.com/watch?v=HRZjBGD3osw]]
 
 part2: [[http://www.youtube.com/watch?v=993pmNLY_VU]]
+
+Contribute
+------------------
+
+Look in [[Internals]].
 
 Related work
 ------------------
