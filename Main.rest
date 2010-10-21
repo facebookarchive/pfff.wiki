@@ -10,8 +10,8 @@ pfff is a set of tools and APIs to perform some static analysis, dynamic
 analysis, code visualizations, code navigations, or style-preserving
 source-to-source transformations such as refactorings on source code.
 For now the effort is focused on PHP but there is preliminary support
-for Javascript, C, C++, Java, Sql, and even TeX. There is also
-preliminary support for OCaml code so that pfff can be used on the
+for Javascript, C, C++, Java, Sql, Lisp, Scheme. and even TeX. There is also
+good support for OCaml code so that pfff can be used on the
 code of pfff itself.
 
 Here are the pfff tools:
@@ -39,7 +39,7 @@ Here are the pfff tools:
 * ``spatch``, [[a syntactical patch|Spatch]], to make it easy to refactor
   code
 
-* ``scheck``, a lint-like bug finder
+* ``scheck``, a lint-like [[bugs finder|Scheck]]
 
 * ``pfff_tags``, a more precise [[Emacs tag generator|PfffTags]]
 
