@@ -7,31 +7,31 @@ Syntactical grep
 Introduction
 =======================
 
-The goal of a syntactical grep is to allow programmers to
-express complex code patterns while using a syntax they
+The goal of ``sgrep`` is to allow programmers to
+express complex code *patterns* while using a syntax they
 already are familiar with. For instance to find all comparisons
-of 'strstr' to false one can simply write:
+of ``strstr`` to ``false`` one can simply write:
 
-   $ sgrep -e 'strstr(...) == false' *.c
+   $ sgrep -e 'strstr(...) == false' *.php
 
 This will work even if the expression is splitted on multiple lines or
-has extra spaces between == and false, because sgrep works at the
+has extra spaces between ``==`` and ``false``, because ``sgrep`` works at the
 abstract syntax tree level, not at the token or string level like
-grep.
+``grep``.
 
 Motivations
 =======================
 
-A current solution when one wants to find code is to use grep. It is
+A current solution when one wants to find code is to use ``grep``. It is
 fine when the pattern is simple, such as the name of a function, but
 very tedious to use when one wants to find certain kinds of calls. For
-instance to find all calls to foo where the second argument is 1 one could
-write the 'foo(.*, 1, .*)' regexp but this would not handle function
+instance to find all calls to ``foo`` where the second argument is ``1`` 
+one could write the ``foo(.*, 1, .*)`` regexp but this would not handle function
 calls splitted on multiple lines, or using different amount of space,
 or function having nested function calls as arguments. Working at
-a string-level is not the adequate level. With sgrep one can simply do:
+a string-level is not the adequate level. With ``sgrep`` one can simply do:
 
-   $ sgrep -e 'foo(X, 1, ...)' *.c
+   $ sgrep -e 'foo(X, 1, ...)' *.php
 
 Another solution is to use a compiler frontend and write a visitor on
 the abstract syntax tree that recognizes the complex pattern.
@@ -39,12 +39,12 @@ Unfortunately this is also tedious to write as a compiler frontend is
 usually a large software and the abstract syntax tree is a complex
 structure.
 
-The idea of sgrep is to mix the convenience of grep with the correctness
-and precision of a compiler frontend.
+The idea of ``sgrep`` is to mix the convenience of ``grep`` with the 
+correctness and precision of a compiler frontend.
 
-Note that sgrep is for very precise matching. Most of the time you would
-be fine with grep, but for the very few occasions where you need precise
-matching, then sgrep can be a useful "refiner".
+Note that ``sgrep`` is for very precise matching. Most of the time you would
+be fine with ``grep``, but for the very few occasions where you need precise
+matching, then ``sgrep`` can be a useful "refiner".
 
 Synopsis
 =======================
@@ -53,7 +53,7 @@ The synopsis is:
 
    $ sgrep [-lang <lang>] [ -pvar <var> ] -e <pattern>  <files_or_dirs>
 
-For instance to find certain patterns of use of strstr, do: 
+For instance to find certain patterns of use of ``strstr``, do: 
 
    $ sgrep -e 'strstr(...) == false' *.php
 

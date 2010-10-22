@@ -7,7 +7,37 @@ Syntactical patch
 Introduction
 =======================
 
-The goal of ``spatch`` is to make it easy to write refactorings.
+.. mostly copy of Sgrep page
+
+The goal of a syntactical patch is to allow programmers to
+express complex refactorings while using a syntax they
+already are familiar with. For instance to remove everywhere the
+second argument of a function ``foo`` one could write this syntactical
+patch ``remove_second_arg_foo.spatch``:
+
+```
+ - foo(X, Y)
+ + foo(X)
+```
+
+and then apply it on a codebase with:
+
+  $ spatch -f remove_second_arg_foo.spatch *.php
+
+This will work even if the function call is splitted on multiple lines or
+has extra spaces between the comma and the second expression, because 
+spatch would work at the abstract syntax tree level, not at the token 
+or string level like patch or sed.
+
+
+Motivations
+=======================
+
+Most languages do not have refactoring tools and when they have, 
+like Java with Eclipse, the programmers is often limited to
+a restricted set of refactorings such as "dropping an argument",
+"adding an argument".
+
 
 
 Manual low-level refactoring
@@ -16,10 +46,14 @@ Manual low-level refactoring
 TODO implementing in OCaml using pfff AST APIs.
 parse, visit and modify the transfo field, unparse. -apply_patch.
 
-Domain specific language
-===============================
+Domain specific language to express refactoring
+==================================================
+
+
 
 Related work
 ===============================
 
-coccinelle
+- [[http://coccinelle.lip6.fr]]
+
+
