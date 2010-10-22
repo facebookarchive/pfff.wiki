@@ -10,7 +10,7 @@ Introduction
 The goal of ``sgrep`` is to allow programmers to
 express complex code *patterns* while using a syntax they
 already are familiar with. For instance to find all comparisons
-of ``strstr`` to ``false`` one can simply write:
+of ``strstr`` to ``false`` one can simply write::
 
    $ sgrep -e 'strstr(...) == false' *.php
 
@@ -29,7 +29,7 @@ instance to find all calls to ``foo`` where the second argument is ``1``
 one could write the ``foo(.*, 1, .*)`` regexp but this would not handle function
 calls splitted on multiple lines, or using different amount of space,
 or function having nested function calls as arguments. Working at
-a string-level is not the adequate level. With ``sgrep`` one can simply do:
+a string-level is not the adequate level. With ``sgrep`` one can simply do::
 
    $ sgrep -e 'foo(X, 1, ...)' *.php
 
@@ -49,11 +49,11 @@ matching, then ``sgrep`` can be a useful "refiner".
 Synopsis
 =======================
 
-The synopsis is:
+The synopsis is::
 
    $ sgrep [-lang <lang>] [ -pvar <var> ] -e <pattern>  <files_or_dirs>
 
-For instance to find certain patterns of use of ``strstr``, do: 
+For instance to find certain patterns of use of ``strstr``, do::
 
    $ sgrep -e 'strstr(...) == false' *.php
 
@@ -68,7 +68,7 @@ Metavariables
 Expression Metavariables 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-You can use *metavariables* that match any expression. 
+You can use *metavariables* that match any expression::
 
     $ sgrep -e 'foo(X)'   *.php 
 
@@ -80,14 +80,14 @@ followed by _XXX.
 
 *NEW*: You can use multiple times the same metavariable in which case
 the pattern will match only if all the occurences of the metavariable
-have the same value. For instance
+have the same value. For instance::
 
    $ sgrep -e 'X && X' *.php
 
 will find all binary And operations where both operands are the same. 
 
 *NEW*: You can also use the -pvar flag of sgrep to print not the matched
-code but the matched metavariables. For instance
+code but the matched metavariables. For instance::
 
    $ sgrep -pvar X -e 'X && X' *.php
 
@@ -98,7 +98,7 @@ Variable Metavariables
 
 If you want to match function calls with a PHP variable, use $X, $Y,
 or any uppercase letter as in the previous section (except $V as
-explained in the next section) as in:
+explained in the next section) as in::
 
    $ sgrep -e 'foo($X)' *.php
 
@@ -110,7 +110,7 @@ Lvalue Metavariables
 
 If you want to match not only variable but any kind of thing that can
 be a lvalue expression (variable, property access, field access), use
-$V as in
+$V as in::
 
    $ sgrep -e '$V->meth(...)' *.php
 
@@ -120,7 +120,7 @@ Optional arguments
 --------------------
 
 You can also use *'...'* in arguments at the end to say you dont care
-about the other args as in:
+about the other args as in::
 
     $ sgrep -e 'foo(1, ...)' 
 
@@ -131,13 +131,13 @@ Examples
 ===========
 
 
-You can write any expression as a pattern e.g.:
+You can write any expression as a pattern e.g.::
 
     $ sgrep -e '1+X'  *.php
 
     $ sgrep -e 'foo(bar(foobar(X, ...), ..., 2, "large", $X, $Y)))' *.php
 
-Here are example to find bugs: 
+Here are example to find bugs::
 
    $ sgrep -e 'strstr(...) == false'
 
@@ -153,7 +153,7 @@ Speeding up things
 sgrep is significantly slower than grep because it works on a more
 complex structure than a stream of characters, the abstract syntax
 tree. Nevertheless you can combine it with git grep piped to xargs
-to speedup things:
+to speedup things::
 
   $ git grep -l foo |xargs sgrep -e 'foo(X, "large", ...)' 
 
@@ -168,7 +168,7 @@ FAQ
 How to match method calls ? 
 ------------------------------
 
-Short answer: use the $V special lvalue metavariable, as in 
+Short answer: use the $V special lvalue metavariable, as in::
 
    $ sgrep -e '$V->addPreparable(...)'
 
@@ -178,19 +178,19 @@ or should not use $X->addPreparable, then read what follows:
 You can not find method calls with sgrep -e 'addPreparable(...)'
 because this will be parsed as a function call, not a method call. To
 match methods you need to use the -> syntax and so find something on
-the left of the arrow. You can not use
+the left of the arrow. You can not use::
 
    $ sgrep -e 'X->addPreparable(...)'  
 
 because X match PHP expressions but only lvalue expressions can be on
-the left of an arrow. So you would have to do
+the left of an arrow. So you would have to do::
 
    $ sgrep -e '$X->addPreparable(...)'
 
 
 But this will match only code like $foo->addPreparable() and not
 $this->foo->addPreparable(). For this last case, you must use the
-special lvalue metavariable $V (or $V_whatever) and do:
+special lvalue metavariable $V (or $V_whatever) and do::
 
    $ sgrep -e '$V->addPreparable(...)' 
 
