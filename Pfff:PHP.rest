@@ -36,7 +36,7 @@ Once the light database has been saved, simply do::
 
   $ ./pfff_visual /path/to/php/project/
 
-The tool will by default look for a ``PFFF_DB.db`` file in the directory
+The tool will by default[1] look for a ``PFFF_DB.db`` file in the directory
 of the processed project. It should ouput something like::
 
   ...
@@ -46,8 +46,8 @@ of the processed project. It should ouput something like::
   We got 1791 entities in 243 files
   ...
 
-You can also use the ``-with_info`` option if you decided to store the
-light database in a non-default location.
+.. [1] You can also use the ``-with_info`` option if you decided to store the
+   light database in a non-default location.
 
 See [[Pfff_visual]] for more information.
 
