@@ -9,18 +9,16 @@ Introduction
 
 .. mostly copy of Sgrep page
 
-The goal of a syntactical patch is to allow programmers to
-express complex refactorings while using a syntax they
+The goal of ``spatch`` is to allow programmers to
+express and perform complex refactorings while using a syntax they
 already are familiar with. For instance to remove everywhere the
 second argument of a function ``foo`` one could write this syntactical
-patch ``remove_second_arg_foo.spatch``:
+patch ``remove_second_arg_foo.spatch``::
 
-```
- - foo(X, Y)
- + foo(X)
-```
+  - foo(X, Y)
+  + foo(X)
 
-and then apply it on a codebase with:
+and then apply it on a codebase with::
 
   $ spatch -f remove_second_arg_foo.spatch *.php
 
@@ -54,6 +52,10 @@ Domain specific language to express refactoring
 Related work
 ===============================
 
+Related research work:
+
 - [[http://coccinelle.lip6.fr]]
 
+Related tools:
 
+- codemod [[http://github.com/facebook/codemod]]

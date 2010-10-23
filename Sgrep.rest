@@ -57,7 +57,7 @@ For instance to find certain patterns of use of ``strstr``, do::
 
    $ sgrep -e 'strstr(...) == false' *.php
 
-For now only PHP is supported.
+**For now only PHP is supported**
 
 Features
 =======================
