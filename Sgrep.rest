@@ -78,7 +78,7 @@ The metavariable has to start with a upper case letter (so that you
 can also match regular constants if you want) and optionally
 followed by _XXX.
 
-*NEW*: You can use multiple times the same metavariable in which case
+**NEW**: You can use multiple times the same metavariable in which case
 the pattern will match only if all the occurences of the metavariable
 have the same value. For instance::
 
@@ -86,7 +86,7 @@ have the same value. For instance::
 
 will find all binary And operations where both operands are the same. 
 
-*NEW*: You can also use the -pvar flag of sgrep to print not the matched
+**NEW**: You can also use the -pvar flag of sgrep to print not the matched
 code but the matched metavariables. For instance::
 
    $ sgrep -pvar X -e 'X && X' *.php
