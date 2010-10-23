@@ -9,14 +9,16 @@ Introduction
 
 .. mostly copy of Sgrep page
 
-The goal of ``spatch`` is to allow programmers to
+The goal of ``spatch`` at some point is to allow programmers to
 express and perform complex refactorings while using a syntax they
 already are familiar with. For instance to remove everywhere the
-second argument of a function ``foo`` one could write this syntactical
-patch ``remove_second_arg_foo.spatch``::
+second argument of a function ``foo`` one could write this 
+*syntactical patch*::
 
+  $ cat  remove_second_arg_foo.spatch
   - foo(X, Y)
   + foo(X)
+
 
 and then apply it on a codebase with::
 
