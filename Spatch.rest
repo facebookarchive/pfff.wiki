@@ -47,8 +47,12 @@ on the ASTs of the source code. See the section below.
 Manual low-level refactoring
 ===============================
 
-TODO implementing in OCaml using pfff AST APIs.
-parse, visit and modify the transfo field, unparse. -apply_patch.
+Here is the content of ``pfff/demos/simple_refactoring.ml`` which
+explains how to use the internal OCaml pfff API to perform
+a simple refactoring: 
+http://github.com/facebook/pfff/commit/c7b66cb5471e390a83fd0379754135224a1b34f0
+
+
 
 .. Domain specific language to express refactoring
 .. ==================================================
