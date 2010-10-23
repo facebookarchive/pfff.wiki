@@ -134,17 +134,13 @@ Examples
 You can write any expression as a pattern e.g.::
 
     $ sgrep -e '1+X'  *.php
-
     $ sgrep -e 'foo(bar(foobar(X, ...), ..., 2, "large", $X, $Y)))' *.php
 
 Here are example to find bugs::
 
    $ sgrep -e 'strstr(...) == false'
-
    $ sgrep -e 'fbt($X)'
-
    $ sgrep -e 'fbt(X . $Y)'
-
    $ sgrep -e 'fbt($X . Y)'
 
 Speeding up things 
