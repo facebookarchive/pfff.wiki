@@ -8,6 +8,10 @@ PDFS= $(TOP)/docs/manual/pfff.pdf \
   $(TOP)/docs/manual/Treemap.pdf \
   $(TOP)/docs/manual/Visual.pdf \
 
+all:
+	git commit -a -m"misc"
+	git push
+
 update_pdf:
 	cp $(PDFS) .
 

@@ -36,7 +36,7 @@ Once the light database has been saved, simply do::
 
   $ ./pfff_visual /path/to/php/project/
 
-The tool will by default[1]_ look for a ``PFFF_DB.db`` file in the directory
+The tool will by default [1]_ look for a ``PFFF_DB.db`` file in the directory
 of the processed project. It should ouput something like::
 
   ...
