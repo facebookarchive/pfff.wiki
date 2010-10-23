@@ -9,7 +9,7 @@ Introduction
 
 .. mostly copy of Sgrep page
 
-** WORK IN PROGRESS **
+**WORK IN PROGRESS**
 
 The goal of ``spatch`` at some point is to allow programmers to
 express and perform complex refactorings while using a syntax they
