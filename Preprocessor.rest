@@ -8,7 +8,7 @@ Introduction
 =======================
 
 A recurring problem with the C/C++ parser included in pfff is
-the failure of the parser on code using certain cpp idioms.
+the failure of the parser on code using certain *cpp idioms*.
 For instance with::
 
      $ cat class.cpp 
@@ -21,7 +21,7 @@ For instance with::
 
 The parser will choke with::
 
-     $ /pfff -dump_cpp_ml class.cpp > /dev/null
+     $ /pfff -parse_cpp class.cpp
      parse error 
       = File "class.cpp", line 3, column 8,  charpos = 31
          around = 'SLOT', whole content =    public SLOT:
@@ -36,15 +36,14 @@ The parser will choke with::
 
 
 This is "normal". The C/C++ parser in pfff try to parse *as-is* the
-source code, without calling first cpp, The C preprocessor. The reason
-is that in a refactoring context, you can not call cpp because cpp
-then expand all the macros and ifdefs which is a representation of the
-original source code that is not convenient to work on. Indeed
-modifying the expanded code with a refactoring would not easily back
-propagate to the original source (before expansion). To still be
-usable, the C++ parser recognize a few macros idioms such as FOR_EACH,
-attributes, etc. This is documented here:
-http://padator.org/papers/yacfe-cc09.pdf
+source code, without calling first ``cpp``, the C preprocessor. The reason
+is that in a refactoring context, you can not call ``cpp`` because ``cpp``
+*expands* all the macros and ifdefs leading then to a representation of the
+source code that is not convenient to work on. Indeed
+modifying the expanded code with a refactoring would not easily 
+*back propagate* to the original source (before expansion). To still be
+usable, the C++ parser recognizes a few macros idioms such as ``FOR_EACH``,
+attributes, etc. This is documented here [1]_.
 
 
 Supported idioms

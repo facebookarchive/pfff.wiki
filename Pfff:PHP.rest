@@ -16,7 +16,7 @@ simply do for instance::
 
   $ ./sgrep -lang php -e 'false !== error_log(...)' /path/to/php/project/
 
-See [[Sgrep]] for more information about sgrep.
+See [[Sgrep]] for more information.
 
 To visualize a PHP project using ``pfff_visual`` you first need
 to analyze it with ``pfff_db_light``::
