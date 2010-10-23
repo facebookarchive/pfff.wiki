@@ -21,26 +21,28 @@ second argument of a function ``foo`` one could write this
   - foo(X, Y)
   + foo(X)
 
-
 and then apply it on a codebase with::
 
   $ spatch -f remove_second_arg_foo.spatch *.php
 
-This will work even if the function call is splitted on multiple lines or
+This would work even if the function call is splitted on multiple lines or
 has extra spaces between the comma and the second expression, because 
 spatch would work at the abstract syntax tree level, not at the token 
 or string level like patch or sed.
 
+Nevertheless this syntactical patch notation is not ready yet so
+the only way for now to express refactoring using pfff is to
+write it in OCaml, using the internal pfff API that works
+on the ASTs of the source code. See the section below.
 
-Motivations
-=======================
-
-Most languages do not have refactoring tools and when they have, 
-like Java with Eclipse, the programmers is often limited to
-a restricted set of refactorings such as "dropping an argument",
-"adding an argument".
-
-
+.. Motivations
+.. =======================
+.. Most programming languages do not have refactoring tools and when they have,
+.. like Java with Eclipse, the programmers is often limited to
+.. a restricted set of refactorings such as "dropping an argument",
+.. "adding an argument", "move a function". Just like for ``sgrep``, 
+.. we want people to be able to easily express complex code 
+.. *patterns* as well as source-to-source transformation on those patterns.
 
 Manual low-level refactoring
 ===============================
@@ -48,9 +50,8 @@ Manual low-level refactoring
 TODO implementing in OCaml using pfff AST APIs.
 parse, visit and modify the transfo field, unparse. -apply_patch.
 
-Domain specific language to express refactoring
-==================================================
-
+.. Domain specific language to express refactoring
+.. ==================================================
 
 
 Related work
