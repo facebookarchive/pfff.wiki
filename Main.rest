@@ -118,13 +118,13 @@ Language specifics analysis and tools
 Libraries
 ~~~~~~~~~~~~~~~
 
-- work in progress: [[Commons library|Commons.pdf]]
-- work in progress: [[Treemap library|Treemap.pdf]]
+- work in progress: [[Commons library manual|Commons.pdf]]
+- work in progress: [[Treemap library manual|Treemap.pdf]]
 
 On OCaml development
 ~~~~~~~~~~~~~~~~~~~~~
 
-- work in progress: [[OCaml|OCaml.pdf]]
+- work in progress: [[OCaml development manual|OCaml.pdf]]
 
 Internals 
 ~~~~~~~~~~~~~~~
