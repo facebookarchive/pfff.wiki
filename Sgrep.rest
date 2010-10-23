@@ -76,7 +76,7 @@ This will match code such as foo(1+1).
 
 The metavariable has to start with a upper case letter (so that you
 can also match regular constants if you want) and optionally
-followed by _XXX.
+followed by _whatever.
 
 **NEW**: You can use multiple times the same metavariable in which case
 the pattern will match only if all the occurences of the metavariable
@@ -146,9 +146,9 @@ Here are example to find bugs::
 Speeding up things 
 ====================
 
-sgrep is significantly slower than grep because it works on a more
+``sgrep`` is significantly slower than ``grep`` because it works on a more
 complex structure than a stream of characters, the abstract syntax
-tree. Nevertheless you can combine it with git grep piped to xargs
+tree. Nevertheless you can combine it with ``git grep`` piped to ``xargs``
 to speedup things::
 
   $ git grep -l foo |xargs sgrep -e 'foo(X, "large", ...)' 
