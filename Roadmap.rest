@@ -32,7 +32,7 @@ Sgrep
 Sgrep helps only finding expressions. People would like to find more
 complex patterns, for instance all the methods with specific
 arguments, in a class that inherits from a specific class. One could
-write this sgrep query:
+write this sgrep query::
 
 
     class X extends MySpecificClass {
