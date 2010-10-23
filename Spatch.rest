@@ -30,10 +30,10 @@ has extra spaces between the comma and the second expression, because
 spatch would work at the abstract syntax tree level, not at the token 
 or string level like patch or sed.
 
-Nevertheless this syntactical patch notation is not ready yet so
+**Nevertheless this syntactical patch notation is not ready yet so
 the only way for now to express refactoring using pfff is to
 write it in OCaml, using the internal pfff API that works
-on the ASTs of the source code. See the section below.
+on the ASTs of the source code. See the section below**.
 
 .. Motivations
 .. =======================
