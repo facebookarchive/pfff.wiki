@@ -26,21 +26,28 @@ OS: Xv6 (C)
 
 [[images/pfff_xix_xv6_4.jpg]]
 
-Compiler generators: byacc (C)
---------------------------------
-
-Compiler generators: lex ?
---------------------------------
-
-Compiler generators: burg ?
---------------------------------
-
-
-C compiler: Bruce Evans dev86 (C)
-----------------------
+Compiler chain: Bruce Evans dev86 (C)
+---------------------------------------
 
 [[images/pfff_as_ld_bcc_86.jpg]]
 
+Compiler chain: Mix development kit (C)
+---------------------------
+
+.. images/pfff_mdk.jpg
+
+[[images/pfff_mdk_bis_bl.jpg]]
+
+
+
+Compiler generator: byacc (C)
+--------------------------------
+
+Compiler generator: lex ?
+--------------------------------
+
+Compiler generator: burg ?
+--------------------------------
 
 C compiler: lcc (C)
 -----------------------
@@ -55,14 +62,6 @@ C-- compiler: c-- (OCaml)
 Mini compiler: Tiger (OCaml)
 ---------------------------------
 
-Alternative dev: Mix development kit (C)
----------------------------
-
-.. images/pfff_mdk.jpg
-
-[[images/pfff_mdk_bis_bl.jpg]]
-
-
 OCaml compiler: Min-caml (OCaml)
 ---------------------------------
 
@@ -71,14 +70,13 @@ OCaml compiler: Min-caml (OCaml)
 .. [[images/pfff_mincaml.jpg]]
 
 
-
 Lib C: dietlibc (C)
 -----------------------
 
 [[images/pfff_dietlibc.jpg]]
 
 Graphical Display: NanoX (C)
---------------
+------------------------------
 
 [[images/pfff_nanoX.jpg]]
 
