@@ -200,8 +200,9 @@ Qemacs (edu)
 
 .. [[images/pfff_qemacs.jpg]]
 .. [[images/pfff_qemacs_alt1.jpg]] BAD, it's qemu
-.. [[images/pfff_qemacs_dcolors.jpg]]
-[[images/pfff_qemu_dcolors.jpg]]
+
+[[images/pfff_qemacs_dcolors.jpg]]
+
 
 Efuns (OCaml editor)
 -----------------------
@@ -369,7 +370,9 @@ Hardware
 Qemu
 -----------------------
 
-[[images/pfff_qemu.jpg]]
+.. [[images/pfff_qemu.jpg]]
+
+[[images/pfff_qemu_dcolors.jpg]]
 
 Spim (edu)
 -----------------------
