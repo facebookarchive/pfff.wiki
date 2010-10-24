@@ -207,10 +207,10 @@ Qemacs (edu)
 Efuns (OCaml editor)
 -----------------------
 
-.. [[images/pfff_efuns_efuns.jpg]]
 .. [[images/pfff_efuns.jpg]]
+.. [[images/pfff_efuns_dcolors.jpg]]
 
-[[images/pfff_efuns_dcolors.jpg]]
+[[images/pfff_efuns_efuns.jpg]]
 
 
 Cameleon (OCaml IDE)
