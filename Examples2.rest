@@ -49,6 +49,16 @@ Doom (edu)
 
 [[images/pfff_doom_with_dbinfo2.jpg]]
 
+ocamldoom (OCaml)
+-----------------------
+
+[[images/pfff_ocamldoom_dcolors.jpg]]
+
+frag (Haskell)
+-----------------------
+
+[[images/pfff_frag_dcolors.jpg]]
+
 Xpilot (edu)
 -----------------------
 
