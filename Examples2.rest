@@ -21,7 +21,7 @@ Gnome
 ---------
 
 
-Efuns (edu)
+Efuns (OCaml)
 -----------------------
 
 [[images/pfff_efuns.jpg]]
@@ -82,6 +82,9 @@ NCSA mosaic (edu)
 -----------------------
 
 [[images/pfff_ncsa_mosaic.jpg]]
+
+mmm (OCaml)
+-----------------------
 
 Office
 =======================

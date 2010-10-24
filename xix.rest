@@ -9,6 +9,105 @@ Introduction
 
 Xix is Xix.
 
+Good basis
+=======================
+
+Machine: Spim (C)
+-----------------------
+
+.. images/pfff_spim.jpg
+
+[[images/pfff_spim_bl3.jpg]]
+
+OS: Xv6 (C)
+-----------------------
+
+.. [[images/pfff_xv6_with_dbinfo2.jpg]]
+
+[[images/pfff_xix_xv6_4.jpg]]
+
+Compiler generators: byacc (C)
+--------------------------------
+
+Compiler generators: lex ?
+--------------------------------
+
+Compiler generators: burg ?
+--------------------------------
+
+
+C compiler: Bruce Evans dev86 (C)
+----------------------
+
+[[images/pfff_as_ld_bcc_86.jpg]]
+
+
+C compiler: lcc (C)
+-----------------------
+
+.. [[images/pfff_lcc.jpg]]
+
+[[images/pfff_lcc_with_dbinfo2.jpg]]
+
+C-- compiler: c-- (OCaml)
+-----------------------
+
+Mini compiler: Tiger (OCaml)
+---------------------------------
+
+Alternative dev: Mix development kit (C)
+---------------------------
+
+.. images/pfff_mdk.jpg
+
+[[images/pfff_mdk_bis_bl.jpg]]
+
+
+OCaml compiler: Min-caml (OCaml)
+---------------------------------
+
+[[images/pfff_mincaml2.jpg]]
+
+.. [[images/pfff_mincaml.jpg]]
+
+
+
+Lib C: dietlibc (C)
+-----------------------
+
+[[images/pfff_dietlibc.jpg]]
+
+Graphical Display: NanoX (C)
+--------------
+
+[[images/pfff_nanoX.jpg]]
+
+Desktop: Efuns (OCaml)
+-----------------------
+
+[[images/pfff_efuns.jpg]]
+
+Tool: Pfff (OCaml)
+-----------------------
+
+[[images/pfff_pfff_source.jpg]]
+
+Game: Xpilot (C)
+-----------------------
+
+[[images/pfff_xpilot.jpg]]
+
+Browser: elinks (C)
+-----------------------
+
+.. images/pfff_elinks.jpg
+.. images/pfff_elinks_bl.jpg
+
+[[images/pfff_elinks_bl3.jpg]]
+
+Browser: mmm (OCaml)
+-----------------------
+
 Existing software
 =======================
 
@@ -22,84 +121,6 @@ Existing software
 .. [[images/pfff_all2.jpg]]
 
 [[images/pfff_all_large.jpg]]
-
-Good basis
-=======================
-
-Spim (edu)
------------------------
-
-.. images/pfff_spim.jpg
-
-[[images/pfff_spim_bl3.jpg]]
-
-Xv6 (edu)
------------------------
-
-.. [[images/pfff_xv6_with_dbinfo2.jpg]]
-
-[[images/pfff_xix_xv6_4.jpg]]
-
-Bruce Evans dev86 (edu)
-----------------------
-
-[[images/pfff_as_ld_bcc_86.jpg]]
-
-
-
-lcc (edu)
------------------------
-
-.. [[images/pfff_lcc.jpg]]
-
-[[images/pfff_lcc_with_dbinfo2.jpg]]
-
-Min-caml (edu)
------------------------
-
-[[images/pfff_mincaml2.jpg]]
-
-.. [[images/pfff_mincaml.jpg]]
-
-Mix development kit (edu)
----------------------------
-
-.. images/pfff_mdk.jpg
-
-[[images/pfff_mdk_bis_bl.jpg]]
-
-dietlibc (edu)
------------------------
-
-[[images/pfff_dietlibc.jpg]]
-
-NanoX (edu)
---------------
-
-[[images/pfff_nanoX.jpg]]
-
-Efuns (edu)
------------------------
-
-[[images/pfff_efuns.jpg]]
-
-Pfff (edu)
------------------------
-
-[[images/pfff_pfff_source.jpg]]
-
-Xpilot (edu)
------------------------
-
-[[images/pfff_xpilot.jpg]]
-
-elinks (edu?)
------------------------
-
-.. images/pfff_elinks.jpg
-.. images/pfff_elinks_bl.jpg
-
-[[images/pfff_elinks_bl3.jpg]]
 
 All
 =======================
