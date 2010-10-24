@@ -174,13 +174,16 @@ Emacs
 -----------------------
 
 .. [[images/pfff_emacs.jpg]]
+.. [[images/pfff_emacs_bl.jpg]]
 
-[[images/pfff_emacs_bl.jpg]]
+[[images/pfff_emacs_dcolors.jpg]]
 
 Vim
 -----------------------
 
-[[images/pfff_vim.jpg]]
+.. [[images/pfff_vim.jpg]]
+
+[[images/pfff_vim_dcolors.jpg]]
 
 Eclipse
 -----------------------
@@ -197,8 +200,8 @@ Qemacs (edu)
 
 .. [[images/pfff_qemacs.jpg]]
 .. [[images/pfff_qemacs_alt1.jpg]] BAD, it's qemu
-
-[[images/pfff_qemacs_dcolors.jpg]]
+.. [[images/pfff_qemacs_dcolors.jpg]]
+[[images/pfff_qemu_dcolors.jpg]]
 
 Efuns (OCaml editor)
 -----------------------
@@ -268,9 +271,10 @@ Hugs
 .. images/pfff_hugs.jpg
 .. images/pfff_hugs_bis.jpg
 
-[[images/pfff_hugs_bl3.jpg]]
+.. [[images/pfff_hugs_bl3.jpg]]
 
 .. much better with dcolors
+[[images/pfff_hugs_dcolors.jpg]]
 
 Merd
 -----------------------
@@ -308,8 +312,9 @@ Gnu
 ----------------------
 
 .. [[images/pfff_binutils.jpg]]
+.. [[images/pfff_gnu_dev.jpg]]
 
-[[images/pfff_gnu_dev.jpg]]
+[[images/pfff_dev_gnu_dcolors.jpg]]
 
 Bruce Evans dev86 (edu)
 ----------------------
@@ -381,7 +386,9 @@ HARM (Haskell)
 bootloader
 -----------------------
 
-[[images/pfff_grub.jpg]]
+.. [[images/pfff_grub.jpg]]
+
+[[images/pfff_grub_dcolors.jpg]]
 
 
 Programmer tools
@@ -393,8 +400,9 @@ darcs
 .. images/pfff_darcs.jpg
 .. images/pfff_darcs_bl.jpg
 .. [[images/pfff_darcs_alt_bl.jpg]]
+.. [[images/pfff_darcs_src_colors.jpg]]
 
-[[images/pfff_darcs_src_colors.jpg]]
+[[images/pfff_darcs_dcolors.jpg]]
 
 git
 -----------------------
@@ -405,8 +413,9 @@ subversion
 -----------------------
 
 .. images/pfff_subversion.jpg
+.. [[images/pfff_subversion_bl.jpg]]
 
-[[images/pfff_subversion_bl.jpg]]
+[[images/pfff_subversion_dcolors.jpg]]
 
 cvs
 -----------------------
@@ -457,9 +466,10 @@ Dokuwiki
 Coccinelle
 -----------------------
 
-.. old: [[images/pfff_coccinelle_source.jpg]]
+.. [[images/pfff_coccinelle_source.jpg]]
+.. [[images/pfff_coccinelle_alt.jpg]]
 
-[[images/pfff_coccinelle_alt.jpg]]
+[[images/pfff_coccinelle_dcolors.jpg]]
 
 Core Libraries
 =======================
@@ -518,10 +528,11 @@ Xorg
 .. images/pfff_xorg.jpg
 .. images/pfff_xorg_bis.jpg
 .. images/pfff_xorg_bl.jpg
-
-[[images/pfff_xorg_bl3.jpg]]
+.. [[images/pfff_xorg_bl3.jpg]]
 
 .. much better with dcolors
+
+[[images/pfff_xorg_dcolors.jpg]]
 
 NanoX (edu)
 --------------

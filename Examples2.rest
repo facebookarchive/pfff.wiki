@@ -33,7 +33,9 @@ Games
 Quake 3
 -----------------------
 
-[[images/pfff_quake3.jpg]]
+.. [[images/pfff_quake3.jpg]]
+
+images/pfff_quake3_dcolors.jpg
 
 Descent
 -----------------------
@@ -151,12 +153,16 @@ Media players
 Vlc
 -----------------------
 
-[[images/pfff_vlc.jpg]]
+.. [[images/pfff_vlc.jpg]]
+
+[[images/pfff_vlc_dcolors.jpg]]
 
 ffmpeg
 -----------------------
 
-[[images/pfff_ffmpeg.jpg]]
+.. [[images/pfff_ffmpeg.jpg]]
+
+[[images/pfff_ffmpeg_dcolors.jpg]]
 
 Gimp 
 -----
@@ -167,8 +173,9 @@ xmms
 -------
 
 .. images/pfff_xmms.jpg
+.. [[images/pfff_xmms_bl3.jpg]]
 
-[[images/pfff_xmms_bl3.jpg]]
+[[images/pfff_xmms_dcolors.jpg]]
 
 
 Servers
@@ -234,7 +241,9 @@ Transmission
 .. images/pfff_transmission.jpg
 .. images/pfff_transmission_bis.jpg
 
-[[images/pfff_transmission_bl3.jpg]]
+.. [[images/pfff_transmission_bl3.jpg]]
+
+[[images/pfff_transmission_dcolors.jpg]]
 
 
 Web framework
@@ -243,18 +252,24 @@ Web framework
 Rails
 -----------------------
 
-[[images/pfff_rails.jpg]]
+.. [[images/pfff_rails.jpg]]
+
+[[images/pfff_rails_dcolors.jpg]]
 
 Django
 ---------
 
-[[images/pfff_django.jpg]]
+.. [[images/pfff_django.jpg]]
+
+[[images/pfff_django_dcolors.jpg]]
 
 Igniter
 ---------
 
 .. images/pfff_code_igniter.jpg
-[[images/pfff_codeigniter_bl.jpg]]
+.. [[images/pfff_codeigniter_bl.jpg]]
+
+[[images/pfff_igniter_dcolors_bl.jpg]]
 
 
 Other compilers/interpreters
