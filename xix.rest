@@ -106,7 +106,7 @@ Browser: elinks (C)
 Browser: mmm (OCaml)
 -----------------------
 
-Existing software
+Other software
 =======================
 
 [[images/pfff_EDU.jpg]]
@@ -119,9 +119,6 @@ Existing software
 .. [[images/pfff_all2.jpg]]
 
 [[images/pfff_all_large.jpg]]
-
-All
-=======================
 
 .. [[images/pfff_all.jpg]]
 
