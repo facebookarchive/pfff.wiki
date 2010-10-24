@@ -29,8 +29,9 @@ Linux
 Linux 2.6
 ~~~~~~~~~~~~~~~~~~~~~~
 
-[[images/pfff_linux.jpg]]
-.. [[images/pfff_linux_dcolors.jpg]]
+.. [[images/pfff_linux.jpg]]
+
+[[images/pfff_linux_dcolors.jpg]]
 
 Linux 0.01 (edu)
 ~~~~~~~~~~~~~~~~~~~~~~
