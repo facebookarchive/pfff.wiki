@@ -56,6 +56,8 @@ Compiler chain: Mix development kit (C)
 Compiler generator: byacc (C)
 --------------------------------
 
+[[images/pfff_byacc_dcolors.jpg]]
+
 Compiler generator: lex ?
 --------------------------------
 
@@ -72,8 +74,12 @@ C compiler: lcc (C)
 C-- compiler: c-- (OCaml)
 --------------------------
 
+[[images/pfff_cminus_dcolors.jpg]]
+
 Mini compiler: Tiger (OCaml)
 ---------------------------------
+
+[[images/pfff_tiger_ml_dcolors.jpg]]
 
 OCaml compiler: Min-caml (OCaml)
 ---------------------------------
@@ -124,11 +130,17 @@ Tool: Pfff (OCaml)
 Game: doom (C)
 -----------------------
 
+[[images/pfff_doom_with_dbinfo2.jpg]]
+
 Game: ocamldoom (OCaml)
 -----------------------
 
+[[images/pfff_ocamldoom_dcolors.jpg]]
+
 Game: frag (Haskell)
 -----------------------
+
+[[images/pfff_frag_dcolors.jpg]]
 
 Game: Xpilot (C)
 -----------------------
