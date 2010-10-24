@@ -9,7 +9,10 @@ Architecture
 
 .. [[images/pfff_pfff_source.jpg]]
 .. [[images/pfff_pfff_source_large.jpg]]
-[[images/pfff_pfff_source_large2.jpg]]
+.. [[images/pfff_pfff_source_large2.jpg]]
+.. [[images/pfff_pfff_source_large3.jpg]]
+
+[[images/pfff_pfff_source_large4.jpg]]
 
 Extending pfff
 ===========================

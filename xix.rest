@@ -19,7 +19,9 @@ Existing software
 
 .. [[images/pfff_all.jpg]]
 
-[[images/pfff_all2.jpg]]
+.. [[images/pfff_all2.jpg]]
+
+[[images/pfff_all_large.jpg]]
 
 Good basis
 =======================
