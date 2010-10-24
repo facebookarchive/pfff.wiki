@@ -86,7 +86,8 @@ Funk (OCaml kernel)
 -----------------------
 
 .. images/pfff_funk.jpg
-[[images/pfff_funk_bl.jpg]]
+.. [[images/pfff_funk_bl.jpg]]
+[[images/pfff_funk_alt1.jpg]]
 
 .. pebble
 .. images/pfff_pebble_os.jpg
@@ -137,8 +138,9 @@ House (Haskell OS)
 
 .. images/pfff_lighthouse.jpg
 .. images/pfff_lighthouse_bis.jpg
+.. [[images/pfff_lighthouse_bl.jpg]]
 
-[[images/pfff_lighthouse_bl.jpg]]
+[[images/pfff_lighthouse_color.jpg]]
 
 Mirage (OCaml "platform")
 --------------------------
@@ -178,7 +180,8 @@ Nano (edu)
 Qemacs (edu)
 -----------------------
 
-[[images/pfff_qemacs.jpg]]
+.. [[images/pfff_qemacs.jpg]]
+[[images/pfff_qemacs_alt1.jpg]]
 
 Efuns (OCaml editor)
 -----------------------
@@ -195,7 +198,8 @@ Cameleon (OCaml IDE)
 Yi (Haskell editor)
 -----------------------
 
-[[images/pfff_yi.jpg]]
+.. [[images/pfff_yi.jpg]]
+[[images/pfff_yi_colors.jpg]]
 
 Compilers
 =======================
@@ -321,8 +325,9 @@ Mix development kit (edu)
 ---------------------------
 
 .. images/pfff_mdk.jpg
+.. [[images/pfff_mdk_bis_bl.jpg]]
 
-[[images/pfff_mdk_bis_bl.jpg]]
+[[images/pfff_mdk_alt1.jpg]]
 
 
 Hardware
@@ -354,8 +359,9 @@ darcs
 
 .. images/pfff_darcs.jpg
 .. images/pfff_darcs_bl.jpg
+.. [[images/pfff_darcs_alt_bl.jpg]]
 
-[[images/pfff_darcs_alt_bl.jpg]]
+[[images/pfff_darcs_src_colors.jpg]]
 
 git
 -----------------------
