@@ -294,7 +294,9 @@ lcc (edu)
 tinyCC (edu)
 -----------------------
 
-[[images/pfff_tinycc.jpg]]
+.. [[images/pfff_tinycc.jpg]]
+
+[[images/pfff_tinycc_dcolors.jpg]]
 
 Min-caml (edu)
 -----------------------
@@ -363,6 +365,14 @@ Mix development kit (edu)
 .. [[images/pfff_mdk_alt1.jpg]]
 
 [[images/pfff_mdk_dcolors.jpg]]
+
+Fabrice bellard fbcc (edu)
+---------------------------
+
+.. images/pfff_fbcc_dcolors.jpg
+
+[[images/pfff_fbcc_dcolors_dbinfo2.jpg]]
+
 
 Hardware
 =======================

@@ -12,6 +12,9 @@ Xix is Xix.
 Good basis
 =======================
 
+.. fbellard has 3 stuff: tinyCC (and fbcc), tinyGL, qemacs 
+
+
 Machine: Spim (C)
 -----------------------
 
@@ -53,6 +56,11 @@ Compiler chain: Mix development kit (C)
 
 [[images/pfff_mdk_dcolors.jpg]]
 
+Compiler chain: fbcc (C)
+---------------------------------------
+
+[[images/pfff_fbcc_dcolors_dbinfo2.jpg]]
+
 Compiler generator: byacc (C)
 --------------------------------
 
@@ -63,6 +71,11 @@ Compiler generator: lex ?
 
 Compiler generator: burg ?
 --------------------------------
+
+C compiler: tinyCC (C)
+-----------------------
+
+[[images/pfff_tinycc_dcolors.jpg]]
 
 C compiler: lcc (C)
 -----------------------

@@ -24,7 +24,9 @@ Gnome
 Efuns (OCaml)
 -----------------------
 
-[[images/pfff_efuns.jpg]]
+.. [[images/pfff_efuns.jpg]]
+
+[[images/pfff_efuns_dcolors.jpg]]
 
 
 Games
@@ -35,7 +37,7 @@ Quake 3
 
 .. [[images/pfff_quake3.jpg]]
 
-images/pfff_quake3_dcolors.jpg
+[[images/pfff_quake3_dcolors.jpg]]
 
 Descent
 -----------------------
