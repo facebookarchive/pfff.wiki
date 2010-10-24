@@ -140,14 +140,18 @@ See also [[Examples]] and [[Examples2]].
 Linux kernel
 ~~~~~~~~~~~~~~~
 
-[[images/pfff_linux.jpg]]
+.. [[images/pfff_linux.jpg]]
+.. [[images/pfff_linux_0.01_with_dbinfo2.jpg]]
 
-[[images/pfff_linux_0.01_with_dbinfo2.jpg]]
+[[images/pfff_linux_dcolors.jpg]]
+
+[[images/pfff_linux_0.01_dcolors.jpg]]
 
 OCaml Compiler
 ~~~~~~~~~~~~~~~
 
-[[images/pfff_ocaml.jpg]]
+.. [[images/pfff_ocaml.jpg]]
+[[images/pfff_ocaml_dcolors.jpg]]
 
 [[images/pfff_ocaml_source2.jpg]]
 
@@ -156,7 +160,8 @@ OCaml Compiler
 Pfff itself
 ~~~~~~~~~~~~~~~
 
-[[images/pfff_pfff_source.jpg]]
+.. [[images/pfff_pfff_source.jpg]]
+[[images/pfff_pfff_dcolors.jpg]]
 
 Videos
 ------------------

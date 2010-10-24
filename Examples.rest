@@ -87,7 +87,8 @@ Funk (OCaml kernel)
 
 .. images/pfff_funk.jpg
 .. [[images/pfff_funk_bl.jpg]]
-[[images/pfff_funk_alt1.jpg]]
+.. [[images/pfff_funk_alt1.jpg]]
+[[images/pfff_funk_dcolors.jpg]]
 
 .. pebble
 .. images/pfff_pebble_os.jpg
@@ -120,8 +121,8 @@ Xv6 (edu)
 -----------------------
 
 .. [[images/pfff_xv6_with_dbinfo2.jpg]]
-
-[[images/pfff_xix_xv6_4.jpg]]
+.. [[images/pfff_xix_xv6_4.jpg]]
+[[images/pfff_xv6_dcolors.jpg]]
 
 Xinu (edu)
 -----------------------
@@ -139,8 +140,9 @@ House (Haskell OS)
 .. images/pfff_lighthouse.jpg
 .. images/pfff_lighthouse_bis.jpg
 .. [[images/pfff_lighthouse_bl.jpg]]
+.. [[images/pfff_lighthouse_color.jpg]]
 
-[[images/pfff_lighthouse_color.jpg]]
+[[images/pfff_lighthouse_dcolors.jpg]]
 
 Mirage (OCaml "platform")
 --------------------------
