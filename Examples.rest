@@ -255,6 +255,7 @@ Hugs
 .. images/pfff_hugs_bis.jpg
 
 [[images/pfff_hugs_bl3.jpg]]
+
 .. much better with dcolors
 
 Merd

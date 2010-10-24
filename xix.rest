@@ -15,30 +15,43 @@ Good basis
 Machine: Spim (C)
 -----------------------
 
-.. images/pfff_spim.jpg
+.. [[images/pfff_spim.jpg]]
+.. [[images/pfff_spim_bl3.jpg]]
 
-[[images/pfff_spim_bl3.jpg]]
+[[images/pfff_spim_dcolors.jpg]]
+
+Machine: HARM ? (Haskell)
+-----------------------
+
+[[images/pfff_harm_dcolors.jpg]]
 
 OS: Xv6 (C)
 -----------------------
 
 .. [[images/pfff_xv6_with_dbinfo2.jpg]]
+.. [[images/pfff_xix_xv6_4.jpg]]
 
-[[images/pfff_xix_xv6_4.jpg]]
+[[images/pfff_xv6_dcolors.jpg]]
+
+OS: funk? (OCaml)
+-----------------------
+
+[[images/pfff_funk_dcolors.jpg]]
 
 Compiler chain: Bruce Evans dev86 (C)
 ---------------------------------------
 
-[[images/pfff_as_ld_bcc_86.jpg]]
+.. [[images/pfff_as_ld_bcc_86.jpg]]
+
+[[images/pfff_dev86_dcolors.jpg]]
 
 Compiler chain: Mix development kit (C)
 ---------------------------
 
 .. images/pfff_mdk.jpg
+.. [[images/pfff_mdk_bis_bl.jpg]]
 
-[[images/pfff_mdk_bis_bl.jpg]]
-
-
+[[images/pfff_mdk_dcolors.jpg]]
 
 Compiler generator: byacc (C)
 --------------------------------
@@ -57,7 +70,7 @@ C compiler: lcc (C)
 [[images/pfff_lcc_with_dbinfo2.jpg]]
 
 C-- compiler: c-- (OCaml)
------------------------
+--------------------------
 
 Mini compiler: Tiger (OCaml)
 ---------------------------------
@@ -65,46 +78,72 @@ Mini compiler: Tiger (OCaml)
 OCaml compiler: Min-caml (OCaml)
 ---------------------------------
 
-[[images/pfff_mincaml2.jpg]]
-
+.. [[images/pfff_mincaml2.jpg]]
 .. [[images/pfff_mincaml.jpg]]
 
+[[images/pfff_mincaml_dcolors.jpg]]
 
 Lib C: dietlibc (C)
 -----------------------
 
-[[images/pfff_dietlibc.jpg]]
+.. [[images/pfff_dietlibc.jpg]]
+
+[[images/pfff_dietlibc_dcolors.jpg]]
 
 Graphical Display: NanoX (C)
 ------------------------------
 
-[[images/pfff_nanoX.jpg]]
+.. [[images/pfff_nanoX.jpg]]
+
+[[images/pfff_nanox_dcolors.jpg]]
 
 Desktop: Efuns (OCaml)
 -----------------------
 
-[[images/pfff_efuns.jpg]]
+.. [[images/pfff_efuns.jpg]]
+
+[[images/pfff_efuns_dcolors.jpg]]
+
+Editor: qemacs (C)
+-----------------------
+
+[[images/pfff_qemacs_dcolors.jpg]]
+
+Editor: Yi (Haskell)
+-----------------------
+
+[[images/pfff_yi_dcolors.jpg]]
 
 Tool: Pfff (OCaml)
 -----------------------
 
-[[images/pfff_pfff_source.jpg]]
+.. [[images/pfff_pfff_source.jpg]]
+
+[[images/pfff_pfff_dcolors.jpg]]
 
 Game: Xpilot (C)
 -----------------------
 
-[[images/pfff_xpilot.jpg]]
+.. [[images/pfff_xpilot.jpg]]
+
+[[images/pfff_xpilot_dcolors_bl.jpg]]
+
+Game: ? (OCaml)
+-----------------------
 
 Browser: elinks (C)
 -----------------------
 
 .. images/pfff_elinks.jpg
 .. images/pfff_elinks_bl.jpg
+.. [[images/pfff_elinks_bl3.jpg]]
 
-[[images/pfff_elinks_bl3.jpg]]
+[[images/pfff_elinks_dcolors.jpg]]
 
 Browser: mmm (OCaml)
 -----------------------
+
+[[images/pfff_mmm_dcolors.jpg]]
 
 Other software
 =======================
@@ -113,6 +152,8 @@ Other software
 
 [[images/pfff_EDU2.jpg]]
 
+
+[[images/pfff_all_edu_dcolors.jpg]]
 
 .. [[images/pfff_all.jpg]]
 
