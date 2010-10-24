@@ -88,16 +88,28 @@ Xnu, MacOS
 Windows
 -----------------------
 
+Xv6 (edu)
+-----------------------
+
+.. actually contains a few userland utilies so almost like a full OS
+
+.. [[images/pfff_xv6_with_dbinfo2.jpg]]
+.. [[images/pfff_xix_xv6_4.jpg]]
+
+[[images/pfff_xv6_dcolors.jpg]]
+
 Funk (OCaml)
 -----------------------
 
 .. images/pfff_funk.jpg
 .. [[images/pfff_funk_bl.jpg]]
 .. [[images/pfff_funk_alt1.jpg]]
+
 [[images/pfff_funk_dcolors.jpg]]
 
 .. pebble
 .. images/pfff_pebble_os.jpg
+
 
 Full operating systems
 =======================
@@ -117,18 +129,13 @@ BeOS/Haiku
 Android
 -----------------------
 
+.. also a dev-xxx
+
 [[images/pfff_android.jpg]]
 
 GPE
 -----------------------
 
-
-Xv6 (edu)
------------------------
-
-.. [[images/pfff_xv6_with_dbinfo2.jpg]]
-.. [[images/pfff_xix_xv6_4.jpg]]
-[[images/pfff_xv6_dcolors.jpg]]
 
 Xinu (edu)
 -----------------------
@@ -191,12 +198,16 @@ Qemacs (edu)
 .. [[images/pfff_qemacs.jpg]]
 .. [[images/pfff_qemacs_alt1.jpg]] BAD, it's qemu
 
+[[images/pfff_qemacs_dcolors.jpg]]
+
 Efuns (OCaml editor)
 -----------------------
 
-[[images/pfff_efuns_efuns.jpg]]
-
+.. [[images/pfff_efuns_efuns.jpg]]
 .. [[images/pfff_efuns.jpg]]
+
+[[images/pfff_efuns_dcolors.jpg]]
+
 
 Cameleon (OCaml IDE)
 -----------------------
@@ -207,7 +218,10 @@ Yi (Haskell editor)
 -----------------------
 
 .. [[images/pfff_yi.jpg]]
-[[images/pfff_yi_colors.jpg]]
+.. [[images/pfff_yi_colors.jpg]]
+
+[[images/pfff_yi_dcolors.jpg]]
+
 
 Leksah (Haskell IDE)
 -----------------------
@@ -280,9 +294,10 @@ tinyCC (edu)
 Min-caml (edu)
 -----------------------
 
-[[images/pfff_mincaml2.jpg]]
-
+.. [[images/pfff_mincaml2.jpg]]
 .. [[images/pfff_mincaml.jpg]]
+
+[[images/pfff_mincaml_dcolors.jpg]]
 
 
 
@@ -339,9 +354,9 @@ Mix development kit (edu)
 
 .. images/pfff_mdk.jpg
 .. [[images/pfff_mdk_bis_bl.jpg]]
+.. [[images/pfff_mdk_alt1.jpg]]
 
-[[images/pfff_mdk_alt1.jpg]]
-
+[[images/pfff_mdk_dcolors.jpg]]
 
 Hardware
 =======================
@@ -357,6 +372,11 @@ Spim (edu)
 .. images/pfff_spim.jpg
 
 [[images/pfff_spim_bl3.jpg]]
+
+HARM (Haskell)
+-----------------------
+
+[[images/pfff_harm_dcolors.jpg]]
 
 bootloader
 -----------------------
@@ -457,7 +477,9 @@ uclibc
 dietlibc (edu)
 -----------------------
 
-[[images/pfff_dietlibc.jpg]]
+.. [[images/pfff_dietlibc.jpg]]
+
+[[images/pfff_dietlibc_dcolors.jpg]]
 
 Other Libraries
 =======================
@@ -504,7 +526,10 @@ Xorg
 NanoX (edu)
 --------------
 
-[[images/pfff_nanoX.jpg]]
+.. [[images/pfff_nanoX.jpg]]
+
+[[images/pfff_nanox_dcolors.jpg]]
+
 
 
 Core utilities
@@ -524,6 +549,7 @@ pfff
 ======================
 
 .. [[images/pfff_pfff_source.jpg]]
+
 [[images/pfff_pfff_dcolors.jpg]]
 
 

@@ -121,16 +121,6 @@ Tool: Pfff (OCaml)
 
 [[images/pfff_pfff_dcolors.jpg]]
 
-Game: Xpilot (C)
------------------------
-
-.. [[images/pfff_xpilot.jpg]]
-
-[[images/pfff_xpilot_dcolors_bl.jpg]]
-
-Game: ? (OCaml)
------------------------
-
 Game: doom (C)
 -----------------------
 
@@ -139,6 +129,14 @@ Game: ocamldoom (OCaml)
 
 Game: frag (Haskell)
 -----------------------
+
+Game: Xpilot (C)
+-----------------------
+
+.. [[images/pfff_xpilot.jpg]]
+
+[[images/pfff_xpilot_dcolors_bl.jpg]]
+
 
 Browser: elinks (C)
 -----------------------
@@ -161,15 +159,10 @@ Other software
 
 [[images/pfff_EDU2.jpg]]
 
-
 [[images/pfff_all_edu_dcolors.jpg]]
 
 .. [[images/pfff_all.jpg]]
-
 .. [[images/pfff_all2.jpg]]
 
 [[images/pfff_all_large.jpg]]
 
-.. [[images/pfff_all.jpg]]
-
-[[images/pfff_all2.jpg]]

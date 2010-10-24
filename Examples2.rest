@@ -48,7 +48,9 @@ Doom (edu)
 Xpilot (edu)
 -----------------------
 
-[[images/pfff_xpilot.jpg]]
+.. [[images/pfff_xpilot.jpg]]
+
+[[images/pfff_xpilot_dcolors_bl.jpg]]
 
 
 Text processors
@@ -75,8 +77,10 @@ elinks (edu?)
 
 .. images/pfff_elinks.jpg
 .. images/pfff_elinks_bl.jpg
+.. [[images/pfff_elinks_bl3.jpg]]
 
-[[images/pfff_elinks_bl3.jpg]]
+[[images/pfff_elinks_dcolors.jpg]]
+
 
 NCSA mosaic (edu)
 -----------------------
@@ -85,6 +89,9 @@ NCSA mosaic (edu)
 
 mmm (OCaml)
 -----------------------
+
+[[images/pfff_mmm_dcolors.jpg]]
+
 
 Office
 =======================
