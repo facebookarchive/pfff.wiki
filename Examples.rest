@@ -30,13 +30,16 @@ Linux 2.6
 ~~~~~~~~~~~~~~~~~~~~~~
 
 [[images/pfff_linux.jpg]]
+..[[images/pfff_linux_dcolors.jpg]]
 
 Linux 0.01 (edu)
 ~~~~~~~~~~~~~~~~~~~~~~
 
 .. images/pfff_linux_0.01.jpg
 
-[[images/pfff_linux_0.01_with_dbinfo2.jpg]]
+..[[images/pfff_linux_0.01_with_dbinfo2.jpg]]
+
+[[images/pfff_linux_0.01_dcolors.jpg]]
 
 Linux 1.0 to 2.4
 ~~~~~~~~~~~~~~~~~~~~~~
@@ -226,7 +229,8 @@ LLVM
 OCaml
 -----------------------
 
-[[images/pfff_ocaml.jpg]]
+.. [[images/pfff_ocaml.jpg]]
+[[images/pfff_ocaml_dcolors.jpg]]
 
 [[images/pfff_ocaml_source2.jpg]]
 
@@ -511,6 +515,7 @@ Gnu utilities
 pfff
 ======================
 
-[[images/pfff_pfff_source.jpg]]
+.. [[images/pfff_pfff_source.jpg]]
+[[images/pfff_pfff_dcolors.jpg]]
 
 

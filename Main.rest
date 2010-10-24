@@ -142,9 +142,7 @@ Linux kernel
 
 .. [[images/pfff_linux.jpg]]
 .. [[images/pfff_linux_0.01_with_dbinfo2.jpg]]
-
 [[images/pfff_linux_dcolors.jpg]]
-
 [[images/pfff_linux_0.01_dcolors.jpg]]
 
 OCaml Compiler
@@ -154,7 +152,6 @@ OCaml Compiler
 [[images/pfff_ocaml_dcolors.jpg]]
 
 [[images/pfff_ocaml_source2.jpg]]
-
 [[images/pfff_ocaml_source3.jpg]]
 
 Pfff itself
