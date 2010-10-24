@@ -131,6 +131,15 @@ Game: Xpilot (C)
 Game: ? (OCaml)
 -----------------------
 
+Game: doom (C)
+-----------------------
+
+Game: ocamldoom (OCaml)
+-----------------------
+
+Game: frag (Haskell)
+-----------------------
+
 Browser: elinks (C)
 -----------------------
 
