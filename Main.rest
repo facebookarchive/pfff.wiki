@@ -10,8 +10,8 @@ pfff is a set of tools and APIs to perform some static analysis, dynamic
 analysis, code visualizations, code navigations, or style-preserving
 source-to-source transformations such as refactorings on source code.
 For now the effort is focused on PHP but there is preliminary support
-for Javascript, C, C++, Java, Sql, Lisp, Scheme. and even TeX. There is also
-good support for OCaml code so that pfff can be used on the
+for Javascript, C, C++, Java, Lisp, Scheme, Haskell, Sql, and even TeX. 
+There is also good support for OCaml code so that pfff can be used on the
 code of pfff itself.
 
 Here are the pfff tools:
@@ -63,16 +63,15 @@ Bugs/Feedback
 
 Email to  pad at  facebook dot com or click on "Issues" in the github project bar above.
 
-
 Documentation
 ------------------
 
 Entry point: 
 ~~~~~~~~~~~~~~~
 
-- TODO [[Pfff manual|pfff.pdf]]
-- [[Vision]]
 - [[Features]]
+- [[Vision]]
+- TODO [[Pfff manual|pfff.pdf]]
 
 The visualizer 
 ~~~~~~~~~~~~~~~
@@ -91,28 +90,26 @@ Language specifics analysis and tools
       in pfff_visual (important functions/classes/methods, bad smells
       (specific to facebook for now))
       
-
 - preliminary support: 
     * [[Pfff:OCaml]]: parsing, hacky global analysis for callgraphs,
       emacs TAGS, highlighter, experimental semantic visual feedback 
       in pfff_visual (important functions, bad smells (use of globals))
     * [[Pfff:Javascript]]: parsing, hacky global analysis for callgraphs,
-      highlighter, hack class analysis, semantic visual feedback in pfff_visual
+      highlighter, hacky class analysis, semantic visual feedback in pfff_visual
       (important function/classes/methods)
-
-- experimental:
     * [[Pfff:C]], [[Pfff:C++]]: parsing, hacky global analysis for callgraph,
       highlighter, experimental semantic visual feedback in pfff_visual
       (important functions)
     * [[Pfff:TeX]], [[Pfff:Noweb]]: parsing, hacky highlighter
-    * [[Pfff:Lisp]], [[Pfff:Scheme]]: lexing
-    * [[Pfff:Java]]: parsing
-    * [[Pfff:SQL]]: parsing
+    * [[Pfff:Lisp]], [[Pfff:Scheme]]: lexing, hacky highlighter
+    * [[Pfff:Haskell]]: lexing, hacky highlighter
 
 - todo:
+    * [[Pfff:C#]]
+    * [[Pfff:Java]]: parsing
+    * [[Pfff:SQL]]: parsing
     * [[Pfff:Python]]
     * [[Pfff:Ruby]]
-    * [[Pfff:C#]]
 
 
 Libraries
