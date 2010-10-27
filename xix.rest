@@ -9,13 +9,13 @@ Introduction
 
 Xix is Xix.
 
-Good basis
+Machine
 =======================
 
 .. fbellard has 3 stuff: tinyCC (and fbcc), tinyGL, qemacs 
 .. larus could have 3: spim and singularity
 
-Machine: Spim (C)
+Spim (C)
 -----------------------
 
 .. [[images/pfff_spim.jpg]]
@@ -23,13 +23,16 @@ Machine: Spim (C)
 
 [[images/pfff_spim_dcolors.jpg]]
 
-Machine: HARM (Haskell)
+HARM (Haskell)
 -----------------------
 .. good ?
 
 [[images/pfff_harm_dcolors.jpg]]
 
-OS: Xv6 (C)
+OS
+=======================
+
+Xv6 (C)
 -----------------------
 
 .. [[images/pfff_xv6_with_dbinfo2.jpg]]
@@ -38,11 +41,14 @@ OS: Xv6 (C)
 
 [[images/pfff_xv6_c2.jpg]]
 
-OS: funk (OCaml)
+funk (OCaml)
 -----------------------
 .. good ?
 
 [[images/pfff_funk_dcolors.jpg]]
+
+Compiler
+=======================
 
 Compiler chain: Bruce Evans dev86 (C)
 ---------------------------------------
@@ -110,6 +116,9 @@ Compiler OCaml: Min-caml (OCaml)
 
 [[images/pfff_mincaml_c2.jpg]]
 
+Library
+=======================
+
 Lib C: dietlibc (C)
 -----------------------
 
@@ -122,6 +131,9 @@ Lib C: tinyGL (C)
 -----------------------
 
 [[images/pfff_tinygl_c2.jpg]]
+
+Graphical display
+=======================
 
 Graphical Display: NanoX (C)
 ------------------------------
@@ -137,15 +149,21 @@ Desktop: Efuns (OCaml)
 
 [[images/pfff_efuns_dcolors.jpg]]
 
-Editor: qemacs (C)
+Editor
+=======================
+
+Qemacs (C)
 -----------------------
 
 [[images/pfff_qemacs_dcolors.jpg]]
 
-Editor: Yi (Haskell)
+Yi (Haskell)
 -----------------------
 
 [[images/pfff_yi_dcolors.jpg]]
+
+Programmer Tools
+=======================
 
 Tool: Pfff (OCaml)
 -----------------------
@@ -160,17 +178,27 @@ Tool: camp (Haskell)
 
 [[images/pfff_camp.jpg]]
 
-Game: doom (C)
+Game
+=======================
+
+chess-tomek (OCaml)
+-----------------------
+
+
+doom (C)
 -----------------------
 
 [[images/pfff_doom_with_dbinfo2.jpg]]
 
-Game: ocamldoom (OCaml)
+ocamldoom (OCaml)
 -----------------------
 
 [[images/pfff_ocamldoom_dcolors.jpg]]
 
-Game: frag (Haskell)
+ocamlquake (OCaml)
+-----------------------
+
+frag (Haskell)
 -----------------------
 
 [[images/pfff_frag_dcolors.jpg]]
@@ -182,8 +210,10 @@ Game: Xpilot (C)
 
 [[images/pfff_xpilot_dcolors_bl.jpg]]
 
+Browser
+=======================
 
-Browser: elinks (C)
+elinks (C)
 -----------------------
 
 .. images/pfff_elinks.jpg
@@ -192,7 +222,7 @@ Browser: elinks (C)
 
 [[images/pfff_elinks_dcolors.jpg]]
 
-Browser: mmm (OCaml)
+mmm (OCaml)
 -----------------------
 
 [[images/pfff_mmm_dcolors.jpg]]
