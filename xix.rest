@@ -23,8 +23,9 @@ Machine: Spim (C)
 
 [[images/pfff_spim_dcolors.jpg]]
 
-Machine: HARM ? (Haskell)
+Machine: HARM (Haskell)
 -----------------------
+.. good ?
 
 [[images/pfff_harm_dcolors.jpg]]
 
@@ -37,8 +38,9 @@ OS: Xv6 (C)
 
 [[images/pfff_xv6_c2.jpg]]
 
-OS: funk? (OCaml)
+OS: funk (OCaml)
 -----------------------
+.. good ?
 
 [[images/pfff_funk_dcolors.jpg]]
 
@@ -75,31 +77,31 @@ Compiler generator: lex ?
 Compiler generator: burg ?
 --------------------------------
 
-C compiler: tinyCC (C)
+Compiler C: tinyCC (C)
 -----------------------
 
 [[images/pfff_tinycc_dcolors.jpg]]
 
-C compiler: lcc (C)
+Compiler C: lcc (C)
 -----------------------
 
 .. [[images/pfff_lcc.jpg]]
 
 [[images/pfff_lcc_with_dbinfo2.jpg]]
 
-C-- compiler: c-- (OCaml)
+Compiler other: c-- (OCaml)
 --------------------------
 
 .. [[images/pfff_cminus_dcolors.jpg]]
 
 [[images/pfff_cminus_c2.jpg]]
 
-Mini compiler: Tiger (OCaml)
+Compiler other: Tiger (OCaml)
 ---------------------------------
 
 [[images/pfff_tiger_ml_dcolors.jpg]]
 
-OCaml compiler: Min-caml (OCaml)
+Compiler OCaml: Min-caml (OCaml)
 ---------------------------------
 
 .. [[images/pfff_mincaml2.jpg]]
