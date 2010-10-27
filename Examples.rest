@@ -32,8 +32,9 @@ Linux 2.6
 ~~~~~~~~~~~~~~~~~~~~~~
 
 .. [[images/pfff_linux.jpg]]
+.. [[images/pfff_linux_dcolors.jpg]]
 
-[[images/pfff_linux_dcolors.jpg]]
+[[images/pfff_linux_c2.jpg]]
 
 Linux 0.01 (edu)
 ~~~~~~~~~~~~~~~~~~~~~~
@@ -41,8 +42,9 @@ Linux 0.01 (edu)
 .. images/pfff_linux_0.01.jpg
 
 .. [[images/pfff_linux_0.01_with_dbinfo2.jpg]]
+.. [[images/pfff_linux_0.01_dcolors.jpg]]
 
-[[images/pfff_linux_0.01_dcolors.jpg]]
+[[images/pfff_linux_0.01_c2.jpg]]
 
 Linux 1.0 to 2.4
 ~~~~~~~~~~~~~~~~~~~~~~
@@ -76,7 +78,9 @@ OpenSolaris
 Hurd
 -----------------------
 
-[[images/pfff_hurd.jpg]]
+.. [[images/pfff_hurd.jpg]]
+
+[[images/pfff_hurd_c2.jpg]]
 
 Xnu, MacOS
 -----------------------
@@ -263,12 +267,16 @@ OCaml
 -----------------------
 
 .. [[images/pfff_ocaml.jpg]]
-[[images/pfff_ocaml_dcolors.jpg]]
-
+.. [[images/pfff_ocaml_dcolors.jpg]]
 .. [[images/pfff_ocaml_source2.jpg]]
 .. [[images/pfff_ocaml_source3.jpg]]
 
+[[images/pfff_ocaml_c2.jpg]]
 
+
+V8
+-----------------------
+[[images/pfff_v8_c2.jpg]]
 
 Ghc
 -----------------------

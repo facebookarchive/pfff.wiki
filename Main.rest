@@ -142,14 +142,21 @@ Linux kernel
 
 .. [[images/pfff_linux.jpg]]
 .. [[images/pfff_linux_0.01_with_dbinfo2.jpg]]
-[[images/pfff_linux_dcolors.jpg]]
-[[images/pfff_linux_0.01_dcolors.jpg]]
+.. [[images/pfff_linux_dcolors.jpg]]
+.. [[images/pfff_linux_0.01_dcolors.jpg]]
+
+[[images/pfff_linux_c2.jpg]]
+
+[[images/pfff_linux_0.01_c2.jpg]]
 
 OCaml Compiler
 ~~~~~~~~~~~~~~~
 
 .. [[images/pfff_ocaml.jpg]]
-[[images/pfff_ocaml_dcolors.jpg]]
+.. [[images/pfff_ocaml_dcolors.jpg]]
+
+[[images/pfff_ocaml_c2.jpg]]
+
 
 [[images/pfff_ocaml_source2.jpg]]
 [[images/pfff_ocaml_source3.jpg]]
