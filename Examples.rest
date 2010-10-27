@@ -643,7 +643,8 @@ pfff
 ======================
 
 .. [[images/pfff_pfff_source.jpg]]
+.. [[images/pfff_pfff_dcolors.jpg]]
 
-[[images/pfff_pfff_dcolors.jpg]]
+[[images/pfff_pfff_c2.jpg]]
 
 
