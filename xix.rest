@@ -13,7 +13,7 @@ Good basis
 =======================
 
 .. fbellard has 3 stuff: tinyCC (and fbcc), tinyGL, qemacs 
-
+.. larus could have 3: spim and singularity
 
 Machine: Spim (C)
 -----------------------
@@ -33,8 +33,9 @@ OS: Xv6 (C)
 
 .. [[images/pfff_xv6_with_dbinfo2.jpg]]
 .. [[images/pfff_xix_xv6_4.jpg]]
+.. [[images/pfff_xv6_dcolors.jpg]]
 
-[[images/pfff_xv6_dcolors.jpg]]
+[[images/pfff_xv6_c2.jpg]]
 
 OS: funk? (OCaml)
 -----------------------
@@ -45,8 +46,9 @@ Compiler chain: Bruce Evans dev86 (C)
 ---------------------------------------
 
 .. [[images/pfff_as_ld_bcc_86.jpg]]
+.. [[images/pfff_dev86_dcolors.jpg]]
 
-[[images/pfff_dev86_dcolors.jpg]]
+[[images/pfff_dev86_morecolors.jpg]]
 
 Compiler chain: Mix development kit (C)
 ---------------------------
@@ -64,7 +66,8 @@ Compiler chain: fbcc (C)
 Compiler generator: byacc (C)
 --------------------------------
 
-[[images/pfff_byacc_dcolors.jpg]]
+.. [[images/pfff_byacc_dcolors.jpg]]
+[[images/pfff_byacc_c2.jpg]]
 
 Compiler generator: lex ?
 --------------------------------
@@ -87,7 +90,9 @@ C compiler: lcc (C)
 C-- compiler: c-- (OCaml)
 --------------------------
 
-[[images/pfff_cminus_dcolors.jpg]]
+.. [[images/pfff_cminus_dcolors.jpg]]
+
+[[images/pfff_cminus_c2.jpg]]
 
 Mini compiler: Tiger (OCaml)
 ---------------------------------
@@ -99,15 +104,22 @@ OCaml compiler: Min-caml (OCaml)
 
 .. [[images/pfff_mincaml2.jpg]]
 .. [[images/pfff_mincaml.jpg]]
+.. [[images/pfff_mincaml_dcolors.jpg]]
 
-[[images/pfff_mincaml_dcolors.jpg]]
+[[images/pfff_mincaml_c2.jpg]]
 
 Lib C: dietlibc (C)
 -----------------------
 
 .. [[images/pfff_dietlibc.jpg]]
+.. [[images/pfff_dietlibc_dcolors.jpg]]
 
-[[images/pfff_dietlibc_dcolors.jpg]]
+[[images/pfff_dietlibc_c2.jpg]]
+
+Lib C: tinyGL (C)
+-----------------------
+
+[[images/pfff_tinygl_c2.jpg]]
 
 Graphical Display: NanoX (C)
 ------------------------------
@@ -137,8 +149,14 @@ Tool: Pfff (OCaml)
 -----------------------
 
 .. [[images/pfff_pfff_source.jpg]]
+.. [[images/pfff_pfff_dcolors.jpg]]
 
-[[images/pfff_pfff_dcolors.jpg]]
+[[images/pfff_pfff_c2.jpg]]
+
+Tool: camp (Haskell)
+----------------------
+
+[[images/pfff_camp.jpg]]
 
 Game: doom (C)
 -----------------------

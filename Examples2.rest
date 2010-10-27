@@ -99,7 +99,9 @@ elinks (edu?)
 NCSA mosaic (edu)
 -----------------------
 
-[[images/pfff_ncsa_mosaic.jpg]]
+.. [[images/pfff_ncsa_mosaic.jpg]]
+
+[[images/pfff_mosaic_c2.jpg]]
 
 mmm (OCaml)
 -----------------------

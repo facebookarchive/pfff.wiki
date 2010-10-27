@@ -95,8 +95,9 @@ Xv6 (edu)
 
 .. [[images/pfff_xv6_with_dbinfo2.jpg]]
 .. [[images/pfff_xix_xv6_4.jpg]]
+.. [[images/pfff_xv6_dcolors.jpg]]
 
-[[images/pfff_xv6_dcolors.jpg]]
+[[images/pfff_xv6_c2.jpg]]
 
 Funk (OCaml)
 -----------------------
@@ -146,6 +147,11 @@ Minix 3 (edu)
 -----------------------
 
 [[images/pfff_minix3.jpg]]
+
+Singularity
+--------------------
+
+[[images/pfff_singularity_c2.jpg]]
 
 House (Haskell)
 -----------------------
@@ -303,13 +309,16 @@ Min-caml (edu)
 
 .. [[images/pfff_mincaml2.jpg]]
 .. [[images/pfff_mincaml.jpg]]
+.. [[images/pfff_mincaml_dcolors.jpg]]
 
-[[images/pfff_mincaml_dcolors.jpg]]
+[[images/pfff_mincaml_c2.jpg]]
 
 c-- (OCaml)
 --------------------------
 
-[[images/pfff_cminus_dcolors.jpg]]
+.. [[images/pfff_cminus_dcolors.jpg]]
+
+[[images/pfff_cminus_c2.jpg]]
 
 Tiger (edu)
 ---------------------------------
@@ -332,7 +341,8 @@ Gnu
 Bruce Evans dev86 (edu)
 ----------------------
 
-[[images/pfff_as_ld_bcc_86.jpg]]
+.. [[images/pfff_as_ld_bcc_86.jpg]]
+[[images/pfff_dev86_morecolors.jpg]]
 
 Mono
 ----------------------
@@ -364,7 +374,9 @@ Squeak
 Mjolner/Beta
 -----------------------
 
-[[images/pfff_mjolner_beta.jpg]]
+.. [[images/pfff_mjolner_beta.jpg]]
+
+[[images/pfff_mjolner_c2.jpg]]
 
 
 Mix development kit (edu)
@@ -417,20 +429,12 @@ bootloader
 Programmer tools
 =======================
 
-darcs
---------
-
-.. images/pfff_darcs.jpg
-.. images/pfff_darcs_bl.jpg
-.. [[images/pfff_darcs_alt_bl.jpg]]
-.. [[images/pfff_darcs_src_colors.jpg]]
-
-[[images/pfff_darcs_dcolors.jpg]]
-
 git
 -----------------------
 
-[[images/pfff_git.jpg]]
+.. [[images/pfff_git.jpg]]
+
+[[images/pfff_git_c2.jpg]]
 
 subversion
 -----------------------
@@ -451,20 +455,43 @@ rcs
 [[images/pfff_rcs_with_dbinfo2.jpg]]
 
 
+darcs (haskell)
+----------------
+
+.. images/pfff_darcs.jpg
+.. images/pfff_darcs_bl.jpg
+.. [[images/pfff_darcs_alt_bl.jpg]]
+.. [[images/pfff_darcs_src_colors.jpg]]
+
+[[images/pfff_darcs_dcolors.jpg]]
+
+
+camp (edu)
+-------------
+
 Make
 -----------------------
 
-[[images/pfff_make.jpg]]
+.. [[images/pfff_make.jpg]]
+[[images/pfff_make_c2.jpg]]
+
+Mk
+-----------------------
+
+[[images/pfff_mk_withdbinfo_c2.jpg]]
 
 Gdb
 -----------------------
 
-[[images/pfff_gdb.jpg]]
+.. [[images/pfff_gdb.jpg]]
+[[images/pfff_gdb_c2.jpg]]
 
 Valgrind
 -----------------------
 
-[[images/pfff_valgrind.jpg]]
+.. [[images/pfff_valgrind.jpg]]
+
+[[images/pfff_valgrind_c2.jpg]]
 
 Ctags/scsope
 -----------------------
@@ -482,8 +509,9 @@ Dokuwiki
 
 .. images/pfff_dokuwiki_bl2.jpg
 .. images/pfff_dokuwiki_bl.jpg
+.. [[images/pfff_dokuwiki_alt_bl.jpg]]
 
-[[images/pfff_dokuwiki_alt_bl.jpg]]
+[[images/pfff_dokuwiki_morecolors.jpg]]
 
 
 Coccinelle
@@ -491,8 +519,9 @@ Coccinelle
 
 .. [[images/pfff_coccinelle_source.jpg]]
 .. [[images/pfff_coccinelle_alt.jpg]]
+.. [[images/pfff_coccinelle_dcolors.jpg]]
 
-[[images/pfff_coccinelle_dcolors.jpg]]
+[[images/pfff_cocci_c2.jpg]]
 
 Core Libraries
 =======================
@@ -500,7 +529,9 @@ Core Libraries
 glibc
 -----------------------
 
-[[images/pfff_glibc_without_few_stuff.jpg]]
+.. [[images/pfff_glibc_without_few_stuff.jpg]]
+
+[[images/pfff_glibc_c2.jpg]]
 
 uclibc
 -----------------------
@@ -511,8 +542,9 @@ dietlibc (edu)
 -----------------------
 
 .. [[images/pfff_dietlibc.jpg]]
+.. [[images/pfff_dietlibc_dcolors.jpg]]
 
-[[images/pfff_dietlibc_dcolors.jpg]]
+[[images/pfff_dietlibc_c2.jpg]]
 
 Other Libraries
 =======================
@@ -535,7 +567,10 @@ Mesa
 TinyGL (edu)
 -----------------------
 
-[[images/pfff_tinyGL_with_dbinfo.jpg]]
+.. [[images/pfff_tinyGL_with_dbinfo.jpg]]
+
+[[images/pfff_tinygl_c2.jpg]]
+
 
 Gtk
 -----------------------
@@ -554,8 +589,9 @@ Xorg
 .. [[images/pfff_xorg_bl3.jpg]]
 
 .. much better with dcolors
+.. [[images/pfff_xorg_dcolors.jpg]]
 
-[[images/pfff_xorg_dcolors.jpg]]
+[[images/pfff_xorg_c2.jpg]]
 
 NanoX (edu)
 --------------
