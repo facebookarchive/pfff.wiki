@@ -20,14 +20,17 @@ Spim (C)
 
 .. [[images/pfff_spim.jpg]]
 .. [[images/pfff_spim_bl3.jpg]]
+.. [[images/pfff_spim_dcolors.jpg]]
 
-[[images/pfff_spim_dcolors.jpg]]
+[[images/pfff_spim_c2_bis.jpg]]
 
 HARM (Haskell)
 -----------------------
 .. good ?
 
-[[images/pfff_harm_dcolors.jpg]]
+.. [[images/pfff_harm_dcolors.jpg]]
+
+[[images/pfff_harm_c2_bof.jpg]]
 
 OS
 =======================
@@ -45,7 +48,9 @@ funk (OCaml)
 -----------------------
 .. good ?
 
-[[images/pfff_funk_dcolors.jpg]]
+.. [[images/pfff_funk_dcolors.jpg]]
+
+[[images/pfff_funk_src_c2.jpg]]
 
 Compiler
 =======================
@@ -63,18 +68,22 @@ Compiler chain: Mix development kit (C)
 
 .. images/pfff_mdk.jpg
 .. [[images/pfff_mdk_bis_bl.jpg]]
+.. [[images/pfff_mdk_dcolors.jpg]]
 
-[[images/pfff_mdk_dcolors.jpg]]
+[[images/pfff_dev_mdk_c2.jpg]]
 
 Compiler chain: fbcc (C)
 ---------------------------------------
 
-[[images/pfff_fbcc_dcolors_dbinfo2.jpg]]
+.. [[images/pfff_fbcc_dcolors_dbinfo2.jpg]]
+
+[[images/pfff_fbcc_c2.jpg]]
 
 Compiler generator: byacc (C)
 --------------------------------
 
 .. [[images/pfff_byacc_dcolors.jpg]]
+
 [[images/pfff_byacc_c2.jpg]]
 
 Compiler generator: lex ?
@@ -92,8 +101,9 @@ Compiler C: lcc (C)
 -----------------------
 
 .. [[images/pfff_lcc.jpg]]
+.. [[images/pfff_lcc_with_dbinfo2.jpg]]
 
-[[images/pfff_lcc_with_dbinfo2.jpg]]
+[[images/pfff_lcc_c2.jpg]]
 
 Compiler other: c-- (OCaml)
 --------------------------
@@ -130,7 +140,10 @@ Lib C: dietlibc (C)
 Lib C: tinyGL (C)
 -----------------------
 
-[[images/pfff_tinygl_c2.jpg]]
+.. [[images/pfff_tinyGL_with_dbinfo.jpg]]
+.. [[images/pfff_tinygl_c2.jpg]]
+
+[[images/pfff_tinygl_c2_bis.jpg]]
 
 Graphical display
 =======================
@@ -139,15 +152,17 @@ Graphical Display: NanoX (C)
 ------------------------------
 
 .. [[images/pfff_nanoX.jpg]]
+.. [[images/pfff_nanox_dcolors.jpg]]
 
-[[images/pfff_nanox_dcolors.jpg]]
+[[images/pfff_nanox_bl_c2.jpg]]
 
 Desktop: Efuns (OCaml)
 -----------------------
 
 .. [[images/pfff_efuns.jpg]]
+.. [[images/pfff_efuns_dcolors.jpg]]
 
-[[images/pfff_efuns_dcolors.jpg]]
+[[images/pfff_efuns_after_move_c2.jpg]]
 
 Editor
 =======================
@@ -160,7 +175,11 @@ Qemacs (C)
 Yi (Haskell)
 -----------------------
 
-[[images/pfff_yi_dcolors.jpg]]
+.. [[images/pfff_yi.jpg]]
+.. [[images/pfff_yi_colors.jpg]]
+.. [[images/pfff_yi_dcolors.jpg]]
+
+[[images/pfff_yi_c2.jpg]]
 
 Programmer Tools
 =======================
@@ -184,6 +203,7 @@ Game
 chess-tomek (OCaml)
 -----------------------
 
+[[images/pfff_chess_tomek_c2.jpg]]
 
 doom (C)
 -----------------------
@@ -197,6 +217,8 @@ ocamldoom (OCaml)
 
 ocamlquake (OCaml)
 -----------------------
+
+[[images/pfff_ocamlquake_c2.jpg]]
 
 frag (Haskell)
 -----------------------

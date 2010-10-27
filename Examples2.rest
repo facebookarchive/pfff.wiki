@@ -25,9 +25,9 @@ Efuns (OCaml)
 -----------------------
 
 .. [[images/pfff_efuns.jpg]]
+.. [[images/pfff_efuns_dcolors.jpg]]
 
-[[images/pfff_efuns_dcolors.jpg]]
-
+[[images/pfff_efuns_after_move_c2.jpg]]
 
 Games
 =======================
@@ -52,7 +52,12 @@ Doom (edu)
 ocamldoom (OCaml)
 -----------------------
 
-[[images/pfff_ocamldoom_dcolors.jpg]]
+.. [[images/pfff_ocamldoom_dcolors.jpg]]
+
+ocamlquake (OCaml)
+-----------------------
+
+[[images/pfff_ocamlquake_c2.jpg]]
 
 frag (Haskell)
 -----------------------
@@ -65,6 +70,12 @@ Xpilot (edu)
 .. [[images/pfff_xpilot.jpg]]
 
 [[images/pfff_xpilot_dcolors_bl.jpg]]
+
+
+chess-tomek (OCaml)
+-----------------------
+
+[[images/pfff_chess_tomek_c2.jpg]]
 
 
 Text processors

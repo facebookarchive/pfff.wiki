@@ -105,8 +105,10 @@ Funk (OCaml)
 .. images/pfff_funk.jpg
 .. [[images/pfff_funk_bl.jpg]]
 .. [[images/pfff_funk_alt1.jpg]]
+.. [[images/pfff_funk_dcolors.jpg]]
 
-[[images/pfff_funk_dcolors.jpg]]
+[[images/pfff_funk_src_c2.jpg]]
+
 
 .. pebble
 .. images/pfff_pebble_os.jpg
@@ -229,8 +231,9 @@ Yi (Haskell editor)
 
 .. [[images/pfff_yi.jpg]]
 .. [[images/pfff_yi_colors.jpg]]
+.. [[images/pfff_yi_dcolors.jpg]]
 
-[[images/pfff_yi_dcolors.jpg]]
+[[images/pfff_yi_c2.jpg]]
 
 
 Leksah (Haskell IDE)
@@ -294,8 +297,10 @@ lcc (edu)
 -----------------------
 
 .. [[images/pfff_lcc.jpg]]
+.. [[images/pfff_lcc_with_dbinfo2.jpg]]
 
-[[images/pfff_lcc_with_dbinfo2.jpg]]
+
+[[images/pfff_lcc_c2.jpg]]
 
 tinyCC (edu)
 -----------------------
@@ -342,6 +347,7 @@ Bruce Evans dev86 (edu)
 ----------------------
 
 .. [[images/pfff_as_ld_bcc_86.jpg]]
+
 [[images/pfff_dev86_morecolors.jpg]]
 
 Mono
@@ -385,15 +391,18 @@ Mix development kit (edu)
 .. images/pfff_mdk.jpg
 .. [[images/pfff_mdk_bis_bl.jpg]]
 .. [[images/pfff_mdk_alt1.jpg]]
+.. [[images/pfff_mdk_dcolors.jpg]]
 
-[[images/pfff_mdk_dcolors.jpg]]
+[[images/pfff_dev_mdk_c2.jpg]]
+
 
 Fabrice bellard fbcc (edu)
 ---------------------------
 
 .. images/pfff_fbcc_dcolors.jpg
+.. [[images/pfff_fbcc_dcolors_dbinfo2.jpg]]
 
-[[images/pfff_fbcc_dcolors_dbinfo2.jpg]]
+[[images/pfff_fbcc_c2.jpg]]
 
 
 Hardware
@@ -410,13 +419,17 @@ Spim (edu)
 -----------------------
 
 .. images/pfff_spim.jpg
+.. [[images/pfff_spim_bl3.jpg]]
 
-[[images/pfff_spim_bl3.jpg]]
+[[images/pfff_spim_c2_bis.jpg]]
+
 
 HARM (Haskell)
 -----------------------
 
-[[images/pfff_harm_dcolors.jpg]]
+.. [[images/pfff_harm_dcolors.jpg]]
+
+[[images/pfff_harm_c2_bof.jpg]]
 
 bootloader
 -----------------------
@@ -468,6 +481,8 @@ darcs (haskell)
 
 camp (edu)
 -------------
+
+[[images/pfff_camp.jpg]]
 
 Make
 -----------------------
@@ -568,8 +583,9 @@ TinyGL (edu)
 -----------------------
 
 .. [[images/pfff_tinyGL_with_dbinfo.jpg]]
+.. [[images/pfff_tinygl_c2.jpg]]
 
-[[images/pfff_tinygl_c2.jpg]]
+[[images/pfff_tinygl_c2_bis.jpg]]
 
 
 Gtk
@@ -597,9 +613,9 @@ NanoX (edu)
 --------------
 
 .. [[images/pfff_nanoX.jpg]]
+.. [[images/pfff_nanox_dcolors.jpg]]
 
-[[images/pfff_nanox_dcolors.jpg]]
-
+[[images/pfff_nanox_bl_c2.jpg]]
 
 
 Core utilities
