@@ -25,9 +25,8 @@ Basic analysis
 =================
 
 - control flow graph
-
-- SEMI data flow
-- SEMI simplified AST a la CIL
+- data flow
+- simplified AST a la CIL
 
 Global analysis
 =================
