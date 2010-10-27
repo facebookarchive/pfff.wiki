@@ -14,8 +14,9 @@ Kde
 ---------
 
 .. images/pfff_kde.jpg
+.. [[images/pfff_kde_3.jpg]]
 
-[[images/pfff_kde_3.jpg]]
+[[images/pfff_kde_c2.jpg]]
 
 Gnome
 ---------
@@ -71,11 +72,21 @@ Xpilot (edu)
 
 [[images/pfff_xpilot_dcolors_bl.jpg]]
 
+Gnu Go
+-----------------------
+
+[[images/pfff_gnugo_c2.jpg]]
+
+Gnu chess
+-----------------------
+
+[[images/pfff_gnuchess_c2.jpg]]
 
 chess-tomek (OCaml)
 -----------------------
 
 [[images/pfff_chess_tomek_c2.jpg]]
+
 
 
 Text processors
@@ -127,8 +138,9 @@ Koffice
 ---------
 
 .. images/pfff_koffice.jpg
+.. [[images/pfff_koffice_3.jpg]]
 
-[[images/pfff_koffice_3.jpg]]
+[[images/pfff_koffice_c2.jpg]]
 
 
 OpenOffice

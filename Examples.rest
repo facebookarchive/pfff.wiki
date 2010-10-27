@@ -187,8 +187,9 @@ Emacs
 
 .. [[images/pfff_emacs.jpg]]
 .. [[images/pfff_emacs_bl.jpg]]
+.. [[images/pfff_emacs_dcolors.jpg]]
 
-[[images/pfff_emacs_dcolors.jpg]]
+[[images/pfff_emacs_c2.jpg]]
 
 Vim
 -----------------------
@@ -348,8 +349,9 @@ Gnu
 
 .. [[images/pfff_binutils.jpg]]
 .. [[images/pfff_gnu_dev.jpg]]
+.. [[images/pfff_dev_gnu_dcolors.jpg]]
 
-[[images/pfff_dev_gnu_dcolors.jpg]]
+[[images/pfff_dev_gnu_c2.jpg]]
 
 Bruce Evans dev86 (edu)
 ----------------------
@@ -379,8 +381,9 @@ Racket/DrScheme
 
 .. images/pfff_racket.jpg
 .. images/pfff_racket_bl.jpg
+.. [[images/pfff_racket_bl3.jpg]]
 
-[[images/pfff_racket_bl3.jpg]]
+[[images/pfff_racket_c2.jpg]]
 
 Squeak
 -----------------------
@@ -420,8 +423,9 @@ Qemu
 -----------------------
 
 .. [[images/pfff_qemu.jpg]]
+.. [[images/pfff_qemu_dcolors.jpg]]
 
-[[images/pfff_qemu_dcolors.jpg]]
+[[images/pfff_qemu_c2.jpg]]
 
 Spim (edu)
 -----------------------
@@ -635,8 +639,9 @@ Gnu utilities
 .. [[images/pfff_coreutils.jpg]]
 .. [[images/pfff_findutils.jpg]]
 .. + sed, tar, gzip, etc
+.. [[images/pfff_gnu_utils.jpg]]
 
-[[images/pfff_gnu_utils.jpg]]
+[[images/pfff_gnu_utils_c2.jpg]]
 
 
 pfff
