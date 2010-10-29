@@ -24,13 +24,15 @@ Parsing
 Basic analysis
 =================
 
-- control flow graph
-- data flow
 - simplified AST a la CIL
+- control flow graph
+- generic intraprocedural data flow
 
 Global analysis
 =================
 
+- persistent storage (using berkeley DB or just single marshalled file)
+  to scale to thousands of files and million lines of code
 - function callgraph
 - def/use of entities (functions, classes, methods, fields)
 - method callgraph (handling self/parent, and ambiguities because
@@ -46,8 +48,6 @@ Global analysis
 - TODO context sensitive interprocedural analysis
 
 - emacs TAGS file generator
-- persistent storage (using berkeley DB or just single marshalled file)
-
 
 
 Static analysis
@@ -58,7 +58,8 @@ Static analysis
   but not better than the simple number_of_callers when want to
   undetstand the important functions in a API; so complementary)
 - cyclomatic complexity
-- TODO dead statements
+- reaching definitions (using data flow analysis)
+- liveness (using data flow analysis)
 - TODO tainted analysis (hard, requires interprocedural analysis)
 
 - static test coverage (can be complentary to dynamic test coverage
@@ -76,11 +77,14 @@ Dyanamic analysis
 Bug finder
 =================
 
-- unused variable
+- unused function (deadcode, sometimes the sign of a bug)
+- unused variable (often because of a typo)
+- TODO dead statements (using control flow graph)
+- TODO dead assignements (using data flow liveness)
 - use of undefined variable
 
 - undefined entity (function, class, constant)
-- undefined field/method (requires class analysis)
+- TODO undefined field/method (requires class analysis)
 
 - TODO typing error (requires type inference, obviously)
 
@@ -123,11 +127,11 @@ Visualization
    * labels with different size and alpha value
    * thumbnail source view
    * summary of important entities of a file in the thumbnail source view
+   * TODO layers a la google earth with flexible color scheme
+     (for instance deadcode layer, code coverage layer, bad smell layer)
    * TODO anamorphic representation using importance of a file instead of
      size of file where importance can be number of callers/users or
      code_rank like metric
-   * TODO layers a la google earth with flexible color scheme
-     (for instance deadcode layer, code coverage layer, bad smell layer)
    
      
 
@@ -176,6 +180,11 @@ Visualization
    * TODO test coverage
    * TODO test_rank
    
+- visual debug
+
+   * TODO dynamic trace highlighting (use layer)
+   * TODO trace browsing
+   * TODO aspect layer + trace
 
 Misc
 =================
