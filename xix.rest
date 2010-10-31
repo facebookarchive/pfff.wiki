@@ -15,7 +15,7 @@ Machine
 .. fbellard has 3 stuff: tinyCC (and fbcc), tinyGL, qemacs 
 .. larus could have 3: spim and singularity
 
-Spim (C)
+Spim (C) **
 -----------------------
 
 .. [[images/pfff_spim.jpg]]
@@ -35,7 +35,7 @@ HARM (Haskell)
 OS
 =======================
 
-Xv6 (C)
+Xv6 (C) **
 -----------------------
 
 .. [[images/pfff_xv6_with_dbinfo2.jpg]]
@@ -64,7 +64,7 @@ Compiler chain: Bruce Evans dev86 (C)
 [[images/pfff_dev86_morecolors.jpg]]
 
 Compiler chain: Mix development kit (C)
----------------------------
+-----------------------------------------
 
 .. images/pfff_mdk.jpg
 .. [[images/pfff_mdk_bis_bl.jpg]]
@@ -79,7 +79,7 @@ Compiler chain: fbcc (C)
 
 [[images/pfff_fbcc_c2.jpg]]
 
-Compiler generator: byacc (C)
+Compiler generator: byacc (C) *
 --------------------------------
 
 .. [[images/pfff_byacc_dcolors.jpg]]
@@ -97,7 +97,7 @@ Compiler C: tinyCC (C)
 
 [[images/pfff_tinycc_dcolors.jpg]]
 
-Compiler C: lcc (C)
+Compiler C: lcc (C) *
 -----------------------
 
 .. [[images/pfff_lcc.jpg]]
@@ -112,8 +112,8 @@ Compiler other: c-- (OCaml)
 
 [[images/pfff_cminus_c2.jpg]]
 
-Compiler other: Tiger (OCaml)
----------------------------------
+Compiler other: Tiger (OCaml) *
+-----------------------------------
 
 [[images/pfff_tiger_ml_dcolors.jpg]]
 
@@ -200,7 +200,7 @@ Tool: camp (Haskell)
 Game
 =======================
 
-chess-tomek (OCaml)
+chess-tomek (OCaml) **
 -----------------------
 
 [[images/pfff_chess_tomek_c2.jpg]]
