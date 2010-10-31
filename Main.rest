@@ -190,6 +190,7 @@ Related research work:
 
 - [[http://research.microsoft.com/en-us/groups/hip/]]
 - SeeSoft
+- AspectBrowser
 
 Related old-school Unix tools:
 
