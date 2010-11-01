@@ -115,7 +115,11 @@ Compiler other: c-- (OCaml)
 Compiler other: Tiger (OCaml) *
 -----------------------------------
 
-[[images/pfff_tiger_ml_dcolors.jpg]]
+.. [[images/pfff_tiger_ml_dcolors.jpg]]
+.. images/pfff_tiger_ml_c2.jpg
+.. images/pfff_tiger_ml_c2_with_dbinfo.jpg
+
+[[images/pfff_tiger_bis.jpg]]
 
 Compiler OCaml: Min-caml (OCaml)
 ---------------------------------
