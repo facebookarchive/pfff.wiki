@@ -112,7 +112,7 @@ Compiler other: c-- (OCaml)
 
 [[images/pfff_cminus_c2.jpg]]
 
-Compiler other: Tiger (OCaml) *
+Compiler other: Tiger (OCaml) **
 -----------------------------------
 
 .. [[images/pfff_tiger_ml_dcolors.jpg]]
