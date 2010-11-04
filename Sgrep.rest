@@ -74,7 +74,7 @@ You can use *metavariables* that match any expression::
 
     $ sgrep -e 'foo(X)'   *.php 
 
-This will match code such as foo(1+1). 
+This will match code such as ``foo(1+1)``. 
 
 The metavariable has to start with a upper case letter (so that you
 can also match regular constants if you want) and optionally
@@ -104,8 +104,8 @@ explained in the next section) as in::
 
    $ sgrep -e 'foo($X)' *.php
 
-this will match foo($a), foo($b), but not foo(1) !! use foo(X) to
-match any expression.
+this will match ``foo($a)``, ``foo($b)``, but not ``foo(1)`` !! 
+Use ``foo(X)`` to match any expression.
 
 Lvalue Metavariables 
 ~~~~~~~~~~~~~~~~~~~~~~~
