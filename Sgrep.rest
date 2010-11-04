@@ -78,7 +78,7 @@ This will match code such as foo(1+1).
 
 The metavariable has to start with a upper case letter (so that you
 can also match regular constants if you want) and optionally
-followed by _whatever.
+followed by ``_``*whatever*.
 
 **NEW**: You can use multiple times the same metavariable in which case
 the pattern will match only if all the occurences of the metavariable
