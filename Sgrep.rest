@@ -43,7 +43,7 @@ The idea of ``sgrep`` is to mix the convenience of ``grep`` with the
 correctness and precision of a compiler frontend.
 
 Note that ``sgrep`` is for very precise matching. Most of the time you would
-be fine with ``grep``, but for the very few occasions where you need precise
+be fine with ``grep``, but for the few occasions where you need precise
 matching, then ``sgrep`` can be a useful "refiner".
 
 Synopsis
