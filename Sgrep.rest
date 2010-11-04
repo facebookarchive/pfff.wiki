@@ -116,7 +116,7 @@ $V as in::
 
    $ sgrep -e '$V->meth(...)' *.php
 
-this will match $foo->meth(1), $this->foo->meth(1). 
+this will match ``$foo->meth(1)``, ``$this->foo->meth(1)``. 
 
 Optional arguments 
 --------------------
