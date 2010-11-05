@@ -7,6 +7,7 @@ Syntactical patch
 Introduction
 =======================
 
+
 The goal of ``spatch`` is to allow programmers to
 express and perform complex refactorings while using a syntax they
 already are familiar with, the patch syntax. For instance 
