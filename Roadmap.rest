@@ -9,8 +9,8 @@ Long
 Static Analysis for PHP
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+- **SEMI** dataflow analysis, 
 - type-inference, 
-- dataflow analysis, 
 - interprocedural context-sensitive dataflow analysis.
 - analyze sql strings and database schema to help the type inference.
 - holistically analyze PHP and javascript and sql together.
@@ -42,7 +42,7 @@ write this sgrep query::
      }
 
 
-that is generalizing sgrep patterns to the full PHP language (including XHP).
+that is generalizing sgrep patterns to the full PHP language.
 
 Spatch
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -51,8 +51,8 @@ Spatch
 by just writing sgrep patterns annotated with - and + (like in a
 patch) to transform generically code.
 
-Support transformations not just on PHP expressions but any PHP constructs
-(function headers, class headers, etc)
+Like for sgrep, generalizing spatch patterns to the full
+PHP language.
 
 Javascript support
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -69,10 +69,14 @@ good start at the C++ parser).
 Visualizer
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-Integrate some of the dynamic analysis we have (e.g. coverage) with
+**SEMI** Integrate some of the dynamic analysis we have (e.g. coverage) with
 the visualizer so we could visually track for instance request to
 home.php. We could visually see all the code involved in accessing
 home.php. Not sure it would be useful but it would be sexy. 
+
+**SEMI** Extending the visualizer to make more analysis accessible to the
+developer, for instance to visually see the dead code, to visually see
+all the callers to a function, to navigate this callgraph, etc.
 
 Making the visualizer really fast when zooming in so it
 would be really like google maps. We could just
@@ -80,9 +84,6 @@ pre-render the treemap at different levels and provide smooth
 transitions from one level to the other. Again, not sure this is very
 useful, but it would be sexy.
 
-Extending the visualizer to make more analysis accessible to the
-developer, for instance to visually see the dead code, to visually see
-all the callers to a function, to navigate this callgraph, etc.
 
 Medium
 -----------------------
