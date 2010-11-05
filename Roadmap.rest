@@ -47,9 +47,12 @@ that is generalizing sgrep patterns to the full PHP language (including XHP).
 Spatch
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-spatch (syntactical patch) where the goal is to help refactor PHP code
+** DONE ** spatch (syntactical patch) where the goal is to help refactor PHP code
 by just writing sgrep patterns annotated with - and + (like in a
 patch) to transform generically code.
+
+Support transformations not just on PHP expressions but any PHP constructs
+(function headers, class headers, etc)
 
 Javascript support
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
