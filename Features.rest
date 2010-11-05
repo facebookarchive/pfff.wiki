@@ -113,8 +113,10 @@ Sgrep
 Spatch
 =================
 
-- TODO syntactical sed for expressions
-- TODO +/- on any constructions (a la coccinelle)
+- syntactical sed for expressions
+- +/- on any PHP constructions (a la coccinelle)
+- TODO support not just PHP expressions but also statements
+  function header, class header, etc
 
 
 Visualization
