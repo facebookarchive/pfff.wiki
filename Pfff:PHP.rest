@@ -48,6 +48,8 @@ of the processed project. It should ouput something like::
 
 See [[Pfff_visual]] for more information.
 
+To perform some PHP refactorings see [[Spatch]].
+
 References
 =============
 
