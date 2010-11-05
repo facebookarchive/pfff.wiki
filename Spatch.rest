@@ -110,25 +110,39 @@ TODO
 Isomorphisms
 -------------------------------
 
-The basic isomorphisms is that even if the spatch file contains
+The principle of ``spatch`` is to take a pattern file, the spatch file,
+and match it over a source file. By using metavariables we 
+get a more flexible pattern that can accomodate more source files.
+In the same even if the spatch file contains
 extra spaces between tokens, or split an expression on multiple lines,
-it will still match code using a different indentation style because
+it will still match source files using a different indentation style because
 ``spatch`` like ``sgrep`` works at the AST level.
 
-Here are a few other isomorphisms handled by ``spatch``:
+Here are a few other tricks done by ``spatch`` called **isomorphisms**
+which allow the pattern to accomodate more source files:
 
 XHP shortcuts 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-In XHP attributes can be given in any order. We want
-a spatch like::
+In XHP, attributes can be given in any order but we actually
+don't care about that order when we write a spatch like::
 
-   <x:frag border=1>
+   <x:frag border=1 foo=2></x:frag>
 
-to match even code like::
+We want it to match even code like::
 
-   <x:frag foo=2 border=1 bar=3>this is a body</x:frag>
+   <x:frag foo=2 border=1></x:frag>
 
+Actually we also want it by default to match code like:
+
+   <x:frag foo=2 bar=3 foobar=4></x:frag>
+
+or code like::
+
+   <x:frag foo=2 border=1 foobar=3>this is a body</x:frag>
+
+To accomodate those needs the ``spatch`` code matching engine
+has hardcoded a few equivalences (isomorphisms) regarding XHP.
 
 
 Manual low-level refactoring
@@ -137,15 +151,13 @@ Manual low-level refactoring
 If the syntactical patch notation is not expressive enough for
 your refactoring needs, you can still express the refactoring 
 by using the internal pfff API that works
-on the ASTs of the source code. Here is the content 
+on the ASTs of the source code. 
+
+Here is the content 
 of ``pfff/demos/simple_refactoring.ml`` which
 explains how to use the internal OCaml pfff API to perform
 a simple refactoring: 
 http://github.com/facebook/pfff/commit/c7b66cb5471e390a83fd0379754135224a1b34f0
-
-.. 
-.. ==================================================
-
 
 Related work
 ===============================
