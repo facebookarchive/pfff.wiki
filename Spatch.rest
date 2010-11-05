@@ -76,6 +76,7 @@ but only when the call is nested inside a specific kind of
 calls to ``f``, the one where the first argument of ``f`` is 2.
 
 On this file::
+
         <?php
 	f(2, foo(2));
 	f(1, foo(1));
