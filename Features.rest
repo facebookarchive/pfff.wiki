@@ -144,25 +144,25 @@ Can see both the macro and micro organization of a project.
 Code search and navigation
 ----------------------------
 
-   * entity search, with completion (with integration for builtins too)
-   * file/dir search
-   * code navigation, directory/file navigation
-   * multi-dir navigation, to allow for instance to multi-navigate
-     on a project with the same directory name spreaded in many places
-     (e.g.  include/project,  test/project, ui/core/project, etc)
-   * code<->covering_test integration
-   * code<->PLEAC integration
-   * TOREPUT minimap
-   * TODO smooth zoom (a la google maps)
-   * TODO callers/callees navigation
+* entity search, with completion (with integration for builtins too)
+* file/dir search
+* code navigation, directory/file navigation
+* multi-dir navigation, to allow for instance to multi-navigate
+  on a project with the same directory name spreaded in many places
+  (e.g.  include/project,  test/project, ui/core/project, etc)
+* code<->covering_test integration
+* code<->PLEAC integration
+* TOREPUT minimap
+* TODO smooth zoom (a la google maps)
+* TODO callers/callees navigation
 
 Visual grep
 ~~~~~~~~~~~~~~~
 
-   * micro-level visual grep
-   * TODO macro-level visual grep
-   * TODO sgrep integration
-   * TODO flexible color scheme with sgrep poweful patterns
+* micro-level visual grep
+* TODO macro-level visual grep
+* TODO sgrep integration
+* TODO flexible color scheme with sgrep poweful patterns
 
 
 Editor integration 
@@ -170,38 +170,38 @@ Editor integration
 
 Editor integration  with line-precision file opening.
 
-   * emacs
-   * TODO: other
+* emacs
+* TODO: other
 
 Advanced source code highlighting
 ----------------------------------
 
-   * token-based source highlighting
-   * identifier highlighting; usually requires parsing to disambiguate 
-     the multiple uses of identifiers in a program (for classes, functions,
-     parameters, locals, types, etc)
-   * varying font size depending on class of the token
-   * local/global/parameter highlighting
-   * semantic highlighting, visual feedback on importance of entities 
-     (anamorphic entities)
+* token-based source highlighting
+* identifier highlighting; usually requires parsing to disambiguate 
+  the multiple uses of identifiers in a program (for classes, functions,
+  parameters, locals, types, etc)
+* varying font size depending on class of the token
+* local/global/parameter highlighting
+* semantic highlighting, visual feedback on importance of entities 
+  (anamorphic entities)
 
 Visual feedback on bad smell
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-   * dangerous functions
-   * dangerous patterns
-   * use of globals
-   * function calls with variable passed by ref
-   * TODO dead code
-   * TODO test coverage
-   * TODO test_rank
+* dangerous functions
+* dangerous patterns
+* use of globals
+* function calls with variable passed by ref
+* TODO dead code
+* TODO test coverage
+* TODO test_rank
    
 Visual debugger
 -------------------------
 
-   * TODO dynamic trace highlighting (use layer)
-   * TODO trace browsing
-   * TODO aspect layer + trace
+* TODO dynamic trace highlighting (use layer)
+* TODO trace browsing
+* TODO aspect layer + trace
 
 Misc
 =================
