@@ -124,8 +124,11 @@ Spatch
 Visualization
 =================
 
-- code overview using treemap + thumbnails; "google maps on source code". 
-  Can see both the macro and micro organization of a project.
+Google maps on source code
+-----------------------------
+
+Code overview using treemap + thumbnails. "A Google Maps on source code". 
+Can see both the macro and micro organization of a project.
 
    * architecture/category of a file using color scheme
    * labels with different size and alpha value
@@ -138,7 +141,8 @@ Visualization
      code_rank like metric
    
      
-- code search and navigation
+Code search and navigation
+----------------------------
 
    * entity search, with completion (with integration for builtins too)
    * file/dir search
@@ -152,19 +156,25 @@ Visualization
    * TODO smooth zoom (a la google maps)
    * TODO callers/callees navigation
 
-- visual grep
+Visual grep
+~~~~~~~~~~~~~~~
 
    * micro-level visual grep
    * TODO macro-level visual grep
    * TODO sgrep integration
    * TODO flexible color scheme with sgrep poweful patterns
 
-- editor integration with line-precision file opening
+
+Editor integration 
+--------------------
+
+Editor integration  with line-precision file opening.
 
    * emacs
    * TODO: other
 
-- source highlighting
+Advanced source code highlighting
+----------------------------------
 
    * token-based source highlighting
    * identifier highlighting; usually requires parsing to disambiguate 
@@ -175,7 +185,8 @@ Visualization
    * semantic highlighting, visual feedback on importance of entities 
      (anamorphic entities)
 
-- visual feedback on bad smell
+Visual feedback on bad smell
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
    * dangerous functions
    * dangerous patterns
@@ -185,7 +196,8 @@ Visualization
    * TODO test coverage
    * TODO test_rank
    
-- visual debug
+Visual debugger
+-------------------------
 
    * TODO dynamic trace highlighting (use layer)
    * TODO trace browsing
