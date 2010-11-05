@@ -7,17 +7,16 @@ Syntactical patch
 Introduction
 =======================
 
-.. mostly copy of Sgrep page
-
 The goal of ``spatch`` is to allow programmers to
 express and perform complex refactorings while using a syntax they
 already are familiar with, the patch syntax. For instance 
 to remove everywhere the second argument of a function ``foo`` 
 one can write this *syntactical patch*::
 
-  $ cat  remove_second_arg_foo.spatch
-  - foo(X, Y)
-  + foo(X)
+    //remove_second_arg_foo.spatch
+    foo(X, 
+   -    Y
+        )
 
 and then apply it on a codebase with::
 
@@ -28,11 +27,16 @@ has extra spaces between the comma and the second expression, because
 spatch works at the abstract syntax tree level, not at the token 
 or string level like patch or sed.
 
+One could also write is as::
+  // remove_second_arg_foo_alt.spatch
+  - foo(X, Y)
+  + foo(X)
+
 Motivations
 =======================
 
 Most programming languages do not have refactoring tools and when they have,
-like Java with Eclipse, the programmers is often limited to
+like Java with Eclipse, the programmer is often limited to
 a restricted set of refactorings such as "dropping an argument",
 "adding an argument", "move a function". Just like for [[Sgrep]],
 we want to easily express complex code 
@@ -53,11 +57,47 @@ The synopsis is::
 Features
 =======================
 
-Any Expression transformation
--------------------------------
+Any Expression, any transformation, any context
+-----------------------------------------------------------
 
 One can write any PHP expressions inside a syntactical patch
 and annotate with ``-`` and ``+`` any way you want.
+
+For instance with this spatch::
+			
+			f(2,
+			- foo(1)
+			+ foo(2)
+			)
+
+we want to replace every calls to ``foo(1)`` by ``foo(2)``
+but only when the call is nested inside a specific kind of
+calls to ``f``, the one where the first argument of ``f`` is 2.
+
+On this file::
+        <?php
+	f(2, foo(2));
+	f(1, foo(1));
+	f(2, foo(1));
+	f(2,
+  	  foo(1));
+
+spatch will generate::
+   $ ./spatch -c tests/php/spatch/foo.spatch tests/php/spatch/foo.php 
+   --- tests/php/spatch/foo.php	2010-11-04 22:58:16.000000000 -0700
+   +++ /tmp/trans-31284-13ff71.php	2010-11-04 23:12:35.000000000 -0700
+   @@ -5,8 +5,8 @@
+     
+     f(1, foo(1));
+     
+   - f(2, foo(1));
+   + f(2, foo(2));
+     
+     f(2, 
+   -  foo(1));
+   +  foo(2));
+	
+			
 
 Metavariables
 -------------------------------
