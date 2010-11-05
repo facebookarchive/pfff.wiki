@@ -27,7 +27,7 @@ has extra spaces between the comma and the second expression, because
 spatch works at the abstract syntax tree level, not at the token 
 or string level like patch or sed.
 
-One could also write is as::
+One could also write it as::
 
   // remove_second_arg_foo_alt.spatch
   - foo(X, Y)
