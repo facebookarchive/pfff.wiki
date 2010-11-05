@@ -9,13 +9,11 @@ Introduction
 
 .. mostly copy of Sgrep page
 
-**WORK IN PROGRESS**
-
-The goal of ``spatch`` at some point is to allow programmers to
+The goal of ``spatch`` is to allow programmers to
 express and perform complex refactorings while using a syntax they
-already are familiar with. For instance to remove everywhere the
-second argument of a function ``foo`` one could write this 
-*syntactical patch*::
+already are familiar with, the patch syntax. For instance 
+to remove everywhere the second argument of a function ``foo`` 
+one can write this *syntactical patch*::
 
   $ cat  remove_second_arg_foo.spatch
   - foo(X, Y)
@@ -23,38 +21,86 @@ second argument of a function ``foo`` one could write this
 
 and then apply it on a codebase with::
 
-  $ spatch -f remove_second_arg_foo.spatch *.php
+  $ spatch -c remove_second_arg_foo.spatch *.php
 
-This would work even if the function call is splitted on multiple lines or
+This works even if the function call is splitted on multiple lines or
 has extra spaces between the comma and the second expression, because 
-spatch would work at the abstract syntax tree level, not at the token 
+spatch works at the abstract syntax tree level, not at the token 
 or string level like patch or sed.
 
-**Nevertheless this syntactical patch notation is not ready yet so
-the only way for now to express refactoring using pfff is to
-write it in OCaml, using the internal pfff API that works
-on the ASTs of the source code. See the section below**.
+Motivations
+=======================
 
-.. Motivations
-.. =======================
-.. Most programming languages do not have refactoring tools and when they have,
-.. like Java with Eclipse, the programmers is often limited to
-.. a restricted set of refactorings such as "dropping an argument",
-.. "adding an argument", "move a function". Just like for ``sgrep``, 
-.. we want people to be able to easily express complex code 
-.. *patterns* as well as source-to-source transformation on those patterns.
+Most programming languages do not have refactoring tools and when they have,
+like Java with Eclipse, the programmers is often limited to
+a restricted set of refactorings such as "dropping an argument",
+"adding an argument", "move a function". Just like for [[Sgrep]],
+we want to easily express complex code 
+*patterns* but also source-to-source transformation on those patterns
+in a flexible way.
+
+Spatch is domain specific language to express such refactorings.
+
+Synopsis
+=======================
+
+The synopsis is::
+
+   $ spatch [-lang <lang>] -c <spatch_file>  <files_or_dirs>
+
+**For now only PHP is supported**
+
+Features
+=======================
+
+Any Expression transformation
+-------------------------------
+
+One can write any PHP expressions inside a syntactical patch
+and annotate with ``-`` and ``+`` any way you want.
+
+Metavariables
+-------------------------------
+
+TODO
+
+Isomorphisms
+-------------------------------
+
+The basic isomorphisms is that even if the spatch file contains
+extra spaces between tokens, or split an expression on multiple lines,
+it will still match code using a different indentation style because
+``spatch`` like ``sgrep`` works at the AST level.
+
+Here are a few other isomorphisms handled by ``spatch``:
+
+XHP shortcuts 
+~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+In XHP attributes can be given in any order. We want
+a spatch like::
+
+   <x:frag border=1>
+
+to match even code like::
+
+   <x:frag foo=2 border=1 bar=3>this is a body</x:frag>
+
+
 
 Manual low-level refactoring
 ===============================
 
-Here is the content of ``pfff/demos/simple_refactoring.ml`` which
+If the syntactical patch notation is not expressive enough for
+your refactoring needs, you can still express the refactoring 
+by using the internal pfff API that works
+on the ASTs of the source code. Here is the content 
+of ``pfff/demos/simple_refactoring.ml`` which
 explains how to use the internal OCaml pfff API to perform
 a simple refactoring: 
 http://github.com/facebook/pfff/commit/c7b66cb5471e390a83fd0379754135224a1b34f0
 
-
-
-.. Domain specific language to express refactoring
+.. 
 .. ==================================================
 
 
