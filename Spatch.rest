@@ -84,7 +84,8 @@ On this file::
 	f(2,
   	  foo(1));
 
-spatch will generate::
+``spatch`` will generate::
+
    $ ./spatch -c tests/php/spatch/foo.spatch tests/php/spatch/foo.php 
    --- tests/php/spatch/foo.php	2010-11-04 22:58:16.000000000 -0700
    +++ /tmp/trans-31284-13ff71.php	2010-11-04 23:12:35.000000000 -0700
