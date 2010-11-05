@@ -51,7 +51,11 @@ Synopsis
 
 The synopsis is::
 
-   $ spatch [-lang <lang>] -c <spatch_file>  <files_or_dirs>
+   $ spatch [-apply_patch] [-lang <lang>] -c <spatch_file>  <files_or_dirs>
+
+By default ``spatch`` generates a diff on stdout. Once you are confident
+that your syntactical patch is correct, you can then use the ``-apply_patch``
+to actually modify the relevant files.
 
 **For now only PHP is supported**
 
@@ -62,7 +66,7 @@ Any Expression, any transformation, any context
 -----------------------------------------------------------
 
 One can write any PHP expressions inside a syntactical patch
-and annotate with ``-`` and ``+`` any way you want.
+and annotate subparts of it with ``-`` and ``+`` any way you want.
 
 For instance with this spatch::
 			
@@ -73,7 +77,7 @@ For instance with this spatch::
 
 we want to replace every calls to ``foo(1)`` by ``foo(2)``
 but only when the call is nested inside a specific kind of
-calls to ``f``, the one where the first argument of ``f`` is 2.
+calls to ``f``, the ones where the first argument of ``f`` is 2.
 
 On this file::
 
