@@ -15,7 +15,7 @@ allow you to interactively navigate and search the codebase.
 
 Some software below have the ``(edu)`` tag meaning they have IMHO an
 educational value by being small and/or elegant. Some are also tagged
-with ``(OCaml))`` or ``(Haskell)``.
+with ``(OCaml)`` or ``(Haskell)``.
 
 This page contains developer-oriented and core software. See
 [[Examples2]] for more user-oriented software. See also [[Main]] for
