@@ -1,1 +1,37 @@
-Matrix
+.. contents::
+
+Matrix for features support
+=================================
+
+
+- good support: 
+    * [[Pfff:PHP]]: parsing, xhp parsing builtin support, 
+      global callgraph analysis, global 
+      class/define use/def analysis, bug finder (unused variable, 
+      use of undefined variable, etc), sgrep, deadcode 
+      analysis, code coverage (using phpunit and xdebug), control flow, 
+      experimental data flow, emacs TAGS, highlighter, semantic visual feedback 
+      in pfff_visual (important functions/classes/methods, bad smells
+      (specific to facebook for now))
+      
+- preliminary support: 
+    * [[Pfff:OCaml]]: parsing, hacky global analysis for callgraphs,
+      emacs TAGS, highlighter, experimental semantic visual feedback 
+      in pfff_visual (important functions, bad smells (use of globals))
+    * [[Pfff:Javascript]]: parsing, hacky global analysis for callgraphs,
+      highlighter, hacky class analysis, semantic visual feedback in pfff_visual
+      (important function/classes/methods)
+    * [[Pfff:C]], [[Pfff:C++]]: parsing, hacky global analysis for callgraph,
+      highlighter, experimental semantic visual feedback in pfff_visual
+      (important functions)
+    * [[Pfff:TeX]], [[Pfff:Noweb]]: parsing, hacky highlighter
+    * [[Pfff:Lisp]], [[Pfff:Scheme]]: lexing, hacky highlighter
+    * [[Pfff:Haskell]]: lexing, hacky highlighter
+
+- todo:
+    * [[Pfff:C#]]
+    * [[Pfff:Java]]: parsing
+    * [[Pfff:SQL]]: parsing
+    * [[Pfff:Python]]
+    * [[Pfff:Ruby]]
+
