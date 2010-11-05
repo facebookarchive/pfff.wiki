@@ -19,6 +19,25 @@ Here are the pfff tools:
 * ``pfff``, a small command line program to test the
   different programming language parsers
 
+
+* ``sgrep``, [[a syntactical grep|Sgrep]], to make it easy to find precise
+  code patterns
+
+* **NEW** ``spatch``, [[a syntactical patch|Spatch]], to make it easy 
+  to refactor code
+
+* ``scheck``, a lint-like [[bugs finder|Scheck]]
+
+* ``stags``, a more precise [[Emacs tag generator|PfffTags]]
+
+* ``pfff_visual``, a gtk and cairo based semantic source code
+  [[visualizer/navigator/searcher|Pfff_visual]]
+  leveraging the information computed by ``pfff_db_light``.
+  See  [[Examples]] and [[Examples2]] for screenshots of the tool applied to 
+  lots of different open source projects.
+
+
+
 * ``pfff_db_light``, which does some simple global analysis on a set of source
   files and store the data in a marshalled form in a file somewhere
   (e.g. ``/tmp/PFFF_DB.db``)
@@ -27,21 +46,6 @@ Here are the pfff tools:
   of source files and store the data in a database somewhere 
   (e.g. ``/tmp/pfff_db/``)
 
-* ``pfff_visual``, a gtk and cairo based semantic source code
-  [[visualizer/navigator/searcher|Pfff_visual]]
-  leveraging the information computed previously by ``pfff_db_light``.
-  See  [[Examples]] and [[Examples2]] for screenshots of the tool applied to 
-  lots of different open source projects.
-
-* ``sgrep``, [[a syntactical grep|Sgrep]], to make it easy to find precise
-  code patterns
-
-* ``spatch``, [[a syntactical patch|Spatch]], to make it easy to refactor
-  code
-
-* ``scheck``, a lint-like [[bugs finder|Scheck]]
-
-* ``pfff_tags``, a more precise [[Emacs tag generator|PfffTags]]
 
 * other command line tools leveraging the information computed by
   ``pfff_db`` such as a deadcode reaper, a test coverage generator, etc.
