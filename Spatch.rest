@@ -117,8 +117,8 @@ Isomorphisms
 The principle of ``spatch`` is to take a pattern file, the spatch file,
 and match it over a source file. By using metavariables we 
 get a more flexible pattern that can accomodate more source files.
-In the same even if the spatch file contains
-extra spaces between tokens, or split an expression on multiple lines,
+In the same way even if the spatch file contains
+extra spaces between tokens, or if an expression issplit on multiple lines,
 it will still match source files using a different indentation style because
 ``spatch`` like ``sgrep`` works at the AST level.
 
@@ -129,11 +129,11 @@ XHP shortcuts
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 In XHP, attributes can be given in any order but we actually
-don't care about that order when we write a spatch like::
+don't care about that order. When we write a spatch like::
 
    <x:frag border=1 foo=2></x:frag>
 
-We want it to match even code like::
+we want it to match even code like::
 
    <x:frag foo=2 border=1></x:frag>
 
