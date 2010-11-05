@@ -130,15 +130,15 @@ Google maps on source code
 Code overview using treemap + thumbnails. "A Google Maps on source code". 
 Can see both the macro and micro organization of a project.
 
-   * architecture/category of a file using color scheme
-   * labels with different size and alpha value
-   * thumbnail source view
-   * summary of important entities of a file in the thumbnail source view
-   * layers a la google earth with flexible color scheme
-     (for instance deadcode layer, code coverage layer, bad smell layer)
-   * TODO anamorphic representation using importance of a file instead of
-     size of file where importance can be number of callers/users or
-     code_rank like metric
+* architecture/category of a file using color scheme
+* labels with different size and alpha value
+* thumbnail source view
+* summary of important entities of a file in the thumbnail source view
+* layers a la google earth with flexible color scheme
+  (for instance deadcode layer, code coverage layer, bad smell layer)
+* TODO anamorphic representation using importance of a file instead of
+  size of file where importance can be number of callers/users or
+  code_rank like metric
    
      
 Code search and navigation
