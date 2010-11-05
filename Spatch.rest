@@ -133,7 +133,7 @@ We want it to match even code like::
 
    <x:frag foo=2 border=1></x:frag>
 
-Actually we also want it by default to match code like:
+Actually we also want it by default to match code like::
 
    <x:frag foo=2 bar=3 foobar=4></x:frag>
 
