@@ -166,9 +166,9 @@ http://github.com/facebook/pfff/commit/c7b66cb5471e390a83fd0379754135224a1b34f0
 Related work
 ===============================
 
-Related research work:
-
-- [[http://coccinelle.lip6.fr]]
+``spatch`` is a continuation of the work I've done on coccinelle, 
+an advanced refactoring tool for C http://coccinelle.lip6.fr/ I co-designed 
+with Julia Lawall.
 
 Related tools:
 
