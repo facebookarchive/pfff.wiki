@@ -30,8 +30,8 @@ Here are the pfff tools:
 
 * ``stags``, a more precise [[Emacs tag generator|Stags]]
 
-* ``pfff_visual``, a gtk and cairo based semantic source code
-  [[visualizer/navigator/searcher|Pfff_visual]]
+* ``codemap``, a gtk and cairo based semantic source code
+  [[visualizer/navigator/searcher|CodeMap]]
   leveraging the information computed by ``pfff_db_light``.
   See  [[Examples]] and [[Examples2]] for screenshots of the tool applied to 
   lots of different open source projects.

@@ -19,7 +19,7 @@ with ``(OCaml)`` or ``(Haskell)``.
 
 This page contains developer-oriented and core software. See
 [[Examples2]] for more user-oriented software. See also [[Main]] for
-documentation on pfff and [[Pfff_visual]] for documentation on the
+documentation on pfff and [[CodeMap]] for documentation on the
 visualizer.
 
 Kernels

@@ -46,7 +46,7 @@ of the processed project. It should ouput something like::
   We got 1791 entities in 243 files
   ...
 
-See [[Pfff_visual]] for more information.
+See [[CodeMap]] for more information.
 
 To perform some PHP refactorings see [[Spatch]].
 
