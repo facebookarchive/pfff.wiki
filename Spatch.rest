@@ -14,8 +14,8 @@ to remove everywhere the second argument of a function ``foo``
 one can write this *syntactical patch*::
 
     //remove_second_arg_foo.spatch
-    foo(X, 
-   -    Y
+    foo(X
+   -    ,Y
         )
 
 and then apply it on a codebase with::
@@ -30,7 +30,7 @@ or string level like patch or sed.
 One could also write it as::
 
   // remove_second_arg_foo_alt.spatch
-  - foo(X, Y)
+  - foo(X,Y)
   + foo(X)
 
 Motivations
