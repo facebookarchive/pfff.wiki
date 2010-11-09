@@ -7,16 +7,49 @@ Bugs finder
 Introduction
 =======================
 
-``scheck``
+The goal of ``scheck`` is to find stupid mistakes
+like typo in your code. For instance on this code::
+
+   function foo($avar) {
+     return $avarr;
+   }
+
+``scheck`` will complain with:
+
+  demos/scheck.php:4:9: CHECK: use of undefined variable $avarr
+  demos/scheck.php:3:13: CHECK: unused Param variable $avar
+
+.. On this example running the program with the PHP interpreter would
+.. also generate some warnings. Nevertheless ``scheck`` would issue
+
 
 Motivations
 =======================
 
+.. Many programming language compilers offer strong type-checking at
+.. as well as static detection of certain mistakes like the
+.. use of undeclared variables. This is not the case
+.. in many dynamic languages like PHP or Javascript. 
+.. Fortunately some people developed tools for those languages
+.. to at least avoid stu
+
 Synopsis
 =======================
 
+The synopsis is::
+
+   $ scheck [-strict] <files_or_dirs>
+
 Features
 =======================
+
+Here are the checks currently done by ``scheck``:
+
+Use of undeclared variable
+----------------------------
+
+Unused variables
+----------------------------
 
 Examples 
 ===========
@@ -30,5 +63,10 @@ Future work
 Related work 
 =============
 
+research:
 - Dawson Engler work
 - YuanYuan Zhou work
+
+
+tools:
+- JSLint

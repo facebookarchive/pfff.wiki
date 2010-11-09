@@ -26,7 +26,7 @@ Here are the pfff tools:
 * **NEW** ``spatch``, [[a syntactical patch|Spatch]], to make it easy 
   to refactor code
 
-* ``scheck``, a lint-like [[bugs finder|Scheck]]
+* **NEW** ``scheck``, a lint-like [[bugs finder|Scheck]]
 
 * ``stags``, a more precise [[Emacs tag generator|Stags]]
 
