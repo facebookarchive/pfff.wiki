@@ -14,10 +14,10 @@ like typo in your code. For instance on this code::
      return $avarr;
    }
 
-``scheck`` will complain with:
+``scheck`` will complain with::
 
-  demos/scheck.php:4:9: CHECK: use of undefined variable $avarr
-  demos/scheck.php:3:13: CHECK: unused Param variable $avar
+   demos/scheck.php:4:9: CHECK: use of undefined variable $avarr
+   demos/scheck.php:3:13: CHECK: unused Param variable $avar
 
 .. On this example running the program with the PHP interpreter would
 .. also generate some warnings. Nevertheless ``scheck`` would issue
