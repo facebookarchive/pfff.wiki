@@ -109,7 +109,20 @@ On this file::
 Metavariables
 -------------------------------
 
-TODO
+Just like for [[Sgrep]], ``spatch`` supports metavariables so you 
+can write syntactical patches like::
+
+  // remove_second_arg_foo_alt.spatch
+  - foo(X,Y)
+  + foo(X)
+
+You can use metavariables in place of full PHP expressions.
+
+You can also use metavariables for XHP attribute values as in::
+
+     <ui:section-header
+   -   border=X
+     ></ui:section-header>
 
 Isomorphisms
 -------------------------------
