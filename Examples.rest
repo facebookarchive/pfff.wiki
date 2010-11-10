@@ -443,7 +443,7 @@ HARM (Haskell)
 
 [[images/pfff_harm_c2_bof.jpg]]
 
-bootloader
+grub
 -----------------------
 
 .. [[images/pfff_grub.jpg]]
