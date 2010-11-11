@@ -18,7 +18,7 @@ simply do for instance::
 
 See [[Sgrep]] for more information.
 
-To visualize a PHP project using ``pfff_visual`` you first need
+To visualize a PHP project using ``codemap`` you first need
 to analyze it with ``pfff_db_light``::
 
    $./pfff_db_light -lang php /path/to/php/project/
@@ -34,7 +34,7 @@ later by the visualizer.
 
 Once the light database has been saved, simply do::
 
-  $ ./pfff_visual /path/to/php/project/
+  $ ./codemap /path/to/php/project/
 
 The tool will by default [1]_ look for a ``PFFF_DB.db`` file in the directory
 of the processed project. It should ouput something like::

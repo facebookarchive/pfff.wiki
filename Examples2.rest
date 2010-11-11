@@ -308,6 +308,9 @@ Igniter
 
 [[images/pfff_igniter_dcolors_bl.jpg]]
 
+Web.py (edu)
+------------
+
 
 Other compilers/interpreters
 ===============================
