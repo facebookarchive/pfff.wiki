@@ -26,11 +26,11 @@ Matrix for features support
     * [[Pfff:TeX]], [[Pfff:Noweb]]: parsing, hacky highlighter
     * [[Pfff:Lisp]], [[Pfff:Scheme]]: lexing, hacky highlighter
     * [[Pfff:Haskell]]: lexing, hacky highlighter
+    * [[Pfff:C#]]: lexing, hacky highlighter
+    * [[Pfff:Python]]: lexing, hack highlighter
 
 - todo:
-    * [[Pfff:C#]]
     * [[Pfff:Java]]: parsing
     * [[Pfff:SQL]]: parsing
-    * [[Pfff:Python]]
     * [[Pfff:Ruby]]
 
