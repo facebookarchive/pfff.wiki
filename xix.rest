@@ -32,7 +32,7 @@ HARM (Haskell)
 
 [[images/pfff_harm_c2_bof.jpg]]
 
-tecs *
+tecs
 -----------------------
 
 .. doing the tecs project is 3 stars, but the code of the tecs simulator
