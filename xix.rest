@@ -87,6 +87,9 @@ Compiler chain: fbcc (C)
 
 [[images/pfff_fbcc_c2.jpg]]
 
+Compiler generator: lex ?
+--------------------------------
+
 Compiler generator: byacc (C) *
 --------------------------------
 
@@ -94,8 +97,6 @@ Compiler generator: byacc (C) *
 
 [[images/pfff_byacc_c2.jpg]]
 
-Compiler generator: lex ?
---------------------------------
 
 Compiler generator: burg ?
 --------------------------------
@@ -217,6 +218,7 @@ Game
 
 chess-tomek (OCaml) **
 -----------------------
+.. git-ized
 
 [[images/pfff_chess_tomek_c2.jpg]]
 
@@ -232,6 +234,7 @@ ocamldoom (OCaml)
 
 ocamlquake (OCaml)
 -----------------------
+.. seems smaller than ocamldoom :)
 
 [[images/pfff_ocamlquake_c2.jpg]]
 
