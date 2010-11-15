@@ -17,6 +17,7 @@ Machine
 
 Spim (C) **
 -----------------------
+.. github-ized
 
 .. [[images/pfff_spim.jpg]]
 .. [[images/pfff_spim_bl3.jpg]]
@@ -43,6 +44,7 @@ OS
 
 Xv6 (C) **
 -----------------------
+.. github-ized
 
 .. [[images/pfff_xv6_with_dbinfo2.jpg]]
 .. [[images/pfff_xix_xv6_4.jpg]]
@@ -111,8 +113,9 @@ Compiler C: lcc (C) *
 
 [[images/pfff_lcc_c2.jpg]]
 
-Compiler other: c-- (OCaml)
---------------------------
+Compiler other: c-- (OCaml) *
+---------------------------------
+.. github-ized
 
 .. [[images/pfff_cminus_dcolors.jpg]]
 
@@ -120,6 +123,7 @@ Compiler other: c-- (OCaml)
 
 Compiler other: Tiger (OCaml) **
 -----------------------------------
+.. github-ized
 
 .. [[images/pfff_tiger_ml_dcolors.jpg]]
 .. images/pfff_tiger_ml_c2.jpg
@@ -129,6 +133,7 @@ Compiler other: Tiger (OCaml) **
 
 Compiler OCaml: Min-caml (OCaml)
 ---------------------------------
+.. github-ized
 
 .. [[images/pfff_mincaml2.jpg]]
 .. [[images/pfff_mincaml.jpg]]
@@ -254,8 +259,9 @@ elinks (C)
 
 [[images/pfff_elinks_dcolors.jpg]]
 
-mmm (OCaml)
+mmm (OCaml) *
 -----------------------
+.. github-ized
 
 [[images/pfff_mmm_dcolors.jpg]]
 
