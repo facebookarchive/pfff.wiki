@@ -67,7 +67,7 @@ Static analysis
 - test_rank
 
 
-Dyanamic analysis
+Dynamic analysis
 =================
 
 - tracing/profling
