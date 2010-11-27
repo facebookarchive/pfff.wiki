@@ -7,11 +7,11 @@ Matrix for features support
     * [[Pfff:PHP]]: parsing, xhp builtin parsing, 
       global callgraph analysis, global 
       class/define use/def analysis, bug finder (unused variable, 
-      use of undefined variable, etc), ``sgrep``, deadcode 
-      analysis, code coverage (using phpunit and xdebug), control flow, 
-      experimental data flow, emacs TAGS, highlighter, semantic visual feedback 
-      in ``codemap`` (important functions/classes/methods, bad smells
-      (specific to facebook for now)), ``spatch``
+      use of undefined variable, etc), ``sgrep`` for expressions, deadcode 
+      analysis, code coverage (using phpunit and xdebug), control flow graph, 
+      experimental intraprocedural data flow (reachable definitions and liveness), emacs TAGS, highlighter, semantic visual feedback 
+      in ``codemap`` (important functions/classes/methods, have-dynamic-calls, take-arg-by-ref, bad smells
+      (specific to facebook for now)), ``spatch`` for expressions, many layers (deadcode, coverage, bugs, security)
       
 - preliminary support: 
     * [[Pfff:OCaml]]: parsing, hacky global analysis for callgraphs,
