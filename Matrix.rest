@@ -23,14 +23,14 @@ Matrix for features support
     * [[Pfff:C]], [[Pfff:C++]]: parsing, hacky global analysis for callgraph,
       highlighter, experimental semantic visual feedback in ``codemap``
       (important functions)
+    * [[Pfff:Java]]: parsing, highlighter
     * [[Pfff:TeX]], [[Pfff:Noweb]]: parsing, hacky highlighter
     * [[Pfff:Lisp]], [[Pfff:Scheme]]: lexing, hacky highlighter
     * [[Pfff:Haskell]]: lexing, hacky highlighter
     * [[Pfff:C#]]: lexing, hacky highlighter
-    * [[Pfff:Python]]: lexing, hack highlighter
+    * [[Pfff:Python]]: lexing, hacky highlighter
 
 - todo:
-    * [[Pfff:Java]]: parsing
     * [[Pfff:SQL]]: parsing
     * [[Pfff:Ruby]]
 
