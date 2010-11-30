@@ -79,7 +79,7 @@ Bug finder
 
 - unused function (deadcode, sometimes the sign of a bug)
 - unused variable (often because of a typo)
-- TODO dead statements (using control flow graph)
+- dead statements (using control flow graph)
 - TODO dead assignements (using data flow liveness)
 - use of undefined variable
 
@@ -134,12 +134,26 @@ Can see both the macro and micro organization of a project.
 * labels with different size and alpha value
 * thumbnail source view
 * summary of important entities of a file in the thumbnail source view
-* layers a la google earth with flexible color scheme
-  (for instance deadcode layer, code coverage layer, bad smell layer)
 * TODO anamorphic representation using importance of a file instead of
   size of file where importance can be number of callers/users or
   code_rank like metric
    
+
+Layers
+---------------
+
+Layers a la google earth with flexible color scheme:
+
+* deadcode layer (using static information)
+* liveness layer (using dynamic information from profilers)
+* TODO code coverage layer (when have unit tests to run and trace)
+* bugs/bad smell layer (using scheck)
+* TODO cycomatic complexity layer
+* TODO code_rank layer
+* TODO test_rank layer
+* TODO distance_to_bottom layer
+* TODO activity layer (using git)
+* TODO age layer (using git)
      
 Code search and navigation
 ----------------------------
