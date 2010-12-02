@@ -32,22 +32,22 @@ Here are the pfff tools:
 
 * ``codemap``, a gtk and cairo based semantic source code
   [[visualizer/navigator/searcher|CodeMap]]
-  leveraging the information computed by ``pfff_db_light``.
+  leveraging the information computed by ``pfff_db``.
   See  [[Examples]] and [[Examples2]] for screenshots of the tool applied to 
   lots of different open source projects.
 
 
 
-* ``pfff_db_light``, which does some simple global analysis on a set of source
+* ``pfff_db``, which does some simple global analysis on a set of source
   files and store the data in a marshalled form in a file somewhere
   (e.g. ``/tmp/PFFF_DB.db``)
 
-* ``pfff_db``, which does some heavy language specific global analysis on a set
+* ``pfff_db_heavy``, which does some heavy language specific global analysis on a set
   of source files and store the data in a database somewhere 
   (e.g. ``/tmp/pfff_db/``)
 
 * other command line tools leveraging the information computed by
-  ``pfff_db`` such as a deadcode reaper, a test coverage generator, etc.
+  ``pfff_db_heavy`` such as a deadcode reaper, a test coverage generator, etc.
   
 
 
