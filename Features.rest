@@ -146,14 +146,14 @@ Layers a la google earth with flexible color scheme:
 
 * deadcode layer (using static information)
 * liveness layer (using dynamic information from profilers)
-* TODO code coverage layer (when have unit tests to run and trace)
+* code coverage layer (when have unit tests to run and trace)
 * bugs/bad smell layer (using scheck)
-* TODO cycomatic complexity layer
+* cycomatic complexity layer
+* age layer (using git)
+* number of authors layer (using git)
 * TODO code_rank layer
 * TODO test_rank layer
 * TODO distance_to_bottom layer
-* TODO activity layer (using git)
-* TODO age layer (using git)
      
 Code search and navigation
 ----------------------------
