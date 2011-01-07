@@ -15,7 +15,7 @@ Analyze statically and dynamically.
   test coverage, bugs, security bad smells)
 - git (age of lines, number of authors, activity)
 - org (number of people in different team or buildings or countries)
-- mailing lists
+- mailing lists, IRC, discussions
 - documentation (important abstractions, software architecture)
 
 for useful specifications, coupling, etc.
