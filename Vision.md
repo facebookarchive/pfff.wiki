@@ -11,9 +11,9 @@ Analyze statically and dynamically.
 # Mine all code artifacts: 
 
 - code (number of callers/users, distance to bottom, distance to use of
-  new concepts, refactoring effort, code complexity, code_rank, 
+  new concepts and refactoring effort, code complexity, code_rank, test_rank,
   test coverage, bugs, security bad smells)
-- git (age of lines, number of authors, number of modifs)
+- git (age of lines, number of authors, activity)
 - org (number of people in different team or buildings or countries)
 - mailing lists
 - documentation (important abstractions, software architecture)
