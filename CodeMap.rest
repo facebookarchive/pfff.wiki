@@ -19,8 +19,10 @@ Screnshots
 
 [[images/pfff_linux_0.01_c2.jpg]]
 
-[[images/pfff_ocaml_c2.jpg]]
+[[images/pfff_ocaml_source2.jpg]]
+[[images/pfff_ocaml_source3.jpg]]
 
+[[images/pfff_pfff_c2.jpg]]
 
 See  [[Examples]] and [[Examples2]] for screenshots of the tool applied to 
 lots of different open source projects.
