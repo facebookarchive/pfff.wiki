@@ -131,7 +131,7 @@ The principle of ``spatch`` is to take a pattern file, the spatch file,
 and match it over a source file. By using metavariables we 
 get a more flexible pattern that can accomodate more source files.
 In the same way even if the spatch file contains
-extra spaces between tokens, or if an expression issplit on multiple lines,
+extra spaces between tokens, or if an expression is split on multiple lines,
 it will still match source files using a different indentation style because
 ``spatch`` like ``sgrep`` works at the AST level.
 
