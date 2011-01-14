@@ -191,7 +191,7 @@ Future work
 
 Just Like for sgrep, generalizing spatch patterns to the full
 PHP language, not just PHP expressions, so one can refactor class
-definitions, function headers, etc.
+definitions, function headers, statements, etc.
 
 Related work
 ===============================
