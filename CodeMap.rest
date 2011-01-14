@@ -7,8 +7,17 @@ Semantic code visualizer
 Introduction
 =======================
 
-``codemap`` is a semantic source code visualizer.
+``codemap`` is a semantic source code visualizer. It's a X11 program
+that helps visualize, navigate, and search a large codebase. It can
+also be connected to an editor such as Emacs so that when you click
+somewhere in the codemap window it opens the appropriate file at the
+appropriate line in Emacs, a little bit like Speedbar do
+http://cedet.sourceforge.net/speedbar.shtml
 
+As you zoom in the codebase, codemap displays more information, a little
+bit like in Google maps: you first see only the files and directories,
+and then the important classes and functions, and then the important
+statements.
 
 See also [[Features#Visualization]].
 
@@ -34,4 +43,3 @@ How to reduce the size of specific files in the treemap ?
 You can try to put big files in a 'big/' subdirectory. The "big"
 directory name is hardcoded in pfff code to be part of the
 "Data" category which is then artificially reduced on the treemap.
-
