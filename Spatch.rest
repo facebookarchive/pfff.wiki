@@ -161,6 +161,16 @@ or code like::
 To accomodate those needs the ``spatch`` code matching engine
 has hardcoded a few equivalences (isomorphisms) regarding XHP.
 
+Speeding up things 
+====================
+
+``spatch`` is significantly slower than tools like ``sed`` because it
+works on a more complex structure than a stream of characters, the
+abstract syntax tree. Nevertheless you can combine it with ``git
+grep`` piped to ``xargs`` to speedup things::
+
+  $ git grep -l foo |xargs spatch -c remove_second_arg_foo.spatch
+
 
 Manual low-level refactoring
 ===============================
