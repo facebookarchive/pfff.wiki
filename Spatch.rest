@@ -175,13 +175,11 @@ grep`` piped to ``xargs`` to speedup things::
 Manual low-level refactoring
 ===============================
 
-If the syntactical patch notation is not expressive enough for
-your refactoring needs, you can still express the refactoring 
-by using the internal pfff API that works
-on the ASTs of the source code. 
+If the syntactical patch notation is not expressive enough for your
+refactoring needs, you can still express the refactoring by using the
+internal pfff API that works on the ASTs of the source code.
 
-Here is the content 
-of ``pfff/demos/simple_refactoring.ml`` which
+Here is the content of ``pfff/demos/simple_refactoring.ml`` which
 explains how to use the internal OCaml pfff API to perform
 a simple refactoring: 
 http://github.com/facebook/pfff/commit/c7b66cb5471e390a83fd0379754135224a1b34f0
