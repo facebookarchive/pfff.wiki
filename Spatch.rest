@@ -189,6 +189,10 @@ http://github.com/facebook/pfff/commit/c7b66cb5471e390a83fd0379754135224a1b34f0
 Future work
 ===============================
 
+Just Like for sgrep, generalizing spatch patterns to the full
+PHP language, not just PHP expressions, so one can refactor class
+definitions, function headers, etc.
+
 Related work
 ===============================
 
