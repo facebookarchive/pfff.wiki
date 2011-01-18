@@ -64,7 +64,8 @@ If you have git installed on your machine you can also do::
 Bugs/Feedback
 ------------------
 
-Email to  pad at  facebook dot com or click on "Issues" in the github project bar above.
+Email to pad at facebook dot com or click on "Issues" in the github
+project bar above.
 
 Documentation
 ------------------
