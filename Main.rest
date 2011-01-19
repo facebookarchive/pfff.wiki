@@ -118,16 +118,6 @@ Linux kernel
 
 [[images/pfff_linux_c2.jpg]]
 
-.. [[images/pfff_linux.jpg]]
-.. [[images/pfff_linux_0.01_with_dbinfo2.jpg]]
-.. [[images/pfff_linux_dcolors.jpg]]
-.. [[images/pfff_linux_0.01_dcolors.jpg]]
-
-.. better see the toplevel kernel/ and lib/ with the first-letter-red and blue
-.. dir
-
-[[images/pfff_linux_0.01_c2.jpg]]
-
 OCaml Compiler
 ~~~~~~~~~~~~~~~
 
