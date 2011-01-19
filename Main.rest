@@ -126,7 +126,7 @@ Linux kernel
 .. better see the toplevel kernel/ and lib/ with the first-letter-red and blue
 .. dir
 
-[[images/pfff_linux_0.01_c2.jpg]]
+[[images/pfff_linux_0.01_c2.jpg|align=left]]
 
 OCaml Compiler
 ~~~~~~~~~~~~~~~
