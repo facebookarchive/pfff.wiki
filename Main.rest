@@ -116,7 +116,7 @@ See also [[Examples]] and [[Examples2]].
 Linux kernel
 ~~~~~~~~~~~~~~~
 
-[[images/pfff_linux_c2.jpg|align=left]]
+[[images/pfff_linux_c2.jpg]]
 
 .. [[images/pfff_linux.jpg]]
 .. [[images/pfff_linux_0.01_with_dbinfo2.jpg]]
@@ -126,7 +126,7 @@ Linux kernel
 .. better see the toplevel kernel/ and lib/ with the first-letter-red and blue
 .. dir
 
-[[images/pfff_linux_0.01_c2.jpg|align=left]]
+[[images/pfff_linux_0.01_c2.jpg]]
 
 OCaml Compiler
 ~~~~~~~~~~~~~~~
@@ -134,11 +134,11 @@ OCaml Compiler
 .. [[images/pfff_ocaml.jpg]]
 .. [[images/pfff_ocaml_dcolors.jpg]]
 
-[[images/pfff_ocaml_c2.jpg|align=left]]
+[[images/pfff_ocaml_c2.jpg]]
 
 
-[[images/pfff_ocaml_source2.jpg|align=left]]
-[[images/pfff_ocaml_source3.jpg|align=left]]
+[[images/pfff_ocaml_source2.jpg]]
+[[images/pfff_ocaml_source3.jpg]]
 
 Pfff itself
 ~~~~~~~~~~~~~~~
@@ -146,7 +146,7 @@ Pfff itself
 .. [[images/pfff_pfff_source.jpg]]
 .. [[images/pfff_pfff_dcolors.jpg]]
 
-[[images/pfff_pfff_c2.jpg|align=left]]
+[[images/pfff_pfff_c2.jpg]]
 
 
 Videos
