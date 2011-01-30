@@ -166,7 +166,9 @@ co-designed with Julia Lawall.
 
 Related research work:
 
-- [[http://research.microsoft.com/en-us/groups/hip/]]
+- [[http://research.microsoft.com/en-us/groups/hip/]] and
+  especially 
+  http://research.microsoft.com/en-us/projects/spatialcode/default.aspx
 - SeeSoft
 - AspectBrowser
 
