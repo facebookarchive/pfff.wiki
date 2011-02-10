@@ -14,10 +14,10 @@ of ``strstr`` to ``false`` one can simply write::
 
    $ sgrep -e 'strstr(...) == false' *.php
 
-This will work even if the expression is splitted on multiple lines or
-has extra spaces between ``==`` and ``false``, because ``sgrep`` works at the
-abstract syntax tree level, not at the token or string level like
-``grep``.
+This will work even if the expression is splitted on multiple lines in
+the PHP files or has extra spaces between ``==`` and ``false``,
+because ``sgrep`` works at the abstract syntax tree level, not at the
+token or string level like ``grep``.
 
 Motivations
 =======================
