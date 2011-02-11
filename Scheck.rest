@@ -71,6 +71,10 @@ TODO Use of undefined member
 TODO Use of undefined method
 -----------------------------------
 
+TODO Incompatible type
+-------------------------------------
+This requires a sophisticated type inference analysis.
+
 Ugly code (use of dynamic features)
 -------------------------------------
 
