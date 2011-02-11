@@ -26,12 +26,12 @@ like typo in your code. For instance on this code::
 Motivations
 =======================
 
-.. Many programming language compilers offer strong type-checking at
-.. as well as static detection of certain mistakes like the
-.. use of undeclared variables. This is not the case
-.. in many dynamic languages like PHP or Javascript. 
-.. Fortunately some people developed tools for those languages
-.. to at least avoid stu
+Many programming language compilers offer strong type-checking
+as well as static detection of certain mistakes like the
+use of undeclared variables. This is not the case
+in many dynamic languages like PHP or Javascript.
+Fortunately one can write programming language frontend a la lint
+that detect those mistakes.
 
 Synopsis
 =======================
@@ -45,11 +45,40 @@ Features
 
 Here are the checks currently done by ``scheck``:
 
+.. see lang_php/analyze/checker/error_php.ml
+
 Use of undeclared variable
 ----------------------------
 
-Unused variables
+Unused variable
 ----------------------------
+
+Use of undefined entity (class, function, constant)
+-----------------------------------------------------
+
+Mutiple definitions of entity
+-----------------------------------------------------
+
+Wrong number of arguments in a call
+-----------------------------------------------------
+
+Wrong order of arguments in a call
+-----------------------------------
+
+TODO Use of undefined member
+-----------------------------------
+
+TODO Use of undefined method
+-----------------------------------
+
+Ugly code (use of dynamic features)
+-------------------------------------
+
+Dead statements
+-------------------------------------
+
+Dead entities
+-------------------------------------
 
 Examples 
 ===========
