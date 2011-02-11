@@ -222,7 +222,7 @@ Misc
 =================
 
 - integration with version control system (git)
-- SEMI integration with documentation (e.g. document builtins)
+- SEMI integration with documentation (e.g. manual describing builtins)
 - TODO integration with mailing list
 - preprocessor
 - closure by source-to-source transformation
