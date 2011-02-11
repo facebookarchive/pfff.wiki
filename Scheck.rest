@@ -80,11 +80,11 @@ Ugly code (use of dynamic features)
 
 Dead statement
 -------------------------------------
-This use a control flow graph analysis.
+This uses a control flow graph analysis.
 
 Dead entity
 -------------------------------------
-This use a simple global use/def analysis. This requires
+This uses a simple global use/def analysis. This requires
 to have access to the whole codebase.
 
 
