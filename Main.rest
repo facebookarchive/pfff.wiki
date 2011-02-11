@@ -186,7 +186,7 @@ In the press
 ------------------
 
 - [[http://lucato.it/pfff]]
-
+- [[https://sites.google.com/site/pythonhackathon/home/2011-02]]
 
 About OCaml
 ------------------
