@@ -198,6 +198,7 @@ Advanced source code highlighting
 * local/global/parameter highlighting
 * semantic highlighting, visual feedback on importance of entities 
   (anamorphic entities)
+* bad smell highlighting (use of globals, call by reference, etc)
 
 Visual feedback on bad smell
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
