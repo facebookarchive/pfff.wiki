@@ -221,7 +221,7 @@ Visual debugger
 Misc
 =================
 
-- integration with version control system
+- integration with version control system (git)
 - SEMI integration with documentation (e.g. document builtins)
 - TODO integration with mailing list
 - preprocessor
