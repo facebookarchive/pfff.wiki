@@ -91,7 +91,7 @@ to have access to the whole codebase.
 Other analysis
 -------------------------------------
 
-See [[Features]]
+See [[Features#Bug_finder]]
 
 Examples 
 ===========
