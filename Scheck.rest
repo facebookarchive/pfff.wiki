@@ -78,11 +78,14 @@ This requires a sophisticated type inference analysis.
 Ugly code (use of dynamic features)
 -------------------------------------
 
-Dead statements
+Dead statement
 -------------------------------------
+This use a control flow graph analysis.
 
-Dead entities
+Dead entity
 -------------------------------------
+This use a simple global use/def analysis. This requires
+to have access to the whole codebase.
 
 Examples 
 ===========
