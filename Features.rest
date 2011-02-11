@@ -107,7 +107,7 @@ Sgrep
   struct definitions, xhp attributes, etc)
 - TODO typed metavariables
 
-- TODO statement matcher
+- SEMI statement matcher
 - TODO full language matcher
 - TODO '...' between statements or entities
 
@@ -117,7 +117,7 @@ Spatch
 
 - syntactical sed for expressions
 - +/- on any PHP constructions (a la coccinelle) in any expression context
-- TODO support not just PHP expressions but also statements
+- SEMI support not just PHP expressions but also statements
   function header, class header, etc
 - TODO typed metavariables
 
