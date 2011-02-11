@@ -67,9 +67,11 @@ Wrong order of arguments in a call
 
 TODO Use of undefined member
 -----------------------------------
+This requires a class analysis
 
 TODO Use of undefined method
 -----------------------------------
+This requires a class analysis.
 
 TODO Incompatible type
 -------------------------------------
