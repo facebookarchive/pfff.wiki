@@ -128,7 +128,7 @@ You can also use metavariables for XHP attribute values as in::
      ></ui:section-header>
 
 
-See [[Sgrep/Metavariables]] for more examples.
+See [[Sgrep#Metavariables]] for more examples.
 
 Isomorphisms
 -------------------------------
