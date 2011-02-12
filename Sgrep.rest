@@ -129,7 +129,7 @@ XHP metavariables
 ~~~~~~~~~~~~~~~~~~~~~
 You can also use metavariables for XHP attribute values as in::
 
-     <ui:section-header border=X></ui:section-header>
+   $ sgrep -e  '<ui:section-header border=X></ui:section-header>' *.php
 
 Optional arguments 
 --------------------
