@@ -33,17 +33,17 @@ Basic analysis
 Global analysis
 =================
 
-- persistent storage (using berkeley DB or just single marshalled file)
+- persistent storage (using berkeley DB or a single marshalled or JSON file)
   to scale to thousands of files and million lines of code
 - function callgraph
-- def/use of entities (functions, classes, methods, fields)
-- method callgraph (handling self/parent, and ambiguities because
+- def/use of entities (functions, classes, constants)
+- SEMI method callgraph (handling self/parent, and ambiguities because
   of imprecise analysis)
 - include analysis (can require to define an environment
   containing global settings to a project)
 - builtins analysis
 - TODO class analysis (requires dataflow in general)
-- TODO type inference (requires simplified IL and dataflow)
+- TODO type inference (requires simplified AST and dataflow)
 
 - TODO interprocedural bottom-up analysis
 - TODO summary-based interprocedural analysis
