@@ -26,9 +26,9 @@ Parsing
 Basic analysis
 =================
 
-- simplified AST a la CIL (see http://www.cs.berkeley.edu/~necula/cil/)
+- SEMI simplified AST a la CIL (see http://www.cs.berkeley.edu/~necula/cil/)
 - control flow graph (intra-procedural)
-- generic data flow (intra-procedural)
+- SEMI generic data flow (intra-procedural)
 
 Global analysis
 =================
