@@ -17,6 +17,7 @@ Mine all code artifacts
 =========================
 
 Mine:
+
 - code (number of callers/users, distance to bottom, distance to use of
   new concepts and refactoring effort, code complexity, code_rank, test_rank,
   test coverage, bugs, security bad smells)
