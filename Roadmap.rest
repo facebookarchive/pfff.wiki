@@ -55,18 +55,6 @@ patch) to transform generically code.
 Like for sgrep, generalizing spatch patterns to the full
 PHP language.
 
-Javascript support
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-Doing all those kinds of work but for Javascript instead of PHP (I've
-already started the javascript parser).
-
-C++ Support
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-Doing all those kinds of work but for C++ (again, I already have a
-good start at the C++ parser).
-
 Visualizer
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
@@ -84,6 +72,18 @@ would be really like google maps. We could just
 pre-render the treemap at different levels and provide smooth
 transitions from one level to the other. Again, not sure this is very
 useful, but it would be sexy.
+
+Javascript support
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Doing all those kinds of work but for Javascript instead of PHP (I've
+already started the javascript parser).
+
+C++ Support
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Doing all those kinds of work but for C++ (again, I already have a
+good start at the C++ parser).
 
 
 Medium
