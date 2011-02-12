@@ -14,6 +14,15 @@ Architecture
 
 [[images/pfff_pfff_source_large4.jpg]]
 
+Subsystems documentation
+===========================
+
+- [[Commons library|Commons.pdf]]
+- [[Visualizer|Visual.pdf]]
+- [[Treemap library|Treemap.pdf]]
+- [[Parsing PHP|Parsing_php.pdf]]
+- [[Analyze PHP|Analyze_php.pdf]]
+
 Extending pfff
 ===========================
 
