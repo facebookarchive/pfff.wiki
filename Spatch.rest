@@ -8,7 +8,7 @@ Introduction
 =======================
 
 The goal of ``spatch`` is to allow programmers to
-express and perform complex refactorings while using a syntax they
+express and perform complex *refactorings* while using a syntax they
 already are familiar with, the patch syntax. For instance 
 to remove everywhere the second argument of a function ``foo`` 
 one can write this *syntactical patch*::
@@ -22,7 +22,11 @@ and then apply it on a codebase with::
 
   $ spatch -c remove_second_arg_foo.spatch *.php
 
-This works even if the function call is splitted on multiple lines or
+or::
+
+  $ find | grep .php | xargs spatch -c remove_second_arg_foo.spatch
+
+This will work even if the function call is splitted on multiple lines or
 has extra spaces between the comma and the second expression, because 
 spatch works at the abstract syntax tree level, not at the token 
 or string level like patch or sed.
@@ -43,8 +47,7 @@ a restricted set of refactorings such as "dropping an argument",
 we want to easily express complex code 
 *patterns* but also source-to-source transformation on those patterns
 in a flexible way.
-
-Spatch is domain specific language to express such refactorings.
+Spatch is *domain specific language* to express such refactorings.
 
 Synopsis
 =======================
@@ -123,6 +126,9 @@ You can also use metavariables for XHP attribute values as in::
      <ui:section-header
    -   border=X
      ></ui:section-header>
+
+
+See [[Sgrep/Metavariables]] for more examples.
 
 Isomorphisms
 -------------------------------

@@ -14,12 +14,16 @@ of ``strstr`` to ``false`` one can simply write::
 
    $ sgrep -e 'strstr(...) == false' *.php
 
+or::
+
+  $ find | grep .php | xargs sgrep -e 'strstr(...) == false'
+
 This will work even if the expression is splitted on multiple lines in
 the PHP files or has extra spaces between ``==`` and ``false``,
 because ``sgrep`` works at the abstract syntax tree level, not at the
 token or string level like ``grep``.
 
-See also [[Spatch]] to not only match but also transform code patterns.
+See also [[Spatch]] to not only *match* but also *transform* code patterns.
 
 Motivations
 =======================
@@ -120,6 +124,12 @@ $V as in::
 
 this will match ``$foo->meth(1)``, ``$this->foo->meth(1)``. 
 
+XHP metavariables
+~~~~~~~~~~~~~~~~~~~~~
+You can also use metavariables for XHP attribute values as in::
+
+     <ui:section-header border=X></ui:section-header>
+
 Optional arguments 
 --------------------
 
@@ -138,6 +148,44 @@ strings as in::
    $ sgrep -e 'foo("...")'
 
 This with match foo("foo"), foo(""), but not foo(1).
+
+Isomorphisms
+-------------------------------
+
+The principle of ``sgrep`` is to take a pattern
+and match it over a source file. By using metavariables we 
+get a more flexible pattern that can accomodate more source files.
+In the same way even if the pattern contains
+extra spaces between tokens, or if an expression is split on multiple lines,
+it will still match source files using a different indentation style because
+``sgrep`` works at the AST level.
+
+Here are a few other tricks done by ``sgrep`` called **isomorphisms**
+which allow the pattern to accomodate more source files:
+
+XHP shortcuts 
+~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+In XHP, attributes can be given in any order but we actually
+don't care about that order. When we write a spatch like::
+
+   <x:frag border=1 foo=2></x:frag>
+
+we want it to match even code like::
+
+   <x:frag foo=2 border=1></x:frag>
+
+Actually we also want it by default to match code like::
+
+   <x:frag foo=2 bar=3 foobar=4></x:frag>
+
+or code like::
+
+   <x:frag foo=2 border=1 foobar=3>this is a body</x:frag>
+
+To accomodate those needs the ``spatch`` code matching engine
+has hardcoded a few equivalences (isomorphisms) regarding XHP.
+
 
 Examples 
 ===========
@@ -229,7 +277,5 @@ because $V will match any kind of lvalue expression.
 Future work 
 =============
 
-It can be extended to allow more complex patterns, or to match over
-statements, not just expressions, or functions. It can be extended
-to allow to not just match but also transform, to not have only a
-syntactical grep but also a syntactical patch.
+Allow more complex patterns, allow to match over
+statements, not just expressions, or functions, or classes.
