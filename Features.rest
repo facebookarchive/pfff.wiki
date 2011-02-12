@@ -79,15 +79,13 @@ Dynamic analysis
 Bug finder
 =================
 
-- unused function/class (deadcode, sometimes the sign of a bug)
+- unused entity (deadcode, sometimes the sign of a bug)
+- undefined entity (function, class, constant)
 - unused variable (often because of a typo)
+- use of undefined variable
 - dead statements (using control flow graph)
 - TODO dead assignements (using data flow liveness)
-- use of undefined variable
-
-- undefined entity (function, class, constant)
 - TODO undefined field/method (requires class analysis)
-
 - TODO typing error (requires type inference, obviously)
 
 API finder
