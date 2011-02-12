@@ -84,6 +84,11 @@ More Screnshots
 See  [[Examples]] and [[Examples2]] for screenshots of the tool applied to 
 lots of different open source projects.
 
+Internals
+=======================
+
+See [[Visual.pdf]].
+
 FAQ
 =======================
 
