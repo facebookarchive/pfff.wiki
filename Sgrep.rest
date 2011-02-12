@@ -128,8 +128,8 @@ about the other args as in::
 
 this will match foo(1), foo(1,2), etc. 
 
-String metavariable 
---------------------
+String wildcard pattern 
+------------------------
 You can use "..." in a pattern to say you want to match only constant
 strings as in::
 
