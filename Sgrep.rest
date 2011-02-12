@@ -16,7 +16,7 @@ of ``strstr`` to ``false`` one can simply write::
 
 or::
 
-  $ find | grep .php | xargs sgrep -e 'strstr(...) == false'
+  $ find -name "*.php" | xargs sgrep -e 'strstr(...) == false'
 
 This will work even if the expression is splitted on multiple lines in
 the PHP files or has extra spaces between ``==`` and ``false``,
