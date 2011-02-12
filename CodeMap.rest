@@ -87,7 +87,7 @@ lots of different open source projects.
 Internals
 =======================
 
-See [[Visual.pdf]].
+See [[Visualizer manual|Visual.pdf]].
 
 FAQ
 =======================
