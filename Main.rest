@@ -74,6 +74,8 @@ Screenshots
 Here is a screenshot of [[Codemap]] when applied on the early source
 of the Linux kernel:
 
+.. 
+
 [[images/pfff_linux_0.01_c2.jpg|align=left]]
 
 
@@ -198,4 +200,3 @@ In the press
 
 - [[http://lucato.it/pfff]]
 - [[https://sites.google.com/site/pythonhackathon/home/2011-02]]
-
