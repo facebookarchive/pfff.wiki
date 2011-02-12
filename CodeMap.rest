@@ -21,6 +21,13 @@ statements.
 
 See also [[Features#Visualization]].
 
+Motivations
+=======================
+
+.. big screen, people put vertical, big codebase, small editor
+
+.. http://en.wikipedia.org/treemap
+
 Screnshots
 ============
 
