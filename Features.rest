@@ -55,10 +55,10 @@ Global analysis
 Static analysis
 =================
 
-- dead functions reaper
-- code_rank (useful to understand the core functions of a project,
-  but not better than the simple number_of_callers when want to
-  undetstand the important functions in a API; so complementary)
+- dead functions and classes reaper
+- code_rank, useful to understand the core functions of a project
+  (but not than better than a simple number_of_callers analysis when want to
+  understand the important functions in a API; so complementary)
 - cyclomatic complexity
 - reaching definitions (using data flow analysis)
 - liveness (using data flow analysis)
@@ -72,7 +72,7 @@ Static analysis
 Dynamic analysis
 =================
 
-- tracing/profling
+- tracing/profling (using xhprof and xdebug)
 - test coverage (requires tracing)
 - underministic bug finder (using trace and diff)
 
