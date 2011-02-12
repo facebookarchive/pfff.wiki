@@ -5,7 +5,7 @@ Features
 =======================
 
 For now only PHP has support for all the following features. The other
-programming languages have partial support (see [[Matrix]]).
+programming languages have only partial support (see [[Matrix]]).
 
 Parsing
 ============
