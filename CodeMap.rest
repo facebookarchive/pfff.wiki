@@ -11,16 +11,17 @@ Introduction
 that helps visualize, navigate, and search a large codebase. It can
 also be connected to an editor such as Emacs so that when you click
 somewhere in the codemap window it opens the appropriate file at the
-appropriate line in Emacs (a little bit like Speedbar do
+appropriate line in Emacs (a little bit like Speedbar, see
 http://cedet.sourceforge.net/speedbar.shtml).
 
 As you zoom in the codebase, codemap displays more information, a little
-bit like Google maps: you first see only the files and directories,
+bit like Google Earth: you first see only the files and directories,
 and then the important classes and functions, and then the important
 statements. By leveraging results from static and dynamic analysis
 codemap can "understand" the source code it is displaying and highlight
 the important parts. This helps understand quickly code you have
-never seen before.
+never seen before. Again like Google Earth, codemap also provides *layers*
+that helps seeing the codebase through different angles.
  
 Motivations
 =======================
