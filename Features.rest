@@ -79,7 +79,7 @@ Dynamic analysis
 Bug finder
 =================
 
-- unused function (deadcode, sometimes the sign of a bug)
+- unused function/class (deadcode, sometimes the sign of a bug)
 - unused variable (often because of a typo)
 - dead statements (using control flow graph)
 - TODO dead assignements (using data flow liveness)
