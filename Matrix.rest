@@ -3,34 +3,39 @@
 Matrix for features support
 =================================
 
-- good support: 
-    * [[Pfff:PHP]]: parsing, xhp builtin parsing, 
-      global callgraph analysis, global 
-      class/define use/def analysis, bug finder (unused variable, 
-      use of undefined variable, etc), ``sgrep`` for expressions, deadcode 
-      analysis, code coverage (using phpunit and xdebug), control flow graph, 
-      experimental intraprocedural data flow (reachable definitions and liveness), emacs TAGS, highlighter, semantic visual feedback 
-      in ``codemap`` (important functions/classes/methods, have-dynamic-calls, take-arg-by-ref, bad smells
-      (specific to facebook for now)), ``spatch`` for expressions, many layers (deadcode, coverage, bugs, security)
-      
-- preliminary support: 
-    * [[Pfff:OCaml]]: parsing, hacky global analysis for callgraphs,
-      emacs TAGS, highlighter, experimental semantic visual feedback 
-      in ``codemap`` (important functions, bad smells (use of globals))
-    * [[Pfff:Javascript]]: parsing, hacky global analysis for callgraphs,
-      highlighter, hacky class analysis, semantic visual feedback in ``codemap``
-      (important function/classes/methods)
-    * [[Pfff:C]], [[Pfff:C++]]: parsing, hacky global analysis for callgraph,
-      highlighter, experimental semantic visual feedback in ``codemap``
-      (important functions)
-    * [[Pfff:Java]]: parsing, highlighter
-    * [[Pfff:TeX]], [[Pfff:Noweb]]: parsing, hacky highlighter
-    * [[Pfff:Lisp]], [[Pfff:Scheme]]: lexing, hacky highlighter
-    * [[Pfff:Haskell]]: lexing, hacky highlighter
-    * [[Pfff:C#]]: lexing, hacky highlighter
-    * [[Pfff:Python]]: lexing, hacky highlighter
+Good support
+-----------------
 
-- todo:
-    * [[Pfff:SQL]]: parsing
-    * [[Pfff:Ruby]]
+* [[Pfff:PHP]]: parsing, xhp builtin parsing, 
+  global callgraph analysis, global 
+  class/define use/def analysis, bug finder (unused variable, 
+  use of undefined variable, etc), ``sgrep`` for expressions, deadcode 
+  analysis, code coverage (using phpunit and xdebug), control flow graph, 
+  experimental intraprocedural data flow (reachable definitions and liveness), emacs TAGS, highlighter, semantic visual feedback 
+  in ``codemap`` (important functions/classes/methods, have-dynamic-calls, take-arg-by-ref, bad smells
+  (specific to facebook for now)), ``spatch`` for expressions, many layers (deadcode, coverage, bugs, security)
+      
+Preliminary support
+----------------------
+
+* [[Pfff:OCaml]]: parsing, hacky global analysis for callgraphs,
+  emacs TAGS, highlighter, experimental semantic visual feedback 
+  in ``codemap`` (important functions, bad smells (use of globals))
+* [[Pfff:Javascript]]: parsing, hacky global analysis for callgraphs,
+  highlighter, hacky class analysis, semantic visual feedback in ``codemap``
+  (important function/classes/methods)
+* [[Pfff:C]], [[Pfff:C++]]: parsing, hacky global analysis for callgraph,
+  highlighter, experimental semantic visual feedback in ``codemap``
+  (important functions)
+* [[Pfff:Java]]: parsing, highlighter
+* [[Pfff:TeX]], [[Pfff:Noweb]]: parsing, hacky highlighter
+* [[Pfff:Lisp]], [[Pfff:Scheme]]: lexing, hacky highlighter
+* [[Pfff:Haskell]]: lexing, hacky highlighter
+* [[Pfff:C#]]: lexing, hacky highlighter
+* [[Pfff:Python]]: lexing, hacky highlighter
+
+Todo
+--------
+* [[Pfff:SQL]]: parsing
+* [[Pfff:Ruby]]
 
