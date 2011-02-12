@@ -87,37 +87,14 @@ part2: [[http://www.youtube.com/watch?v=993pmNLY_VU]]
 Documentation
 ------------------
 
-Entry points: 
-~~~~~~~~~~~~~~~
-
-- [[Vision]]
-- [[Features]]
-- work in progress: [[Pfff manual|pfff.pdf]]
-
-The visualizer 
-~~~~~~~~~~~~~~~
-
-See [[Codemap]] and the work in progress: [[Visualizer manual|Visual.pdf]].
-
-sgrep/spatch
-~~~~~~~~~~~~~
-
-See [[Sgrep]] and [[Spatch]].
-
-scheck
-~~~~~~~~~~~~~
-
-See [[Scheck]].
-
-Language specifics analysis and tools 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-See [[Matrix]].
-
-Internals 
-~~~~~~~~~~~~~~~
-
-See [[Internals]].
+- Entry points: [[Vision]], [[Features]], 
+  work in progress: [[Pfff manual|pfff.pdf]]
+- The visualizer: see [[Codemap]] and the 
+  work in progress: [[Visualizer manual|Visual.pdf]]
+- sgrep/spatch: see [[Sgrep]] and [[Spatch]]
+- scheck: see [[Scheck]]
+- Language specifics analysis and tools: see [[Matrix]]
+- Internals: see [[Internals]]
 
 Contribute
 ------------------
