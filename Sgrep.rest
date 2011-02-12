@@ -137,18 +137,19 @@ Optional arguments
 You can also use *'...'* in arguments at the end to say you dont care
 about the other args as in::
 
-    $ sgrep -e 'foo(1, ...)' 
+    $ sgrep -e 'foo(1, ...)' *.php
 
-this will match foo(1), foo(1,2), etc. 
+this will match ``foo(1)``, ``foo(1,2)``, etc. 
 
 String wildcard pattern 
 ------------------------
+
 You can use "..." in a pattern to say you want to match only constant
 strings as in::
 
-   $ sgrep -e 'foo("...")'
+   $ sgrep -e 'foo("...")' *.php
 
-This with match foo("foo"), foo(""), but not foo(1).
+This with match ``foo("foo")``, ``foo("")``, but not ``foo(1)``.
 
 Isomorphisms
 -------------------------------
