@@ -35,7 +35,7 @@ Architecture
 .. [[images/pfff_pfff_source_large2.jpg]]
 .. [[images/pfff_pfff_source_large3.jpg]]
 
-[[images/pfff_pfff_source_large4.jpg]]
+[[images/pfff_pfff_source_large4.jpg|align=left]]
 
 
 Subsystems documentation
