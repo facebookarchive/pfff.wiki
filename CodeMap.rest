@@ -20,7 +20,7 @@ and then the important classes and functions, and then the important
 statements. By leveraging results from static and dynamic analysis
 codemap can "understand" the source code it is displaying and highlight
 the important parts. This helps understand quickly code you have
-never seen before. Again like Google Earth, codemap also provides *layers*
+never seen before. Also like Google Earth codemap provides *layers*
 that helps seeing the codebase through different angles.
  
 Motivations
