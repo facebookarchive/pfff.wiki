@@ -25,10 +25,10 @@ Here are the pfff tools:
 * ``sgrep``, [[a syntactical grep|Sgrep]], to make it easy to find precise
   code patterns
 
-* **NEW** ``spatch``, [[a syntactical patch|Spatch]], to make it easy 
+* ``spatch``, [[a syntactical patch|Spatch]], to make it easy 
   to refactor code
 
-* **NEW** ``scheck``, a lint-like [[bugs finder|Scheck]]
+* ``scheck``, a lint-like [[bugs finder|Scheck]]
 
 * ``stags``, a more precise [[Emacs tag generator|Stags]]
 
