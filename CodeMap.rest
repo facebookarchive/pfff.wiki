@@ -22,8 +22,6 @@ codemap can "understand" the source code it is displaying and highlight
 the important parts. This helps understand quickly code you have
 never seen before.
  
-See also [[Features#Visualization]].
-
 Motivations
 =======================
 
@@ -50,14 +48,23 @@ Screnshots
 Features
 =======================
 
-Macro level
--------------------
+Macro level visualization
+---------------------------
 
-Micro level
--------------------
+Micro level visualization
+---------------------------
+
+Code search
+---------------------------
 
 Layers
 -------------------
+
+Other features
+-------------------
+
+See [[Features#Visualization]].
+
 
 More Screnshots
 ================
