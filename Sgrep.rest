@@ -19,6 +19,8 @@ the PHP files or has extra spaces between ``==`` and ``false``,
 because ``sgrep`` works at the abstract syntax tree level, not at the
 token or string level like ``grep``.
 
+See also [[Spatch]] to not only match but also transform code patterns.
+
 Motivations
 =======================
 
@@ -59,7 +61,7 @@ For instance to find certain patterns of use of ``strstr``, do::
 
 **For now only PHP is supported**
 
-**Send me an email if you want sgrep for your language**
+**Send an email to pad at fb.com if you want sgrep for your language**
 
 Features
 =======================
