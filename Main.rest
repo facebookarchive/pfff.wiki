@@ -48,9 +48,9 @@ Here are the pfff tools:
   of source files and store the data in a database somewhere 
   (e.g. ``/tmp/pfff_db/``)
 
-* other command line tools leveraging the information computed by
-  ``pfff_db_heavy`` such as a deadcode reaper, a test coverage generator, etc.
-  
+There are also other command line tools leveraging the information
+computed by ``pfff_db_heavy`` such as a deadcode reaper, a test
+coverage generator, etc.
 
 Install
 ------------------
