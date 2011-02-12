@@ -167,7 +167,7 @@ XHP shortcuts
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 In XHP, attributes can be given in any order but we actually
-don't care about that order. When we write a spatch like::
+don't care about that order. When we write a pattern like::
 
    <x:frag border=1 foo=2></x:frag>
 
@@ -183,9 +183,8 @@ or code like::
 
    <x:frag foo=2 border=1 foobar=3>this is a body</x:frag>
 
-To accomodate those needs the ``spatch`` code matching engine
+To accomodate those needs the ``sgrep`` code matching engine
 has hardcoded a few equivalences (isomorphisms) regarding XHP.
-
 
 Examples 
 ===========
