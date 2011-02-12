@@ -6,14 +6,15 @@ Welcome to the pfff Wiki!
 Introduction
 ------------------
 
+.. dup: pfff/readme.txt
 pfff is a set of tools and APIs to perform some static analysis, dynamic
 analysis, code visualizations, code navigations, or style-preserving
 source-to-source transformations such as refactorings on source code.
-For now the effort is focused on PHP but there is preliminary support
+For now the effort is focused on PHP but there is also preliminary support
 for Javascript, C, C++, Erlang, Python, Java, C#, Lisp, Scheme, Haskell,
-Sql, and even TeX and noweb literate programming.
-There is also good support for OCaml code so that pfff can be used on the
-code of pfff itself.
+Sql, and even TeX.
+There is also good support for OCaml and noweb (literate programming)
+code so that pfff can be used on the code of pfff itself.
 
 Here are the pfff tools:
 
