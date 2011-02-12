@@ -68,53 +68,6 @@ essentially tell you to do::
    $ make; make opt
    $ make install
 
-Bugs/Feedback
-------------------
-
-Email to pad at fb dot com or click on "Issues" in the github
-project bar above.
-
-Documentation
-------------------
-
-Entry points: 
-~~~~~~~~~~~~~~~
-
-- [[Features]]
-- [[Vision]]
-- TODO [[Pfff manual|pfff.pdf]]
-
-The visualizer 
-~~~~~~~~~~~~~~~
-
-See [[Codemap]] and the work in progress: [[Visualizer manual|Visual.pdf]].
-
-Language specifics analysis and tools 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-See [[Matrix]].
-
-Libraries
-~~~~~~~~~~~~~~~
-
-- work in progress: [[Commons library manual|Commons.pdf]]
-- work in progress: [[Treemap library manual|Treemap.pdf]]
-
-On OCaml development
-~~~~~~~~~~~~~~~~~~~~~
-
-- work in progress: [[OCaml development manual|OCaml.pdf]]
-
-Internals 
-~~~~~~~~~~~~~~~
-
-- [[Internals]]
-
-Contribute
-------------------
-
-Look in [[Internals]].
-
 Screenshots
 ------------------
 
@@ -162,6 +115,54 @@ Videos
 part1: [[http://www.youtube.com/watch?v=HRZjBGD3osw]]
 
 part2: [[http://www.youtube.com/watch?v=993pmNLY_VU]]
+
+Documentation
+------------------
+
+Entry points: 
+~~~~~~~~~~~~~~~
+
+- [[Features]]
+- [[Vision]]
+- TODO [[Pfff manual|pfff.pdf]]
+
+The visualizer 
+~~~~~~~~~~~~~~~
+
+See [[Codemap]] and the work in progress: [[Visualizer manual|Visual.pdf]].
+
+Language specifics analysis and tools 
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+See [[Matrix]].
+
+Libraries
+~~~~~~~~~~~~~~~
+
+- work in progress: [[Commons library manual|Commons.pdf]]
+- work in progress: [[Treemap library manual|Treemap.pdf]]
+
+On OCaml development
+~~~~~~~~~~~~~~~~~~~~~
+
+- work in progress: [[OCaml development manual|OCaml.pdf]]
+
+Internals 
+~~~~~~~~~~~~~~~
+
+- [[Internals]]
+
+Contribute
+------------------
+
+Look in [[Internals]].
+
+Bugs/Feedback
+------------------
+
+Email to pad at fb dot com or click on "Issues" in the github
+project bar above.
+
 
 
 Related work
