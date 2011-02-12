@@ -32,11 +32,30 @@ Motivations
 
 .. http://en.wikipedia.org/treemap
 
-Layers
+Synopsis
 =======================
+
+The synopsis is::
+
+   $ codemap [-screen_size <int>] [-with_layers <dir>] [-with_info <db>] <dir>
 
 Screnshots
 ============
+
+Features
+=======================
+
+Macro level
+-------------------
+
+Micro level
+-------------------
+
+Layers
+-------------------
+
+More Screnshots
+================
 
 [[images/pfff_linux_c2.jpg|align=left]]
 
@@ -62,3 +81,8 @@ Related work
 =======================
 
 http://fcgp.sourceforge.net/shots.html
+
+Future work 
+=============
+
+See [[Roadmap#Visualizer]]
