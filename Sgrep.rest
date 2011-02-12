@@ -162,7 +162,7 @@ extra spaces between tokens, or if an expression is split on multiple lines,
 it will still match source files using a different indentation style because
 ``sgrep`` works at the AST level.
 
-Here are a few other tricks done by ``sgrep`` called **isomorphisms**
+Here are a few other tricks done by ``sgrep`` called *isomorphisms*
 which allow the pattern to accomodate more source files:
 
 XHP shortcuts 
