@@ -82,7 +82,7 @@ part2: [[http://www.youtube.com/watch?v=993pmNLY_VU]]
 Documentation
 ------------------
 
-- Entry points: [[Vision]], [[Features]], 
+- Entry points: [[Vision]], [[Features]], [[Roadmap]],
   work in progress: [[Pfff manual|pfff.pdf]]
 - The visualizer: see [[Codemap]] and the 
   work in progress: [[Visualizer manual|Visual.pdf]]
