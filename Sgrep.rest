@@ -170,6 +170,28 @@ Emacs
 
 M-x sgrep
 
+Manual low-level matching
+===============================
+
+If the syntactical grep notation is not expressive enough for your
+search needs, you can try to express your match by using the
+internal pfff API that works on the ASTs of the source code.
+
+One difficulty is to find which OCaml constructor correspond to a PHP
+construct (which was one of the main motivation of sgrep in the first
+place). To alleviate the problem the ``pfff`` command line tool
+has a flag, ``-dump_php`` that allows to output on stdout the internal 
+representation of a program. This output can be copy pasted directly 
+into a .ml file; this is a valid OCAml pattern. Here is an example::
+
+  $ pfff -dump_php demos/foo.php
+  [FuncDef(
+   {f_tok: i_2; f_ref: None; f_name: Name(("foo", i_3)); f_params:
+    (i_4,
+     [Left(
+  ...
+
+
 FAQ
 ======
 
