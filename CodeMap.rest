@@ -41,9 +41,16 @@ The synopsis is::
 Screnshots
 ============
 
+.. see all code! less frightening. See important func. See kinds.
+.. can zoom
+
 [[images/pfff_linux_0.01_c2.jpg|align=left]]
 
+
+.. see bad smells, can search
 [[images/pfff_ocaml_source2.jpg|align=left]]
+
+.. can see whole file ! tiling
 [[images/pfff_ocaml_source3.jpg|align=left]]
 
 Features
