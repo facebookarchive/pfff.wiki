@@ -72,11 +72,9 @@ Screenshots
 ------------------
 
 Here is a screenshot of [[Codemap]] when applied on the early source
-of the Linux kernel:
+of the Linux kernel.
 
-.. 
-
-[[images/pfff_linux_0.01_c2.jpg|align=left]]
+[[images/pfff_linux_0.01_c2.jpg]]
 
 
 Videos
