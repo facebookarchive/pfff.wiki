@@ -10,6 +10,7 @@ Static Analysis for PHP
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 - **SEMI** dataflow analysis, 
+- class analysis,
 - type-inference, 
 - interprocedural context-sensitive dataflow analysis.
 - analyze sql strings and database schema to help the type inference.
