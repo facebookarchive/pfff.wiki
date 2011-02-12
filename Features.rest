@@ -76,7 +76,7 @@ Dynamic analysis
 - test coverage (requires tracing)
 - underministic bug finder (using trace and diff)
 
-Bug finder
+Scheck
 =================
 
 - unused entity (deadcode, sometimes the sign of a bug)
@@ -87,13 +87,6 @@ Bug finder
 - TODO dead assignements (using data flow liveness)
 - TODO undefined field/method (requires class analysis)
 - TODO typing error (requires type inference, obviously)
-
-API finder
-=================
-
-- builtins integration
-- PLEAC
-- code<->test navigation
 
 Sgrep
 =================
@@ -217,6 +210,13 @@ Visual debugger
 * TODO dynamic trace highlighting (use layer)
 * TODO trace browsing
 * TODO aspect layer + trace
+
+API finder
+=================
+
+- builtins integration
+- PLEAC
+- code<->test navigation
 
 Misc
 =================
