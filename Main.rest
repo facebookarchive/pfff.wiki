@@ -50,27 +50,31 @@ Here are the pfff tools:
   ``pfff_db_heavy`` such as a deadcode reaper, a test coverage generator, etc.
   
 
-
-Download
+Install
 ------------------
 
 Click on the "Download Source" button in the top right of this window.
-
 If you have git installed on your machine you can also do::
 
     $ git clone git://github.com/facebook/pfff.git
 
+Then follow ``install.txt`` which essentiallys tell you to do::
+
+   $ ./configure
+   $ make depend
+   $ make; make opt
+   $ make install
 
 Bugs/Feedback
 ------------------
 
-Email to pad at facebook dot com or click on "Issues" in the github
+Email to pad at fb dot com or click on "Issues" in the github
 project bar above.
 
 Documentation
 ------------------
 
-Entry point: 
+Entry points: 
 ~~~~~~~~~~~~~~~
 
 - [[Features]]
@@ -80,7 +84,7 @@ Entry point:
 The visualizer 
 ~~~~~~~~~~~~~~~
 
-- work in progress: [[Visualizer manual|Visual.pdf]]
+See [[Codemap]] and the work in progress: [[Visualizer manual|Visual.pdf]].
 
 Language specifics analysis and tools 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~

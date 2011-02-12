@@ -56,14 +56,27 @@ Screnshots
 Features
 =======================
 
-Macro level visualization
+Code visualization
 ---------------------------
 
-Micro level visualization
----------------------------
+.. have macro and micro, but try hard to actually merge them
+.. so smooth transition!
+
+.. more macro:
+.. treemap + thumbnails
+.. color coding (see also layers), size
+
+.. more micro:
+.. important entities, bad smells,  fine grained info when use layers
+.. visual grep
 
 Code search
 ---------------------------
+
+Code navigation
+---------------------------
+
+.. also editor integration!
 
 Layers
 -------------------
