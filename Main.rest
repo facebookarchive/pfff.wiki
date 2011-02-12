@@ -60,7 +60,8 @@ If you have git installed on your machine you can also do::
 
     $ git clone git://github.com/facebook/pfff.git
 
-Then follow ``install.txt`` which essentiallys tell you to do::
+Then follow the instructions in ``install.txt`` which 
+essentially tell you to do::
 
    $ ./configure
    $ make depend
