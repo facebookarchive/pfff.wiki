@@ -4,8 +4,17 @@
 Internals
 ===========================
 
+On OCaml
+===========================
+
+- [[OCaml tutorial|OCaml.pdf]]
+- [[Commons library|Commons.pdf]]
+
 Architecture
 ===========================
+
+[[Overview|pfff.pdf]]
+
 
 .. [[images/pfff_pfff_source.jpg]]
 .. [[images/pfff_pfff_source_large.jpg]]
@@ -14,11 +23,6 @@ Architecture
 
 [[images/pfff_pfff_source_large4.jpg]]
 
-On OCaml
-===========================
-
-- [[OCaml tutorial|OCaml.pdf]]
-- [[Commons library|Commons.pdf]]
 
 Subsystems documentation
 ===========================
