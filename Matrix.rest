@@ -31,6 +31,7 @@ Preliminary support
 * [[Pfff:TeX]], [[Pfff:Noweb]]: parsing, hacky highlighter
 * [[Pfff:Lisp]], [[Pfff:Scheme]]: lexing, hacky highlighter
 * [[Pfff:Haskell]]: lexing, hacky highlighter
+* [[Pfff:Erlang]]: lexing, hacky highlighter
 * [[Pfff:C#]]: lexing, hacky highlighter
 * [[Pfff:Python]]: lexing, hacky highlighter
 
