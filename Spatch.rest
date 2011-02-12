@@ -141,31 +141,9 @@ extra spaces between tokens, or if an expression is split on multiple lines,
 it will still match source files using a different indentation style because
 ``spatch`` like ``sgrep`` works at the AST level.
 
-Here are a few other tricks done by ``spatch`` called **isomorphisms**
-which allow the pattern to accomodate more source files:
-
-XHP shortcuts 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-In XHP, attributes can be given in any order but we actually
-don't care about that order. When we write a spatch like::
-
-   <x:frag border=1 foo=2></x:frag>
-
-we want it to match even code like::
-
-   <x:frag foo=2 border=1></x:frag>
-
-Actually we also want it by default to match code like::
-
-   <x:frag foo=2 bar=3 foobar=4></x:frag>
-
-or code like::
-
-   <x:frag foo=2 border=1 foobar=3>this is a body</x:frag>
-
-To accomodate those needs the ``spatch`` code matching engine
-has hardcoded a few equivalences (isomorphisms) regarding XHP.
+See [[Sgrep#Isomorphisms]] for a few other tricks done by ``spatch`` 
+called *isomorphisms* which allow the pattern to accomodate 
+more source files
 
 Speeding up things 
 ====================
