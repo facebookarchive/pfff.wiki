@@ -7,7 +7,7 @@ Vision
 Analyze
 ==========
 
-Analyze php/javascript/css/sql as well as their interactions, holistically.
+Analyze php/javascript/html/css/sql as well as their interactions, holistically.
 
 Analyze ocaml code so can apply the ideas to my own code :)
 
