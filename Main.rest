@@ -48,6 +48,11 @@ There are also other command line tools leveraging the information
 computed by ``pfff_db_heavy`` such as a deadcode reaper, a test
 coverage generator, etc.
 
+News
+------------------
+
+Look in [[Changes]].
+
 Install
 ------------------
 
@@ -90,11 +95,6 @@ Documentation
 - scheck: see [[Scheck]]
 - Language specifics analysis and tools: see [[Matrix]]
 - Internals: see [[Internals]]
-
-News
-------------------
-
-Look in [[Changes]].
 
 Contribute
 ------------------
