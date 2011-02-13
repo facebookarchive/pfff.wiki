@@ -82,7 +82,7 @@ part2: [[http://www.youtube.com/watch?v=993pmNLY_VU]]
 Documentation
 ------------------
 
-- Entry points: [[Vision]], [[Features]], [[Roadmap]], [[Changes]],
+- Entry points: [[Vision]], [[Features]], [[Roadmap]],
   work in progress: [[Pfff manual|pfff.pdf]]
 - The visualizer: see [[Codemap]] and the 
   work in progress: [[Visualizer manual|Visual.pdf]]
@@ -90,6 +90,11 @@ Documentation
 - scheck: see [[Scheck]]
 - Language specifics analysis and tools: see [[Matrix]]
 - Internals: see [[Internals]]
+
+News
+------------------
+
+Look in [[Changes]].
 
 Contribute
 ------------------
