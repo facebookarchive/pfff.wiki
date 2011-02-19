@@ -31,6 +31,10 @@ Motivations
 
 .. http://en.wikipedia.org/treemap
 
+.. split in dirs should not matter. Should see the whole code anyway.
+.. codemap abstracts away from that. Small files in many dirs, does not
+.. matter, you will see everything.
+
 Synopsis
 =======================
 

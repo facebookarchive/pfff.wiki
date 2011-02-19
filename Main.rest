@@ -169,6 +169,7 @@ Related old-school Unix tools:
 Related tools:
 
 - Source Insight
+- http://www.ndepend.com/
 
 In the press
 ------------------
