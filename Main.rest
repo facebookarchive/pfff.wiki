@@ -12,7 +12,7 @@ analysis, code visualizations, code navigations, or style-preserving
 source-to-source transformations such as refactorings on source code.
 For now the effort is focused on PHP but there is also preliminary support
 for Javascript, C, C++, Erlang, Python, Java, C#, Lisp, Scheme, Haskell,
-Sql, and even TeX.
+Html, Css, Sql, and even TeX.
 There is also good support for OCaml and noweb (literate programming)
 code so that pfff can be used on the code of pfff itself.
 
