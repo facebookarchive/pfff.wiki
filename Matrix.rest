@@ -29,6 +29,7 @@ Preliminary support
   (important functions)
 * [[Pfff:Java]]: parsing, highlighter
 * [[Pfff:TeX]], [[Pfff:Noweb]]: parsing, hacky highlighter
+* [[Pfff:Html]], [[Pfff:Css]]: parsing, hacky highlighter
 * [[Pfff:Lisp]], [[Pfff:Scheme]]: lexing, hacky highlighter
 * [[Pfff:Haskell]]: lexing, hacky highlighter
 * [[Pfff:Erlang]]: lexing, hacky highlighter
