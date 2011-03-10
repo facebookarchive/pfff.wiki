@@ -85,7 +85,8 @@ Scheck
 - use of undefined variable
 - dead statements (using control flow graph)
 - TODO dead assignements (using data flow liveness)
-- TODO undefined field/method (requires class analysis)
+- TODO undefined field/method (requires class analysis for full generality,
+  but can at least be done easily when in class context with use of 'this')
 - TODO typing error (requires type inference, obviously)
 
 Sgrep
