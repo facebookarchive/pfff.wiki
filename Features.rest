@@ -165,7 +165,7 @@ Code search and navigation
 * TODO callers/callees navigation
 
 Visual grep
-~~~~~~~~~~~~~~~
+------------
 
 * micro-level visual grep
 * macro-level visual grep
