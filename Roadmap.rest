@@ -58,6 +58,11 @@ PHP language.
 Visualizer
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+Port to the web using ocsigen
+
+Tabular code metrics statistics, per dir or per team, possibly
+with evolution visualization via sparklines.
+
 **SEMI** Integrate some of the dynamic analysis we have (e.g. coverage) with
 the visualizer so we could visually track for instance request to
 home.php. We could visually see all the code involved in accessing
@@ -72,6 +77,12 @@ would be really like google maps. We could just
 pre-render the treemap at different levels and provide smooth
 transitions from one level to the other. Again, not sure this is very
 useful, but it would be sexy.
+
+Source to source optimizations
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Inlining. Type specialization and adding type hints. Method
+unvirtualization.
 
 Javascript support
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
