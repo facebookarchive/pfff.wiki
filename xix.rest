@@ -16,6 +16,8 @@ Machine
 .. lefessant has 2 stuff: efuns desktop and efun
 .. and there is another french for the browser (mmm), wow lots
 ..  of french like to write clean and small software!
+..  (but I am biased to like ocaml soft and most ocaml developers
+..   are french :) )
 .. larus could have 3: spim and singularity
 
 Spim (C) **
