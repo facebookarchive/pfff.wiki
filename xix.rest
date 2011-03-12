@@ -124,6 +124,8 @@ Compiler other: c-- (OCaml) *
 
 [[images/pfff_cminus_c2.jpg]]
 
+[[images/images/pfff_cmm.jpg]]
+
 Compiler other: Tiger (OCaml) **
 -----------------------------------
 .. github-ized
@@ -271,6 +273,8 @@ mmm (OCaml) *
 .. github-ized
 
 [[images/pfff_mmm_dcolors.jpg]]
+
+[[images/pfff_mmm.jpg]]
 
 Other software
 =======================

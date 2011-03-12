@@ -311,6 +311,7 @@ Igniter
 Web.py (edu)
 ------------
 
+[[images/pfff_webpy.jpg]]
 
 Other compilers/interpreters
 ===============================
