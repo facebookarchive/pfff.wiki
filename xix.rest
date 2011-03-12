@@ -279,7 +279,7 @@ elinks (C)
 
 [[images/pfff_elinks_dcolors.jpg]]
 
-mmm (OCaml) *
+mmm (OCaml) **
 -----------------------
 .. github-ized
 
