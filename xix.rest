@@ -18,7 +18,7 @@ Machine
 ..  of french like to write clean and small software!
 ..  (but I am biased to like ocaml soft and most ocaml developers
 ..   are french :) )
-.. larus could have 3: spim and singularity
+.. larus could have 2: spim and singularity
 
 Spim (C) **
 -----------------------
