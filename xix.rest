@@ -13,6 +13,7 @@ Machine
 =======================
 
 .. fbellard has 3 stuff: tinyCC (and fbcc), tinyGL, qemacs 
+.. lefessant has 2 stuff: efuns desktop and efun
 .. larus could have 3: spim and singularity
 
 Spim (C) **
@@ -33,7 +34,7 @@ HARM (Haskell)
 
 [[images/pfff_harm_c2_bof.jpg]]
 
-tecs
+tecs (Java)
 -----------------------
 
 .. doing the tecs project is 3 stars, but the code of the tecs simulator
