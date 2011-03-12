@@ -203,6 +203,14 @@ Yi (Haskell)
 
 [[images/pfff_yi_c2.jpg]]
 
+Efun (OCaml)
+-----------------------
+
+.. [[images/pfff_efuns.jpg|align=left]]
+.. [[images/pfff_efuns_dcolors.jpg|align=left]]
+
+[[images/pfff_efuns_efuns.jpg|align=left]]
+
 Programmer Tools
 =======================
 
