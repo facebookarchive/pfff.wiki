@@ -67,7 +67,7 @@ funk (OCaml)
 
 [[images/pfff_funk_src_c2.jpg]]
 
-Compiler
+Compilers
 =======================
 
 Compiler chain: Bruce Evans dev86 (C)
@@ -153,7 +153,7 @@ Compiler OCaml: Min-caml (OCaml)
 
 [[images/pfff_mincaml_c2.jpg]]
 
-Library
+Libraries
 =======================
 
 Lib C: dietlibc (C)
@@ -232,7 +232,7 @@ Tool: camp (Haskell)
 
 [[images/pfff_camp.jpg]]
 
-Game
+Games
 =======================
 
 chess-tomek (OCaml) **
@@ -269,8 +269,21 @@ Game: Xpilot (C)
 
 [[images/pfff_xpilot_dcolors_bl.jpg]]
 
+Other 
+---------
+
+.. see lang-ml/games/ and lang-haskell/games/
+
 Browser
 =======================
+
+mmm (OCaml) **
+-----------------------
+.. github-ized
+
+[[images/pfff_mmm_dcolors.jpg]]
+
+[[images/pfff_mmm.jpg]]
 
 elinks (C)
 -----------------------
@@ -280,14 +293,6 @@ elinks (C)
 .. [[images/pfff_elinks_bl3.jpg]]
 
 [[images/pfff_elinks_dcolors.jpg]]
-
-mmm (OCaml) **
------------------------
-.. github-ized
-
-[[images/pfff_mmm_dcolors.jpg]]
-
-[[images/pfff_mmm.jpg]]
 
 Other software
 =======================
