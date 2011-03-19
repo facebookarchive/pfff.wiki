@@ -231,7 +231,7 @@ construct (which was one of the main motivation behind sgrep).
 To alleviate the problem the ``pfff`` command line tool
 has a flag, ``-dump_php``, that allows to output on stdout the internal 
 representation of a program. This output can then be copy pasted directly 
-into a .ml file; it is a valid OCAml pattern. Here is an example::
+into a .ml file; it is a valid OCaml pattern. Here is an example::
 
   $ pfff -dump_php demos/foo.php
   [FuncDef(
