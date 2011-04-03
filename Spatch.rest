@@ -182,6 +182,8 @@ Related work
 an advanced refactoring tool for C http://coccinelle.lip6.fr/ I co-designed 
 with Julia Lawall.
 
+http://tv.jetbrains.net/videocontent/intellij-idea-static-analysis-custom-rules-with-structural-search-replace
+
 Related tools:
 
 - codemod [[http://github.com/facebook/codemod]]
