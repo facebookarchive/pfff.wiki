@@ -141,6 +141,9 @@ about the other args as in::
 
 this will match ``foo(1)``, ``foo(1,2)``, etc. 
 
+**NEW** This also works in array expression as in ``array(...)``.
+
+
 String wildcard pattern 
 ------------------------
 
