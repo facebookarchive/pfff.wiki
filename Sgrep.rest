@@ -154,6 +154,13 @@ strings as in::
 
 This with match ``foo("foo")``, ``foo("")``, but not ``foo(1)``.
 
+**NEW** You can also bind metavariable to string content as in
+``foo("X")``. Because PHP has no first-class function or class,
+it's quite common to pass around function or class name via strings.
+The metavariable X above is then binded to the content of the string
+without the quote, so it can be used another time to match
+a class name.
+
 Isomorphisms
 -------------------------------
 
