@@ -82,9 +82,11 @@ You can use *metavariables* that match any expression::
 
 This will match code such as ``foo(1+1)``. 
 
-The metavariable has to start with a upper case letter (so that you
-can also match regular constants if you want) and optionally
-followed by ``_`` *whatever*, e.g. ``Y_ILOVEPUPPIES``.
+The metavariable has to be a single upper case letter (so that you
+can also match regular constants if you want, hoping nobody use constants
+with a single letter) and optionally
+followed by a number and some optional ``_`` *whatever*, 
+e.g. ``X``, ``X1``, ``Y_ILOVEPUPPIES``.
 
 **NEW**: You can use multiple times the same metavariable in which case
 the pattern will match only if all the occurences of the metavariable
