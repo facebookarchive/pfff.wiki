@@ -183,19 +183,19 @@ XHP shortcuts
 In XHP, attributes can be given in any order but we actually
 don't care about that order. When we write a pattern like::
 
-   <x:frag border=1 foo=2></x:frag>
+   <x:frag border="1" foo="2"></x:frag>
 
 we want it to match even code like::
 
-   <x:frag foo=2 border=1></x:frag>
+   <x:frag foo="2" border="1"></x:frag>
 
 Actually we also want it by default to match code like::
 
-   <x:frag foo=2 bar=3 foobar=4></x:frag>
+   <x:frag foo="2" bar="3" foobar="4"></x:frag>
 
 or code like::
 
-   <x:frag foo=2 border=1 foobar=3>this is a body</x:frag>
+   <x:frag foo="2" border="1" foobar="3">this is a body</x:frag>
 
 To accomodate those needs the ``sgrep`` code matching engine
 has hardcoded a few equivalences (isomorphisms) regarding XHP.
