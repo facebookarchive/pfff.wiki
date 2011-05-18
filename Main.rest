@@ -67,7 +67,6 @@ essentially tell you to do::
    $ ./configure
    $ make depend
    $ make; make opt
-   $ make install
 
 Screenshots
 ------------------
