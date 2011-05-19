@@ -289,6 +289,13 @@ special lvalue metavariable $V (or $V_whatever) and do::
 
 because $V will match any kind of lvalue expression. 
 
+Why 'Foo(...)' does not match 'new Foo()' 
+-------------------------------------------
+
+Because sgrep works at the Abstract Syntax Tree level where
+a function call is considered something different than an object
+instantiation.
+
 Future work 
 =============
 
