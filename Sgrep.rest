@@ -12,11 +12,13 @@ express complex code *patterns* while using a syntax they
 already are familiar with. For instance to find all comparisons
 of ``strstr`` to ``false`` one can simply write::
 
-   $ sgrep -e 'strstr(...) == false' *.php
+   $ sgrep -e 'strstr(...) == false' foo.php
 
 or::
 
-  $ find -name "*.php" | xargs sgrep -e 'strstr(...) == false'
+  $ sgrep -e 'strstr(...) == false' <directory>
+
+to process all PHP files recursively under ``<directory>``.
 
 This will work even if the expression is splitted on multiple lines in
 the PHP files or has extra spaces between ``==`` and ``false``,
