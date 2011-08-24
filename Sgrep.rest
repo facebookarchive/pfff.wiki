@@ -165,6 +165,15 @@ The metavariable X above is then binded to the content of the string
 without the quote, so it can be used another time to match
 a class name.
 
+String regexp patterns
+------------------------
+
+**NEW**
+You can use '=~/.../ in a pattern to say you want regexp matching
+(using the Perl regexp syntax) as in::
+
+   $ sgrep -e 'foo("=~/^cst/")' *.php
+
 Isomorphisms
 -------------------------------
 
