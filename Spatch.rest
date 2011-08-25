@@ -37,6 +37,9 @@ One could also write it as::
   - foo(X,Y)
   + foo(X)
 
+(although it has some caveats as explained in the section about spaces
+below)
+
 Motivations
 =======================
 
