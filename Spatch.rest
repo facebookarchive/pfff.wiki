@@ -160,7 +160,7 @@ this code::
 
 the application of this spatch::
 
-  - foo(X,Y)
+  - foo(X, Y)
   + bar(X, Y)
 
 will generate this code::
@@ -172,8 +172,18 @@ and not::
    bar(1,
        2);
 
-as one would expect.
+as one would expect. 
 
+The following spatch on the opposite will perform the right thing::
+
+  - foo
+  + bar
+    (X, Y)
+
+which may seem surprising because it looks equivalent to the previous
+spatch. To understand the difference regarding spaces one must
+understand how internally spatch work, how it handles the
+minus code, plus code and the metavariables.
 
 Speeding up things 
 ====================
