@@ -190,7 +190,12 @@ Here is what ``spatch`` internally does given this spatch file::
    - foo(X, Y)
    + bar(X, Y)
 
-- x1
+- it extracts the sgrep "pattern" from the spatch file by just looking
+  at the minus and contextual lines, here: 'foo(X, Y)'. 
+- it annotates the tokens in the pattern with
+  a minus or plus or nothing sign, to indicate which transformation 
+  to perform on the token, here: [-foo; -(; -X; -,; -Y; -)+"bar(X,Y)"].
+
 - x2
 - x3
 
