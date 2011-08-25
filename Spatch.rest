@@ -201,7 +201,7 @@ Here is what ``spatch`` internally does given this spatch file::
   the annotation (the - and +), on the tokens in the actual code.
   So on the ``foo(1,2)`` example, the tokens in the PHP code will then
   be [-foo; -(; -1; -,; -2; -)+"bar(1,2)"].
-- it pretty prints the tokens and associated space/comments in
+- it pretty prints the tokens and associated spaces/comments in
   the original file if the token had no annotation. Otherwise,
   with a - annotation it does not print the token and with
   a + annotation it prints the string attached to the +.
@@ -215,14 +215,14 @@ which should explain why this spatch file is more "space friendly"::
   + bar
     (X, Y)
 
-- it extract the sgrep "pattern", still 'foo(X, Y)'
+- it extracts the sgrep pattern, still 'foo(X, Y)'
 - it annotates the tokens in the pattern, which this time are
   [-foo+bar; (; X; ,; Y; )]. As you can see only one token
   has an annotation.
 - it matches the code and transfer the annotation. So on
   the ``foo(1,2)`` example, only the ``foo`` token will
   have an annotation.
-- it pretty prints the tokens and associated space/comments
+- it pretty prints the tokens and associated spaces/comments
   in the original file if the token had no annotation, which
   here is the case for most of the tokens involved, including
   the token for the comma, which will then have its subsequent
