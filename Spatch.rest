@@ -148,6 +148,33 @@ See [[Sgrep#Isomorphisms]] for a few other tricks done by ``spatch``
 called *isomorphisms* which allow the pattern to accomodate 
 more source files
 
+Spacing issues 
+====================
+
+``spatch`` unfortunately sometimes generate diffs that
+break the indentation of the original code. For instance on
+this code::
+
+  foo(1,
+      2);
+
+the application of this spatch::
+
+  - foo(X,Y)
+  + bar(X, Y)
+
+will generate this code::
+
+   bar(1, 2);
+
+and not::
+
+   bar(1,
+       2);
+
+as one would expect.
+
+
 Speeding up things 
 ====================
 
