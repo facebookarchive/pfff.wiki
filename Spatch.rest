@@ -193,13 +193,38 @@ Here is what ``spatch`` internally does given this spatch file::
 - it extracts the sgrep "pattern" from the spatch file by just looking
   at the minus and contextual lines, here: 'foo(X, Y)'. 
 - it annotates the tokens in the pattern with
-  a minus or plus or nothing sign, to indicate which transformation 
+  a minus and/or plus sign, to indicate which transformation 
   to perform on the token, here: [-foo; -(; -X; -,; -Y; -)+"bar(X,Y)"].
+- it then matches the (annotated) pattern on the code, and transfers
+  the annotation (the - and +), on the tokens in the actual code.
+  So on the ``foo(1,2)`` example, the tokens in the PHP code will then
+  be [-foo; -(; -1; -,; -2; -)+"bar(1,2)"].
+- it pretty prints the token and associated space/comments in
+  the original file if the token has no annotation. Otherwise,
+  with a - annotation it does not print the token and with
+  a + annotation it prints the string attached to the +.
+  So here most tokens will be removed and the last parenthesis 
+  will be replaced by the string "bar(1,2)".
 
-- x2
-- x3
+Here is what ``spatch`` internally does with the spatch file below,
+which should explain why this spatch file is more "space friendly"::
 
+  - foo
+  + bar
+    (X, Y)
 
+- it extract the sgrep "pattern", still 'foo(X, Y)'
+- it annotates the tokens in the pattern, which this time are
+  [-foo+bar; (; X; ,; Y; )]. As you can see only one token
+  has an annotation.
+- it matches the code and transfer the annotation. So on
+  the ``foo(1,2)`` example, only the ``foo`` token will
+  have an annotation.
+- it pretty prints the token and associated space/comments
+  in the original file if the token has no annotation, which
+  here is the case for most of the tokens involved, including
+  the token for the comma, which will then have its subsequent
+  newline and tab pretty printed.
 
 
 Speeding up things 
