@@ -29,6 +29,8 @@ Here are the pfff tools:
 
 * ``scheck``, a lint-like [[bugs finder|Scheck]]
 * ``stags``, a more precise [[Emacs tag generator|Stags]]
+* **NEW** ``pm_depend``, a package/module dependency generator
+  using gephi as a backend [[Dependencies]]
 
 * ``codemap``, a gtk and cairo based semantic source code
   [[visualizer/navigator/searcher|CodeMap]]
