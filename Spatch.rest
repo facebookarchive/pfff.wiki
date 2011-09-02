@@ -20,11 +20,11 @@ one can write this *syntactical patch*::
 
 and then apply it on a codebase with::
 
-  $ spatch -c remove_second_arg_foo.spatch *.php
+  $ spatch -f remove_second_arg_foo.spatch *.php
 
 or::
 
-  $ find | grep .php | xargs spatch -c remove_second_arg_foo.spatch
+  $ find | grep .php | xargs spatch -f remove_second_arg_foo.spatch
 
 This will work even if the function call is splitted on multiple lines or
 has extra spaces between the comma and the second expression, because 
@@ -57,7 +57,7 @@ Synopsis
 
 The synopsis is::
 
-   $ spatch [-apply_patch] [-lang <lang>] -c <spatch_file>  <files_or_dirs>
+   $ spatch [-apply_patch] [-lang <lang>] -f <spatch_file>  <files_or_dirs>
 
 By default ``spatch`` generates a diff on stdout. Once you are confident
 that your syntactical patch is correct, you can then use the ``-apply_patch``
@@ -96,7 +96,7 @@ On this file::
 
 ``spatch`` will generate::
 
-   $ ./spatch -c tests/php/spatch/foo.spatch tests/php/spatch/foo.php 
+   $ ./spatch -f tests/php/spatch/foo.spatch tests/php/spatch/foo.php 
    --- tests/php/spatch/foo.php	2010-11-04 22:58:16.000000000 -0700
    +++ /tmp/trans-31284-13ff71.php	2010-11-04 23:12:35.000000000 -0700
    @@ -5,8 +5,8 @@
@@ -240,7 +240,7 @@ works on a more complex structure than a stream of characters, the
 abstract syntax tree. Nevertheless you can combine it with ``git
 grep`` piped to ``xargs`` to speedup things::
 
-  $ git grep -l foo |xargs spatch -c remove_second_arg_foo.spatch
+  $ git grep -l foo |xargs spatch -f remove_second_arg_foo.spatch
 
 
 Manual low-level refactoring
