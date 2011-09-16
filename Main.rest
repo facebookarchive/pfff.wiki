@@ -90,8 +90,8 @@ Documentation
 
 - Entry points: [[Vision]], [[Features]], [[Roadmap]],
   work in progress: [[Pfff manual|pfff.pdf]]
-- The visualizer: see [[Codemap]] and the 
-  work in progress: [[Visualizer manual|Visual.pdf]]
+- The visualizer: see [[Codemap]], the [[Linux Plumbers slides|codemap-plumbers-2011.ppt]]
+  and the work in progress: [[Visualizer manual|Visual.pdf]]
 - sgrep/spatch: see [[Sgrep]] and [[Spatch]]
 - scheck: see [[Scheck]]
 - Language specifics analysis and tools: see [[Matrix]]
