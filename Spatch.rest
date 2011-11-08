@@ -241,12 +241,14 @@ will cause ``spatch`` to call a pretty printer on the modified code
 to possibly reindent the code in a nice way.
 
 For instance on this code::
+
    //test.php
    function test1() {
       return foo('aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa');
    }
 
 and this spatch::
+
    //test.spatch
    - foo(X)
    + foo(X, 1, 2, 3, 4)
