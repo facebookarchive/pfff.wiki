@@ -255,7 +255,7 @@ and this spatch::
 
 then ``spatch --pretty-printer -f test.spatch test.php`` will generate::
 
-  --- reindent_expr2.php	2011-11-08 14:26:23.000000000 -0800
+  --- test.php	2011-11-08 14:26:23.000000000 -0800
   +++ /tmp/trans-8024-37a89b.php	2011-11-08 14:26:36.000000000 -0800
   @@ -1,5 +1,11 @@
    <?php
