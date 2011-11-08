@@ -253,7 +253,7 @@ and this spatch::
    - foo(X)
    + foo(X, 1, 2, 3, 4)
 
-``spatch --pretty-printer -f test.spatch test.php`` will generate::
+then ``spatch --pretty-printer -f test.spatch test.php`` will generate::
 
   --- reindent_expr2.php	2011-11-08 14:26:23.000000000 -0800
   +++ /tmp/trans-8024-37a89b.php	2011-11-08 14:26:36.000000000 -0800
