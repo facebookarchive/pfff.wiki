@@ -238,7 +238,36 @@ Pretty printer
 
 **NEW** There is a new ``--pretty-printer`` option to ``spatch`` that
 will cause ``spatch`` to call a pretty printer on the modified code
-and so possibly reindent the code in a nice way.
+to possibly reindent the code in a nice way.
+
+For instance on this code::
+   //test.php
+   function test1() {
+      return foo('aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa');
+   }
+
+and this spatch::
+   //test.spatch
+   - foo(X)
+   + foo(X, 1, 2, 3, 4)
+
+``spatch --pretty-printer -f test.spatch test.php`` will generate::
+
+  --- reindent_expr2.php	2011-11-08 14:26:23.000000000 -0800
+  +++ /tmp/trans-8024-37a89b.php	2011-11-08 14:26:36.000000000 -0800
+  @@ -1,5 +1,11 @@
+   <?php
+   
+   function test1() {
+  -  return foo('aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa');
+  +  return foo(
+  +    'aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa',
+  +    1,
+  +    2,
+  +    3,
+  +    4
+  +    );
+   }
 
 Speeding up things 
 ====================
