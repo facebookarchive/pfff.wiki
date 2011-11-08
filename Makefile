@@ -9,6 +9,7 @@ PDFS= $(TOP)/docs/manual/pfff.pdf \
   $(TOP)/docs/manual/Visual.pdf \
 
 all:
+	cp $(TOP)/changes.txt Changes.org
 	git commit -a -m"misc"
 	git push
 
