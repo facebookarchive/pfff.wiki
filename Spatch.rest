@@ -57,10 +57,10 @@ Synopsis
 
 The synopsis is::
 
-   $ spatch [-apply_patch] [-lang <lang>] -f <spatch_file>  <files_or_dirs>
+   $ spatch [--apply-patch] [--pretty-printer] [-lang <lang>] -f <spatch_file> <files_or_dirs>
 
 By default ``spatch`` generates a diff on stdout. Once you are confident
-that your syntactical patch is correct, you can then use the ``-apply_patch``
+that your syntactical patch is correct, you can then use the ``--apply-patch``
 to actually modify the relevant files.
 
 **For now only PHP is supported**
@@ -231,6 +231,14 @@ which should explain why this spatch file is more "space friendly"::
 So to minimize the number of spacing issues, try to maximize the
 number of contextual lines in the spatch file, that is lines
 without any leading -.
+
+
+Pretty printer
+-------------------------------
+
+**NEW** There is a new ``--pretty-printer`` option to ``spatch`` that
+will cause ``spatch`` to call a pretty printer on the modified code
+and so possibly reindent the code in a nice way.
 
 Speeding up things 
 ====================
