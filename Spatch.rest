@@ -8,7 +8,7 @@ Introduction
 =======================
 
 The goal of ``spatch`` is to allow programmers to
-express and perform complex *refactorings* while using a syntax they
+express and perform *refactorings* while using a syntax they
 already are familiar with, the patch syntax. For instance 
 to remove everywhere the second argument of a function ``foo`` 
 one can write this *syntactical patch*::
@@ -39,6 +39,10 @@ One could also write it as::
 
 (although it has some caveats as explained in the section about spaces
 below)
+
+Finally one can also use the "sed mode" of ``spatch`` as in::
+
+  $ spatch -e 's/foo(X,Y)/foo(X)/' *.php
 
 Motivations
 =======================
