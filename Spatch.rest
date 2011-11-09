@@ -61,7 +61,7 @@ Synopsis
 
 The synopsis is::
 
-   $ spatch [--apply-patch] [--pretty-printer] [-lang <lang>] -f <spatch_file> <files_or_dirs>
+   $ spatch [--apply-patch] [--pretty-printer] [-lang <lang>] [-f <spatch_file>] [-e <s/before/after/>] <files_or_dirs>
 
 By default ``spatch`` generates a diff on stdout. Once you are confident
 that your syntactical patch is correct, you can then use the ``--apply-patch``
