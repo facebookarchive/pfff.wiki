@@ -61,11 +61,15 @@ Synopsis
 
 The synopsis is::
 
-   $ spatch [--apply-patch] [--pretty-printer] [-lang <lang>] [-f <spatch_file>] [-e <s/before/after/>] <files_or_dirs>
+   $ spatch (-f <spatch_file> | -e <s/before/after/>) [options] <files_or_dirs>
 
 By default ``spatch`` generates a diff on stdout. Once you are confident
 that your syntactical patch is correct, you can then use the ``--apply-patch``
 to actually modify the relevant files.
+
+The further options are::
+
+  [--apply-patch] [--pretty-printer] [-lang <lang>]
 
 **For now only PHP is supported**
 
