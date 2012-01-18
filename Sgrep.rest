@@ -41,7 +41,7 @@ a string-level is not the adequate level. With ``sgrep`` one can simply do::
 
    $ sgrep -e 'foo(X, 1, ...)' *.php
 
-Another solution is to use a compiler frontend and write a visitor on
+Another solution would be to use a compiler frontend and write a visitor on
 the abstract syntax tree that recognizes the complex pattern.
 Unfortunately this is also tedious to write as a compiler frontend is
 usually a large software and the abstract syntax tree is a complex
@@ -226,6 +226,9 @@ Here are example to find bugs::
    $ sgrep -e 'fbt($X)'
    $ sgrep -e 'fbt(X . $Y)'
    $ sgrep -e 'fbt($X . Y)'
+
+See also https://github.com/facebook/pfff/blob/master/lang_php/matcher/unit_matcher_php.ml
+for some unit tests showing the capabilities of sgrep.
 
 Speeding up things 
 ====================
