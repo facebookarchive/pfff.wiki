@@ -188,6 +188,17 @@ it will still match source files using a different indentation style because
 Here are a few other tricks done by ``sgrep`` called *isomorphisms*
 which allow the pattern to accomodate more source files:
 
+Keyword arguments 
+~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+**NEW**: People abuse assignements in PHP to mimic keyword argument passing as
+in Smalltalk. ``sgrep`` can handle such equivalence/isomorphism::
+
+   $ sgrep -e 'foo(true)' *.php
+
+will match ``foo(true)`` as well as ``foo($x=true)``. 
+
+
 XHP shortcuts 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
