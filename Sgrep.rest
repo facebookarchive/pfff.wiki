@@ -202,7 +202,7 @@ we want it to match even code like::
 
 Actually we also want it by default to match code like::
 
-   <x:frag foo="2" bar="3" foobar="4"></x:frag>
+   <x:frag foo="2" bar="3" border="1"></x:frag>
 
 or code like::
 
