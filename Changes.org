@@ -1,10 +1,64 @@
 -*- org -*-
 
-* ?? (Q1 2012) (??)
+* 0.21 (Q3 2012) (codegraph)
+
+** introduce codegraph, a hierarchical matrix-based dependency visualizer
+with support for PHP, OCaml, C, and Java.
+
+** introduce lang_c/
+a simplified version of lang_cpp/ just focused on C.
+Also added graph_code_c.ml.
+
+** improve lang_java/, support for generics, annotations, and other recent
+Java features.
+Also added graph_code_java.ml.
+
+** scheck
+
+*** new variable checker using ast_php_simple.ml
+far less false positives
+
+* 0.20 (Q2 2012) (luisa)
+
+** introduce graph_code.ml, another way to represent a full program
+futur backend of codegraph
+
+** sgrep:
+
+*** metavariables for XHP attributes
+
+** internals
+
+*** improve ast_php_simple.ml 
+good basis then for graph_code_php.ml, new, check_variables_php.ml, etc.
+
+* 0.19 (Q1 2012) (pfff_logger)
+
+** introduce pfff_logger (in OPA), monitoring the use of pfff tools
+(please rerun ./configure if you have compilation pbs)
+
+** introduce lang_opa
+basic support
+
+** introduce type inference for PHP (julien)
+
+** sgrep:
+
+*** case insensitive mode by default
+
+*** metavariables for XHP tags
+
+** internals
+
+*** heavily commented abstract interpreter and type inference
+
+*** refactored lang_php/analysis/
+less error messages, progress meter, split files, each PHP database
+has its own file, refactored abstract interpreter, etc.
 
 * -----------------------------------------------------------
 
-* 0.18 (Q4 2011) (prolog)
+* 0.18 (Q4 2011) (codequery)
 
 ** introduce codequery, an interactive Prolog-based code query engine,
 especially useful to query inheritance information.
@@ -35,7 +89,7 @@ so can parse julien's code which heavily use modules.
 ** internals
 
 *** removed lots of dead code now that commited to use the abstract interpreter
-instead of a PIL+cflow+dataflow+db+...
+(and prolog) instead of a PIL+cflow+dataflow+db+...
 
 *** refacrored lang_php/analysis, get rid of directories
 
@@ -54,9 +108,13 @@ a package/module dependency visualizer exporting data for Gephi
 (in package mode) and some of its components: codemap, cpp, php, cmf
 (in module mode with and without extern mode).
 
+update: superseded by codegraph
+
 ** started port of codemap to ocsigen
 can now display the treemap. Had to report many bugs to the ocsigen team
 to get this to work.
+
+update: staled
 
 ** sgrep: support for regexp when matching string constants
 
@@ -70,6 +128,8 @@ Closer to what was described in the CC'09 paper.
 
 ** introduce web-based source code navigator a la LXR using ocsigen
 first play with ocsigen.
+
+update: not used
 
 ** introduce lang_html/ with clean ast_html.ml type
 (also using code from a stripped down version of ocamlnet)
@@ -133,22 +193,24 @@ the documentation of pfff!)
 
 ** introducing lang_haskell/
 
-** introducing lang_java/
-
 ** introducing lang_python/
 
 ** introducing lang_csharp/
 
 ** introducing lang_erlang/
 
+** introducing lang_java/
+
 ** lang_ml
 more highlight
 
 ** php analysis
 
-*** dead? finalized the PIL
+*** finalized the PIL
+update: superseded by ast_php_simple.ml
 
 *** dead? dataflow analysis using PIL (thanks to iproctor)
+update: supersed by abstract interpreter
 
 ** global analysis
 
@@ -179,6 +241,8 @@ a polymorphic wrapper around ocamlgraph
 
 (to compute strongly connected components of php callgraph, in prevision
 of a bottom up analysis of php)
+
+update: also useful for codegraph backend.
 
 * 0.13
 
@@ -350,7 +414,7 @@ update: not really used for now, superseded by julien static type inference
 
 ** dead? introducing parsing_sql/
 could be useful at some point for better type checking or type inference
-update: not sure for now
+update: not used for now
 
 * 0.7
 
