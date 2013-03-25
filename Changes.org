@@ -1,12 +1,52 @@
 -*- org -*-
 
-* 0.21 (Q3 2012) (codegraph)
+* 0.23 (Q1 2013) (clang parser)
+
+** codegraph
+
+*** packing less relevant entities in a fake "..." entity
+
+*** deadcode/internal_module highlightings
+
+*** backward dependencies statistics and highlightings
+
+*** basic support for clang/C
+
+** introduce lang_clang/
+a thin wrapper around the clang/llvm ast dumps of clang-check -emit-ast.
+
+** introduce lang_objc/
+basic lexer and grammar
+
+* -----------------------------------------------------------
+
+* 0.22 (Q4 2012) (codegraph faster/finer, .cmt/.class parsers)
+
+** codegraph for more languages, at very fine grained level
+added OCaml (.ml and .cmt), Java (.java and .class), and improved 
+PHP.
+Also improved speed a lot.
+
+** codequery for more languages
+in addition to PHP, support for java (via .class and .java files),
+OCaml (via .cmt files)
+
+** introduce lang_bytecode/ (mostly wrapper around javalib/),
+with graph_code support.
+
+** added support for .cmt files for ocaml 4.00 allowing better analysis
+of ocaml code, including pfff code
+
+** spatch: improved unparser, more flexible, easier to add heuristics
+regarding spacing issues
+
+* 0.21 (Q3 2012) (codegraph, java/c parser)
 
 ** introduce codegraph, a hierarchical matrix-based dependency visualizer
-with support for PHP, OCaml, C, and Java.
+with support for PHP, C, 
 
 ** introduce lang_c/
-a simplified version of lang_cpp/ just focused on C.
+a simplified version of lang_cpp/ just focusing on C.
 Also added graph_code_c.ml.
 
 ** improve lang_java/, support for generics, annotations, and other recent
@@ -118,13 +158,13 @@ update: staled
 
 ** sgrep: support for regexp when matching string constants
 
-* 0.16 (Q2 2011) (c++ parser)
+* 0.16 (Q2 2011) (c++ parser refactoring)
 
 ** better C++ parser
 complete refactoring of the parser. Far less heuristics techniques.
 Closer to what was described in the CC'09 paper.
 
-* 0.15 (Q1 2011) (html/css parsers, ocsigen)
+* 0.15 (Q1 2011) (html/css parsers, ocsigen try)
 
 ** introduce web-based source code navigator a la LXR using ocsigen
 first play with ocsigen.
@@ -248,7 +288,7 @@ update: also useful for codegraph backend.
 
 first public release!
 
-* 0.12 (Q3 2010) (codemap, light db, tags, scheck, ocaml support)
+* 0.12 (Q3 2010) (codemap, light db, tags, scheck, ocaml/js parsers)
 
 Real start of multi-language support.
 
@@ -472,7 +512,7 @@ to scale (partially because use weak heuristic)
 
 * -----------------------------------------------------------
 
-* 0.3 (Q4 2009) (PHP parser, berkeley db, deadcode)
+* 0.3 (Q4 2009) (php parser, berkeley db, deadcode)
 
 ** analysis
 deadcode analysis v2, v3, v4
