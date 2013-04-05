@@ -296,9 +296,10 @@ How do I rename a function with a variable number of arguments?
 -------------------------------------------------------------------
 
 Here is the rename_foo_in_bar.spatch file::
-- foo
-+ bar
-  (...)
+
+   - foo
+   + bar
+     (...)
 
 
 Manual low-level refactoring
