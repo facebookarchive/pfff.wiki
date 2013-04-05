@@ -289,6 +289,18 @@ grep`` piped to ``xargs`` to speedup things::
 
   $ git grep -l foo |xargs spatch -f remove_second_arg_foo.spatch
 
+FAQ 
+====================
+
+How do I rename a function with a variable number of arguments?
+-------------------------------------------------------------------
+
+   $ cat rename_foo_in_bar.spatch
+   - foo
+   + bar
+     (...)
+   $
+
 
 Manual low-level refactoring
 ===============================
