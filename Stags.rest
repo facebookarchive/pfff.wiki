@@ -1,0 +1,24 @@
+.. contents::
+
+=======================
+stags 
+=======================
+
+Introduction
+=======================
+
+See also Mural: https://github.com/ahupp/mural
+
+Motivations
+=======================
+
+Synopsis
+=======================
+
+Features
+=======================
+
+
+Related work 
+=============
+
