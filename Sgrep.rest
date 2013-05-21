@@ -110,24 +110,12 @@ Variable Metavariables
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 If you want to match function calls with a PHP variable, use $X, $Y,
-or any uppercase letter as in the previous section (except $V as
-explained in the next section) as in::
+or any uppercase letter as in the previous section as in::
 
    $ sgrep -e 'foo($X)' *.php
 
 this will match ``foo($a)``, ``foo($b)``, but not ``foo(1)`` !! 
 Use instead ``foo(X)`` to match any expression.
-
-Lvalue Metavariables 
-~~~~~~~~~~~~~~~~~~~~~~~
-
-If you want to match not only variable but any kind of thing that can
-be a lvalue expression (variable, property access, field access), use
-$V as in::
-
-   $ sgrep -e '$V->meth(...)' *.php
-
-this will match ``$foo->meth(1)``, ``$this->foo->meth(1)``. 
 
 XHP metavariables
 ~~~~~~~~~~~~~~~~~~~~~
@@ -284,33 +272,14 @@ FAQ
 How to match method calls ? 
 ------------------------------
 
-Short answer: use the $V special lvalue metavariable, as in::
+Use an expression metavariable, as in::
 
-   $ sgrep -e '$V->addPreparable(...)'
-
-Long answer: If you want to know why you can't use X->addPreparable
-or should not use $X->addPreparable, then read what follows:
+   $ sgrep -e 'X->addPreparable(...)'
 
 You can not find method calls with sgrep -e 'addPreparable(...)'
 because this will be parsed as a function call, not a method call. To
 match methods you need to use the -> syntax and so find something on
-the left of the arrow. You can not use::
-
-   $ sgrep -e 'X->addPreparable(...)'  
-
-because X match PHP expressions but only lvalue expressions can be on
-the left of an arrow. So you would have to do::
-
-   $ sgrep -e '$X->addPreparable(...)'
-
-
-But this will match only code like $foo->addPreparable() and not
-$this->foo->addPreparable(). For this last case, you must use the
-special lvalue metavariable $V (or $V_whatever) and do::
-
-   $ sgrep -e '$V->addPreparable(...)' 
-
-because $V will match any kind of lvalue expression. 
+the left of the arrow. 
 
 Why 'Foo(...)' does not match 'new Foo()' 
 -------------------------------------------
