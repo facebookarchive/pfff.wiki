@@ -265,6 +265,8 @@ into a .ml file; it is a valid OCaml pattern. Here is an example::
      [Left(
   ...
 
+See https://github.com/facebook/pfff/blob/master/demos/simple_code_search.ml
+for a full example.
 
 FAQ
 ======

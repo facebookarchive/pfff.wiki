@@ -1,20 +1,59 @@
 -*- org -*-
 
+* 0.25 (Q3 2013) (codemap/codegraph integration)
+
+** codemap
+
+*** highlight users and uses of the file under the cursor
+via graph_code
+
+*** highlight users and uses of the entity under the cursor
+via graph_code
+
+*** treemap focus on users and uses of the file under the cursor
+via graph_code
+
+*** bottom up and topdown layer using graph_code
+associate a depth in the use graph to each file and entities.
+
+** php
+
+*** support for namespace
+
+** internal: 
+
+*** use Travis CI for build and test regressions,
+https://travis-ci.org/facebook/pfff
+
 * 0.24 (Q2 2013) (web-codemap, web-codegraph, generalized sgrep/spatch)
 
-** web: resume work on ocsigen, port to eliom3, use of js_of_ocaml
-also assume OPAM for web/ (but not for the rest of pfff/ so people
-don't need OPAM to compile most of pfff)
+** web: resume work on ocsigen
+
+*** port to eliom3
+
+*** use of js_of_ocaml
+
+*** assume OPAM for web/ 
+(but not for the rest of pfff/ so people don't need OPAM to compile pfff)
+
+*** basic facebook integration in web UI, use oauth to track who is using it
 
 ** codegraph
 
 *** web frontend, using ocsigen
+with rpc calls for getting cell information
 
 *** new builder for dotfiles
+
+*** new emitters to generate tags and basic prolog db
+tested for ocaml
 
 ** codemap
 
 *** web frontend, using ocsigen
+
+*** macro and micro level (separetely for now)
+(fixed my long standing issue with canvas and flexible text font size)
 
 ** scheck
 
@@ -22,26 +61,39 @@ don't need OPAM to compile most of pfff)
 
 *** ranking and filtering of errors via -filter <n> or -rank
 
+*** better process to update builtins
+
 ** sgrep/spatch
 
-*** partial support for C/C++/OCaml/... via ast_fuzzy 
-which paved the way for sgrep/spatch support for more languages
-as long as there is an ast_fuzzy generator
+*** partial support for C/C++/OCaml/Js/Java/PHP via ast_fuzzy 
 
 *** better error message when try to do transformations not handled well
 (e.g. minus on a '...')
 
-** fuzzy parser for C/C++/...
+** fuzzy parser for C/C++/Js/Java/OCaml/PHP
 
-** internal
+** php
+
+*** many facebook extensions to the language: generics, typedefs, collections,
+implicit fields, xhp comment syntax, trailing comma, (new Foo) and id,
+trait renaming feature
+
+adapted each time:
+ - CST, AST (but not pretty print AST)
+ - visitors, dumpers, mappers
+ - tags, prolog db
+ - sgrep/spatch
+ - scheck/cmf 
+ - codegraph
 
 *** huge refactoring on the PHP grammar and AST, unified lvalue and expr,
 got from 7 s/r conflicts to 1, and can now parse more code by being
 more orthogonal.
 
-*** removed cruft, old/ directories, dead subprojects
+** internal
 
-*** better skip list file, more flexible
+*** removed cruft, old/ directories, dead subprojects
+make huge refactoring on ASTs easier
 
 * 0.23 (Q1 2013) (clang parser)
 
@@ -59,8 +111,21 @@ making codegraph usable on ugly projects with hundreds of subdirectories
 ** introduce lang_clang/
 a thin wrapper around the clang/llvm ast dumps of clang-check -emit-ast.
 
+*** ast sexp parser
+
+*** patch to clang AST dumper
+
+*** unincluder/deduper
+
+*** basic compile_database.json generator from make traces
+
 ** introduce lang_objc/
 basic lexer and grammar
+
+** java/bytecode: mapping bytecode to java
+Handle nested classes, generic classes, anon classes
+(understand better how things are bytecompiled, e.g. where 
+does foo$1$bar.class come from?)
 
 * -----------------------------------------------------------
 
@@ -83,6 +148,9 @@ of ocaml code, including pfff code
 
 ** spatch: improved unparser, more flexible, easier to add heuristics
 regarding spacing issues
+
+** skip list file, more flexible, feel less overwhelmed
+can fix bugs one by one
 
 * 0.21 (Q3 2012) (codegraph, java/c parser)
 
@@ -329,6 +397,7 @@ update: also useful for codegraph backend.
 * 0.13
 
 first public release!
+https://github.com/facebook/pfff
 
 * 0.12 (Q3 2010) (codemap, light db, tags php, scheck php, ocaml/js parsers)
 
@@ -581,7 +650,7 @@ update: superseded by codemap, a fancy gui using cairo and gtk
 
 * alpha (Nov 2009)
 
-** PHP parser first draft !
+** PHP parser first draft!
 reused Zend flex/bison code.
 
 ** visitor (using ocamltarzan)
