@@ -242,7 +242,7 @@ to speedup things::
 Emacs
 =======
 
-M-x sgrep
+Look at ``pfff/editor/emacs/sgrep.el``.
 
 Manual low-level matching
 ===============================
