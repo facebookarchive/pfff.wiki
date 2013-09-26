@@ -172,5 +172,6 @@ Related tools:
 In the press
 ------------------
 
+- [[http://www.syslog.cl.cam.ac.uk/2013/09/24/liveblogging-ocaml-workshop-2013/]]
 - [[http://lucato.it/pfff]]
 - [[https://sites.google.com/site/pythonhackathon/home/2011-02]]
