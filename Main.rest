@@ -47,6 +47,9 @@ Here are the pfff tools:
 News
 ------------------
 
+Presentation of codemap, codegraph at the OCaml workshop 2013.
+http://www.syslog.cl.cam.ac.uk/2013/09/24/liveblogging-ocaml-workshop-2013/
+
 Look in [[Changes]].
 
 Install

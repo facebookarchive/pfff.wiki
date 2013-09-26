@@ -67,6 +67,7 @@ Preliminary support
   highlighter, experimental semantic visual feedback in ``codemap``
   (important functions)
 * [[Pfff:Java]]: parsing, highlighter
+
 * [[Pfff:TeX]], [[Pfff:Noweb]]: parsing, hacky highlighter
 * [[Pfff:Html]], [[Pfff:Css]]: parsing, hacky highlighter
 * [[Pfff:Lisp]], [[Pfff:Scheme]]: lexing, hacky highlighter
