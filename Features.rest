@@ -84,7 +84,7 @@ Scheck
 - unused variable (often because of a typo)
 - use of undefined variable
 - dead statements (using control flow graph)
-- TODO dead assignments (using data flow liveness)
+- TODO dead assignements (using data flow liveness)
 - TODO undefined field/method (requires class analysis for full generality,
   but can at least be done easily when in class context with use of 'this')
 - TODO typing error (requires type inference, obviously)
