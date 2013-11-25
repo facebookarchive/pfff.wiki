@@ -1,4 +1,3 @@
-.. Xcontents::
 
 Welcome to the pfff Wiki!
 ===========================
