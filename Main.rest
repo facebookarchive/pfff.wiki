@@ -1,4 +1,3 @@
-.. contents::
 
 Welcome to the pfff Wiki!
 ===========================
