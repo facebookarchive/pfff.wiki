@@ -19,13 +19,12 @@ simply do for instance::
 See [[Sgrep]] for more information.
 
 To visualize a PHP project using ``codemap`` you first need
-to analyze it with ``pfff_db``::
+to analyze it with ``codegraph``::
 
-   $./pfff_db -lang php /path/to/php/project/
+   $./codegraph -lang php -derived_data -build /path/to/php/project/
 
-This should process all files and at the very end ask for confirmation
-to store the global analysis results in
-``/path/to/php/project/PFFF_DB.db``. Enter "y". This global analysis
+This should process all files and at the very store the global analysis 
+results in `/path/to/php/project/PFFF_DB.marshall``. This global analysis
 mostly compute the callgraph of the PHP project to determine which
 functions or methods or classes are the most used, and so are probably
 the most important. It also stores which functions are taking
@@ -36,12 +35,12 @@ Once the light database has been saved, simply do::
 
   $ ./codemap /path/to/php/project/
 
-The tool will by default [1]_ look for a ``PFFF_DB.db`` file in the directory
-of the processed project. It should ouput something like::
+The tool will by default [1]_ look for a ``PFFF_DB.marshall`` file in the
+directory of the processed project. It should ouput something like::
 
   ...
   317 rectangles to draw
-  Using pfff light db: /path/to/php/project/PFFF_DB.db
+  Using pfff light db: /path/to/php/project/PFFF_DB.marshall
   Using Cairo version: 1.8.10
   We got 1791 entities in 243 files
   ...
