@@ -20,6 +20,29 @@ Synopsis
 
 See codegraph --help
 
+How to read it?
+======================
+
+There is a positive value in a cell (row, column), if the entry (e.g.
+directory) corresponding to the row depends (calls something, inherits
+from something, uses a constant) on the entry corresponding to the
+column. 
+
+.. For instance flib is using lots of functions from the standard
+.. library, so there should be a positive value at the line where is
+.. flib in the first column (which should be the column of PHP_STDLIB).
+
+How to interact?
+=====================
+
+Single click on a cell will show a dialog explaining the actual dependency.
+
+Double click on the entry in the left will expand the entry (e.g. show
+the dependencies of its subdirectories).
+
+Right click on an entry in the left will focus the matrix on only the
+entities that is using the entry.
+
 .. Screnshots
 .. ============
 .. 
