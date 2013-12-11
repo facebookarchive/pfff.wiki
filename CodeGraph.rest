@@ -7,28 +7,35 @@ Dependency code visualizer
 Introduction
 =======================
 
-Motivations
-=======================
+codegraph is as an X11 program you can run through the command line
+that helps visualize at different granularities (directory, package,
+module, class, field, etc) code dependencies. It represents
+dependencies with a hierarchical interactive matrix:
+http://en.wikipedia.org/wiki/Design_structure_matrix
+
+A good introduction to DSM is: http://codebetter.com/patricksmacchia/2009/08/24/identify-code-structure-patterns-at-a-glance/
 
 Synopsis
 =======================
 
-Screnshots
-============
+See codegraph --help
 
-Features
-=======================
-
-Internals
-=======================
-
-FAQ
-=======================
-
-Related work
-=======================
-
-Future work 
-=============
+.. Screnshots
+.. ============
+.. 
+.. Features
+.. =======================
+.. 
+.. Internals
+.. =======================
+.. 
+.. FAQ
+.. =======================
+.. 
+.. Related work
+.. =======================
+.. 
+.. Future work 
+.. =============
 
 
