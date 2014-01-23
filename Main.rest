@@ -31,7 +31,8 @@ Here are the pfff tools:
 
 * ``codemap``, a semantic source code
   [[visualizer/navigator/searcher|CodeMap]]
-  which can also leverage the information computed by ``pfff_db``.
+  which can also leverage the information computed by ``pfff_db`` 
+  and ``codegraph``.
   See  [[Examples]] and [[Examples2]] for screenshots of the tool applied to 
   many different open source projects.
 * **NEW** ``codegraph``, a 
