@@ -329,8 +329,9 @@ Related work
 an advanced refactoring tool for C http://coccinelle.lip6.fr/ I co-designed 
 with Julia Lawall.
 
-http://tv.jetbrains.net/videocontent/intellij-idea-static-analysis-custom-rules-with-structural-search-replace
 
 Related tools:
 
+- ssr in IDEA http://tv.jetbrains.net/videocontent/intellij-idea-static-analysis-custom-rules-with-structural-search-replace
 - codemod [[http://github.com/facebook/codemod]]
+- gofmt/gofix [[http://golang.org/cmd/gofmt/#hdr-Examples]]
