@@ -71,7 +71,8 @@ The further options are::
 
   [--apply-patch] [--pretty-printer] [-lang <lang>]
 
-**For now only PHP is supported**
+There is support for a few programming languages.
+See [[Matrix]] to check for your favourite programming language.
 
 Features
 =======================
