@@ -11,8 +11,7 @@ Introduction
 that helps visualize, navigate, and search a large codebase. It can
 also be connected to an editor such as Emacs so that when you click
 somewhere in the codemap window it opens the appropriate file at the
-appropriate line in Emacs (a little bit like Speedbar, see
-http://cedet.sourceforge.net/speedbar.shtml).
+appropriate line in Emacs.
 
 As you zoom in the codebase, codemap displays more information, a little
 bit like Google Earth: you first see only the files and directories,
