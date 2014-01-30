@@ -65,9 +65,8 @@ For instance to find certain patterns of use of ``strstr``, do::
 
    $ sgrep -e 'strstr(...) == false' *.php
 
-**For now only PHP is supported**
-
-**Send an email to pad at fb.com if you want sgrep for your language**
+There is support for a few programming languages.
+See [[Matrix]] to check for your favourite programming language.
 
 Features
 =======================
