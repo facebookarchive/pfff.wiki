@@ -7,7 +7,7 @@ Dependency code visualizer
 Introduction
 =======================
 
-codegraph is an X11 program you can run through the command line
+``codegraph`` is an X11 program you can run through the command line
 that helps visualize at different granularities (directory, package,
 module, class, field, etc) code dependencies. It represents
 dependencies with a hierarchical interactive matrix:
