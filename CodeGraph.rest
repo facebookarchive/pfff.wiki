@@ -18,7 +18,7 @@ A good introduction to DSM is: http://codebetter.com/patricksmacchia/2009/08/24/
 Synopsis
 =======================
 
-See codegraph --help
+See ``codegraph --help``.
 
 How to read it?
 ======================
