@@ -1,6 +1,50 @@
 -*- org -*-
 
-* 0.27 (Q1 2014) (?edge bundle?better codemap?)
+* 0.27 (Q1 2014) ("hypertext" codemap, edge bundle?)
+
+** codegraph
+
+*** improve automatic layering by using hill climbing algorithm
+less backward dependencies
+
+** codemap
+
+*** show uses/defs relations also at use position
+so can hover on some code and see the corresponding definition
+(as well as the other users of this definition and the uses of
+this definition).
+
+*** show entity under cursor (def or use)
+
+*** go to definition when on a use 
+finally ... basic TAGS functionality
+
+*** match defs and uses even when the file has been modified
+(do not use the probably obsolete line information in graph_code, trust
+more the lexer/parser/highlighter)
+
+*** handle skip list
+so easy to manually configure which parts to not display when
+the heuristics in archi_code_lexer are not enough.
+
+*** improve completion box by considering not only files mentions in the
+light db (while still filtering object files and skip list files)
+
+*** cleanup the code, introduce world type, less use of refs
+
+** clang
+
+*** improve codegraph for clang, less dupes, less false edges due to dupes
+
+** php
+
+*** support for short lambda, require traits, and try finally (facebook
+extensions)
+
+** internal
+
+*** find_source.ml, also many things works now with multiple dirs and
+skip list
 
 * -----------------------------------------------------------
 
