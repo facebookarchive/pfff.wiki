@@ -7,7 +7,7 @@ Dependency code visualizer
 Introduction
 =======================
 
-``codegraph`` is an X11 program you can run through the command line
+``codegraph`` is code dependency visualizer and explorer. It's a X11 program
 that helps visualize at different granularities (directory, package,
 module, class, field, etc) code dependencies. It represents
 dependencies with a hierarchical interactive matrix:
@@ -15,13 +15,21 @@ http://en.wikipedia.org/wiki/Design_structure_matrix
 
 A good introduction to DSM is: http://codebetter.com/patricksmacchia/2009/08/24/identify-code-structure-patterns-at-a-glance/
 
-The goal is mainly to help understand the software architecture, that is
-the high-level organization of a codebase.
+The goal is mainly to help understand the software architecture of 
+a project, that is the high-level organization of its code.
+
+Motivations
+=======================
 
 Synopsis
 =======================
 
 See ``codegraph --help``.
+
+Screnshots
+============
+
+[[images/codegraph_pfff_focus_codemap.jpg|align=left]]
 
 How to read it?
 ======================
@@ -46,9 +54,6 @@ the dependencies of its subdirectories).
 Right click on an entry in the left will focus the matrix on only the
 entities that is using the entry.
 
-.. Screnshots
-.. ============
-.. 
 .. Features
 .. =======================
 .. 
