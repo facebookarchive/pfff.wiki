@@ -15,6 +15,9 @@ http://en.wikipedia.org/wiki/Design_structure_matrix
 
 A good introduction to DSM is: http://codebetter.com/patricksmacchia/2009/08/24/identify-code-structure-patterns-at-a-glance/
 
+The goal is mainly to help understand the software architecture, that is
+the high-level organization of a codebase.
+
 Synopsis
 =======================
 
