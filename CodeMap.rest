@@ -34,6 +34,8 @@ Motivations
 .. codemap abstracts away from that. Small files in many dirs, does not
 .. matter, you will see everything.
 
+Source code visualization.
+
 Synopsis
 =======================
 
