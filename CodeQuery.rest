@@ -90,7 +90,8 @@ Examples
 Listing all children of a class or interface
 ---------------------------------------------
 
-query::
+The query::
+
     ?- children(X, 'Preparable')
     AccountAdminData
     IdentitySwitcherLinkData
