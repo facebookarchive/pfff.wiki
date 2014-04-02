@@ -21,6 +21,8 @@ codemap can "understand" the source code it is displaying and highlight
 the important parts. This helps understand quickly code you have
 never seen before. Also like Google Earth codemap provides *layers*
 that helps seeing the codebase through different angles.
+
+See https://github.com/facebook/pfff/blob/master/main_codemap.ml
  
 Motivations
 =======================

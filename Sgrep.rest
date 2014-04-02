@@ -27,6 +27,8 @@ token or string level like ``grep``.
 
 See also [[Spatch]] to not only *match* but also *transform* code patterns.
 
+See https://github.com/facebook/pfff/blob/master/main_sgrep.ml
+
 Motivations
 =======================
 

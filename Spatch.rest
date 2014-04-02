@@ -44,6 +44,8 @@ Finally one can also use the "sed mode" of ``spatch`` as in::
 
   $ spatch -e 's/foo(X,Y)/foo(X)/' *.php
 
+See https://github.com/facebook/pfff/blob/master/main_spatch.ml
+
 Motivations
 =======================
 

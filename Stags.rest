@@ -7,7 +7,7 @@ stags
 Introduction
 =======================
 
-See also Mural: https://github.com/ahupp/mural
+See https://github.com/facebook/pfff/blob/master/main_stags.ml
 
 Motivations
 =======================
@@ -18,7 +18,8 @@ Synopsis
 Features
 =======================
 
-
 Related work 
 =============
+
+See also Mural: https://github.com/ahupp/mural
 

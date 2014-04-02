@@ -18,6 +18,8 @@ A good introduction to DSM is: http://codebetter.com/patricksmacchia/2009/08/24/
 The goal is mainly to help understand the software architecture of 
 a project, that is the high-level organization of its code.
 
+See https://github.com/facebook/pfff/blob/master/main_codegraph.ml
+
 Motivations
 =======================
 

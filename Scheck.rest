@@ -22,6 +22,7 @@ like typo in your code. For instance on this code::
 .. On this example running the program with the PHP interpreter would
 .. also generate some warnings. Nevertheless ``scheck`` would issue
 
+See https://github.com/facebook/pfff/blob/master/main_scheck.ml
 
 Motivations
 =======================
