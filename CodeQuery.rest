@@ -49,12 +49,47 @@ followed by a dot. For instance::
      ?- children(X, 'A').
 
 
+Prolog will then try to find a solution to this query by *unifying* X
+with something that would satisfy the query given all the facts built
+into the database (see facts.pl in the same directory). But you'll get
+only one solution. To get the next solution type a semicolon.
+
 
 See https://github.com/facebook/pfff/blob/master/main_codequery.ml
 
 Motivations
 =======================
 
-
 Synopsis
 =======================
+
+The synopsis is::
+
+   $ codequery [-lang <string>] <dir>
+
+Files
+=======================
+
+The ``facts.pl`` file generated in the directory will contain
+the set of facts about your codebase.
+
+``pfff/h_programl-lang/database_code.pl`` contains some helper predicates.
+See https://github.com/facebook/pfff/blob/master/h_program-lang/database_code.pl
+to know which predicates are available and what they mean.
+
+See also
+https://github.com/facebook/pfff/blob/master/lang_php/analyze/foundation/unit_prolog_php.ml for example of queries.
+
+Examples
+==========================
+
+Listing all children of a class or interface
+---------------------------------------------
+
+<code>
+?- children(X, 'Preparable')
+AccountAdminData
+IdentitySwitcherLinkData
+AccountEmailsDarkView
+...
+</code>
