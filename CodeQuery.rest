@@ -90,10 +90,10 @@ Examples
 Listing all children of a class or interface
 ---------------------------------------------
 
-<code>
-?- children(X, 'Preparable')
-AccountAdminData
-IdentitySwitcherLinkData
-AccountEmailsDarkView
-...
-</code>
+::
+    ?- children(X, 'Preparable')
+    AccountAdminData
+    IdentitySwitcherLinkData
+    AccountEmailsDarkView
+    ...
+
