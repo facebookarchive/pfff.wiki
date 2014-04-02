@@ -7,8 +7,6 @@ Code query
 Introduction
 =======================
 
-.. was in PrologWww
-
 ``codequery`` is an interactive tool a la SQL to query information
 about the structure of the code (the inheritance tree, the call graph,
 the data graph, etc). The data is the code. The query language is
@@ -49,11 +47,16 @@ followed by a dot. For instance::
      ?- children(X, 'A').
 
 
-Prolog will then try to find a solution to this query by *unifying* X
+Prolog will then try to find a solution to this query by *unifying* ``X``
 with something that would satisfy the query given all the facts built
-into the database (see facts.pl in the same directory). But you'll get
-only one solution. To get the next solution type a semicolon.
+into the database (see ``facts.pl`` in the same directory). But you'll get
+only one solution. To get the next solution type a semicolon::
 
+    X = 'B' ;
+    X = 'C' ;
+    false.
+    
+    ?- 
 
 See https://github.com/facebook/pfff/blob/master/main_codequery.ml
 
@@ -73,8 +76,9 @@ Files
 The ``facts.pl`` file generated in the directory will contain
 the set of facts about your codebase.
 
-``pfff/h_programl-lang/database_code.pl`` contains some helper predicates.
-See https://github.com/facebook/pfff/blob/master/h_program-lang/database_code.pl
+The ``pfff/h_programl-lang/database_code.pl`` file contains some
+helper predicates. See
+https://github.com/facebook/pfff/blob/master/h_program-lang/database_code.pl
 to know which predicates are available and what they mean.
 
 See also
