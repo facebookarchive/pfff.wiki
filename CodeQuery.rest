@@ -98,3 +98,52 @@ The query::
     AccountEmailsDarkView
     ...
 
+Listing all parents of a class or interface
+-------------------------------------------
+
+Finding all classes in a folder
+-----------------------------------
+
+Finding all classes which extend some parent class, and which contain a function which calls another function
+-------------------------------------------------------------------
+
+Detecting useless delegateToYield wrapper methods because no parent similar method are defined
+------------------------------------------------------------------------
+
+
+Finding the most used functions
+-----------------------------------
+
+Finding all classes implementing an interface
+------------------------------------------------
+
+Finding calls to new inside constructors
+------------------------------------------
+
+Listing all the calls to builtins and their count
+----------------------------------------------------
+
+Listing the calls to DT(X)->add() where X is a children of TaoDataType
+----------------------------------------------------------------------
+
+Listing all read-only private fields
+-----------------------------------------
+
+
+
+About Prolog
+====================
+
+
+Why use Prolog? OCaml, now Prolog ... Why use those french esoteric
+programming languages? Because I don't know how to use SQL or PHP and
+Prolog is arguably a very good language to query a database. See
+http://en.wikipedia.org/wiki/Datalog
+
+FAQ
+=======
+
+How do I exit from this fucking interpreter?
+------------------------------------------------
+
+Ctrl-D multiple times.
