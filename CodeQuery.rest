@@ -7,6 +7,8 @@ Code query
 Introduction
 =======================
 
+See https://github.com/facebook/pfff/blob/master/main_codequery.ml
+
 Motivations
 =======================
 
