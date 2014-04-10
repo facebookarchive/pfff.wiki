@@ -1,6 +1,19 @@
 -*- org -*-
 
-* 0.28 (Q2 2014) (??)
+* 0.28 (Q2 2014) (?? edge bundle?)
+
+** codemap
+
+*** highlight searched entity
+
+*** have a current entity selection that stays
+so can explore usages of a field for instance via emacs middle click
+
+** C
+
+*** better infer typedefs, for unnamed structures (kencc ext), 
+toplevel prototypes
+
 
 * 0.27 (Q1 2014) ("hypertext" codemap, generalized scheck)
 
@@ -76,7 +89,7 @@ skip list
 
 *** cleanup commons/, remove lib-xml, lib-sexp, lib-json
 
-*** add configure option for Javalib and cmt
+*** configure option for Javalib and cmt
 
 *** works again with ocaml 3.12
 
@@ -101,7 +114,7 @@ simplified configure output too
 
 *** build light db from graph_code, and make it fast enough
 
-*** new -test_transitive_deps action to extract parts of huge codebase
+*** a -test_transitive_deps action to extract parts of huge codebase
 
 ** php
 
@@ -109,7 +122,7 @@ simplified configure output too
 
 ** javascript
 
-*** support new class syntax, JSX (xhp)
+*** support new class syntax, JSX (xhp), and typescript type syntax
 
 ** doc
 

@@ -163,12 +163,12 @@ Related old-school Unix tools:
 
 - ctags
 - cscope
-- lxr
 
 Related tools:
 
 - Source Insight
 - http://www.ndepend.com/
+- lxr http://lxr.sourceforge.net/en/index.shtml
 
 In the press
 ------------------
