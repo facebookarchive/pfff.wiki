@@ -170,6 +170,10 @@ Related tools:
 - http://www.ndepend.com/
 - lxr http://lxr.sourceforge.net/en/index.shtml
 
+Related multi-languages parsing framework:
+
+- http://blog.jetbrains.com/blog/2014/05/27/nitra-goes-open-source/
+
 In the press
 ------------------
 
