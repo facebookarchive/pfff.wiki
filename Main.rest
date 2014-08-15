@@ -170,6 +170,7 @@ Related tools:
 - lxr http://lxr.sourceforge.net/en/index.shtml
 - http://www.ndepend.com/
 - http://blog.jetbrains.com/blog/2014/05/27/nitra-goes-open-source/
+- a recent polyglot analysis library https://srclib.org/ (aka sourcegraph.com)
 
 In the press
 ------------------

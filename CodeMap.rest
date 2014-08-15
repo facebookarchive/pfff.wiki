@@ -30,6 +30,7 @@ Motivations
 .. big screen, people put vertical, big codebase, small editor
 .. leverage static
 
+
 .. http://en.wikipedia.org/treemap
 
 .. split in dirs should not matter. Should see the whole code anyway.
@@ -37,6 +38,15 @@ Motivations
 .. matter, you will see everything.
 
 Source code visualization.
+
+.. 4k really large monitors! New world.
+.. Having more real-estate pixels means you need tools that leverage
+.. those pixels. IMHO most editors and IDEs were not designed with really
+.. large screen in mind. Enter codemap (and codegraph).
+
+
+.. maximize the real-state by tiling many files and then tiling a file in
+.. multiple columns automatically. That way you can see all the code.
 
 Synopsis
 =======================
