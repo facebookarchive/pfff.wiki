@@ -7,7 +7,7 @@ Semantic aware source code visualizer
 Introduction
 =======================
 
-``codemap`` is a *semantic* source code visualizer. It's a X11 program
+``codemap`` is a *semantic* aware source code visualizer. It's a X11 program
 that helps visualize, navigate, and search a large codebase. It can
 also be connected to an editor such as Emacs so that when you click
 somewhere in the codemap window it opens the appropriate file at the
