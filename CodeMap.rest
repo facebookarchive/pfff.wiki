@@ -122,10 +122,16 @@ See [[Visualizer manual|Visual.pdf]].
 FAQ
 =======================
 
-How to reduce the size of specific files in the treemap ?
+How to reduce the size of specific files in the treemap?
+
 You can try to put big files in a 'big/' subdirectory. The "big"
 directory name is hardcoded in pfff code to be part of the
 "Data" category which is then artificially reduced on the treemap.
+
+You can also create a skip_list.txt file at the toplevel.
+See https://github.com/facebook/pfff/blob/master/h_program-lang/skip_code.ml
+and as an example see pfff own skip file:
+https://github.com/facebook/pfff/blob/master/skip_list.txt
 
 Related work
 =======================
