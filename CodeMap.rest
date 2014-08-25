@@ -1,7 +1,7 @@
 .. contents::
 
 =========================
-Semantic based source code visualizer
+Semantic aware source code visualizer
 =========================
 
 Introduction
