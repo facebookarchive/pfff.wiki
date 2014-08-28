@@ -23,6 +23,8 @@ See https://github.com/facebook/pfff/blob/master/main_codegraph.ml
 ``codegraph`` is also a source code indexer that can be used
 to generate different code database (a TAGS file for Emacs and vi, a light
 database for ``codemap``, a Prolog database for ``codequery``).
+The code database can also be used by ``scheck`` to find bugs, e.g.
+dead code.
 
 Motivations
 =======================
