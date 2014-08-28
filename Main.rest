@@ -37,7 +37,8 @@ Here are the pfff tools:
   See  [[Examples]] and [[Examples2]] for screenshots of the tool applied to 
   many different open source projects.
 * **NEW** ``codegraph``, a 
-  [[package/module/class dependency visualizer|CodeGraph]]
+  [[package/module/class dependency visualizer|CodeGraph]] as well as a source
+  code indexer (a.k.a grapher)
 * **NEW** ``codequery``, an [[interactive tool a la SQL|CodeQuery]] to query
   information about the structure of a codebase using Prolog as the query 
   engine
