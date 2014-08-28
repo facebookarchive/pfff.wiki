@@ -7,7 +7,7 @@ Dependency code visualizer
 Introduction
 =======================
 
-``codegraph`` is a source code indexer and source code dependency visualizer/explorer. It's a X11 program
+``codegraph`` is a source code dependency visualizer/explorer. It's a X11 program
 that helps visualize at different granularities (directory, package,
 module, class, field, etc) code dependencies. It represents
 dependencies with a hierarchical interactive matrix:
@@ -19,6 +19,10 @@ The goal is mainly to help understand the software architecture of
 a project, that is the high-level organization of its code.
 
 See https://github.com/facebook/pfff/blob/master/main_codegraph.ml
+
+``codegraph`` is also a source code indexer that can be used
+to generate different code database (a TAGS file for Emacs and vi, a light
+database for ``codemap``, a Prolog database for ``codequery``).
 
 Motivations
 =======================
