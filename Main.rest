@@ -6,8 +6,10 @@ Introduction
 
 .. dup: pfff/readme.txt
 pfff is a set of tools and APIs to perform some static analysis (e.g. to find
-bugs), dynamic analysis, source code indexing, code search, code visualizations, code navigations, 
-or style-preserving source-to-source transformations such as refactorings on source code.
+bugs), dynamic analysis, source code indexing, code search, 
+code visualizations, code navigations, 
+or style-preserving source-to-source transformations such as refactorings 
+on source code.
 There is good support for
 C, Java,    PHP, Javascript, HTML, CSS,
 and preliminary support for 
