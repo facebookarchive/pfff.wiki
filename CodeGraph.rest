@@ -34,7 +34,7 @@ Synopsis
 
 See ``codegraph --help``.
 
-Screnshots
+Screenshots
 ============
 
 [[images/codegraph_pfff_focus_codemap.jpg|align=left]]
