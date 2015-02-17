@@ -11,7 +11,7 @@ code visualizations, code navigations,
 or style-preserving source-to-source transformations such as refactorings 
 on source code.
 There is good support for
-C, Java,    PHP, Javascript, HTML, CSS,
+C, Java,    PHP, JavaScript, HTML, CSS,
 and preliminary support for 
 C++, Rust, C#, Erlang, Lisp, Scheme, Haskell,  Python, OPA, Sql, and even TeX.
 There is also very good support for OCaml and noweb (literate programming)
