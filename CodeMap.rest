@@ -55,7 +55,7 @@ The synopsis is::
 
    $ codemap [-screen_size <int>] [-with_layers <dir>] [-with_info <db>] <dir>
 
-Screnshots
+Screenshots
 ============
 
 .. see all code! less frightening. See important func. See kinds.
