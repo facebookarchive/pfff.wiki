@@ -104,7 +104,7 @@ Other features
 See [[Features#Visualization]].
 
 
-More Screnshots
+More Screenshots
 ================
 
 [[images/pfff_linux_c2.jpg|align=left]]
