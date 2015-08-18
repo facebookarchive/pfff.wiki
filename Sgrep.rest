@@ -20,7 +20,7 @@ or::
 
 to process all PHP files recursively under ``<directory>``.
 
-This will work even if the expression is splitted on multiple lines in
+This will work even if the expression is split across multiple lines in
 the PHP files or has extra spaces between ``==`` and ``false``,
 because ``sgrep`` works at the abstract syntax tree level, not at the
 token or string level like ``grep``.
@@ -37,7 +37,7 @@ fine when the pattern is simple, such as the name of a function, but
 very tedious to use when one wants to find certain kinds of calls. For
 instance to find all calls to ``foo`` where the second argument is ``1`` 
 one could write the ``foo(.*, 1, .*)`` regexp but this would not handle function
-calls splitted on multiple lines, or using different amount of space,
+calls split across multiple lines, or using different amount of space,
 or function having nested function calls as arguments. Working at
 a string-level is not the adequate level. With ``sgrep`` one can simply do::
 

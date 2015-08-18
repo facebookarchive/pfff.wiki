@@ -11,7 +11,7 @@ code visualizations, code navigations,
 or style-preserving source-to-source transformations such as refactorings 
 on source code.
 There is good support for
-C, Java,    PHP, Javascript, HTML, CSS,
+C, Java,    PHP, JavaScript, HTML, CSS,
 and preliminary support for 
 C++, Rust, C#, Erlang, Lisp, Scheme, Haskell,  Python, OPA, Sql, and even TeX.
 There is also very good support for OCaml and noweb (literate programming)
@@ -62,7 +62,7 @@ Install
 Click on the "Download Source" button in the top right of this window.
 If you have git installed on your machine you can also do::
 
-    $ git clone https://github.com/facebook/pfff.git
+    $ git clone https://github.com/facebook/pfff.git --depth=1
 
 Then follow the instructions in ``install.txt`` which 
 essentially tell you to do::

@@ -55,7 +55,9 @@ The synopsis is::
 
    $ codemap [-screen_size <int>] [-with_layers <dir>] [-with_info <db>] <dir>
 
-Screnshots
+Make sure you have generated the ``graph_code.marshall`` is generated before hand. You can build that using the ``codegraph`` command. Please visit the [[CodeGraph | CodeGraph]] wiki for more.
+
+Screenshots
 ============
 
 .. see all code! less frightening. See important func. See kinds.
@@ -104,7 +106,7 @@ Other features
 See [[Features#Visualization]].
 
 
-More Screnshots
+More Screenshots
 ================
 
 [[images/pfff_linux_c2.jpg|align=left]]
