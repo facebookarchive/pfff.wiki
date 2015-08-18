@@ -1,13 +1,41 @@
 -*- org -*-
 
-* 0.29 (Q3 2014) (datalog for "flowing")
+* 0.31 (Q1 2015) ((principia parenthesis))
+extra: a lot
 
-** miniC and datalog
+** lpizer
 
-*** simple miniC AST and parser (abuse lang_cpp/ and lang_c/)
+*** support for ocaml
+
+* 0.30 (Q4 2014) ((principia parenthesis), lpizer)
+extra: a lot
+
+** introduce lpizer
+
+*** fine grained lpizer with support for C (to automatically
+generate chunks of a literate programs)
+
+* 0.29 (Q3 2014) (datalog for "flowing", codeslicer)
+
+** datalog
 
 *** first datalog-based interprocedural context insensitive dataflow analysis!!!
- 
+using toy datalog (written in Lua)
+
+*** switch to bddbddb for backend, scales to xv6 and even plan9 kernel!
+7000 and 100000 LOC respectively
+
+** introduce codeslicer
+it tries to detect automatically less relevant
+code, that is the yet-another-extension-plugins that are not important
+to understand the software architecture (e.g. for Linux it would
+be the thousands of device drivers, the many fs, internen protocols, etc).
+
+** mini c
+
+*** simple miniC AST and parser (abuse lang_cpp/ and lang_c/)
+so can experiment with datalog fact generation and datalog logic
+
 ** c
 
 *** far better typedef inference, better heuristics (xx *yy), more cases handled
@@ -31,7 +59,7 @@ can explore dependencies in emacs source :)
 
 ** php
 
-*** codequery add return/2 predicate, complementer parameter/4
+*** codequery add return/2 predicate, complement parameter/4
 
 ** introduce lang_rust/
 
@@ -39,9 +67,15 @@ can explore dependencies in emacs source :)
 
 ** codegraph
 
-*** backend for C
+*** far better backend for C
 
-*** backend for lisp
+*** toy backend for lisp
+
+** codequery
+
+*** read/write fields for C, type info for C, hooks in graph_code
+for graph_code_clang and also graph_code_c
+
 
 * 0.28 (Q2 2014) ((kernel.tex.nw parenthesis))
 extra: kernel.tex.nw
