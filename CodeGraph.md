@@ -10,7 +10,7 @@ dependencies with a [hierarchical interactive matrix](http://en.wikipedia.org/wi
 The goal is mainly **to help understand the software architecture of 
 a project**, that is **the high-level organization of its code**.
 
-`codegraph` is also _a source code indexer_ that can be used to generate different code databases (TAGS for `Emacs`/`vi`, light database for `codemap`, Prolog database for `codequery`). The code database is used by [Scheck](../Scheck) to find bugs, dead code, and other specific patterns.
+`codegraph` is also _a source code indexer_ that can be used to generate different code databases (TAGS for `Emacs`/`vi`, light database for [codemap](../CodeMap), Prolog database for [codequery](../CodeQuery)). The code database is used by [Scheck](../Scheck) to find bugs, dead code, and other specific patterns.
 
 ## How to use
 
