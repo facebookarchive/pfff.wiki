@@ -89,16 +89,21 @@ Examples
 
 Listing all children of a class or interface
 ---------------------------------------------
+
 ```prolog
 children(X, 'InterestingClass'), writeln(X), fail
 ```
+
 Listing all parents of a class or interface
 -------------------------------------------
+
 ```prolog
 children('InterestingClass', X), writeln(X), fail
 ```
+
 Finding all classes in a folder
 -----------------------------------
+
 ```prolog
 kind(X, class), at(X, A, _), sub_string(A, 0, _, _, 'some/interesting/code'), writeln(X), fail
 ```
@@ -107,6 +112,7 @@ Finding all classes which extend some parent class, and which contain a function
 -------------------------------------------------------------------
 
 In this example, we look for all subclasses of `WebController`, who have a `genResponse()` method which invokes a `getResponse()` method in it.
+
 ```prolog
 children(X, 'WebController'), docall((X, 'genResponse'), getResponse, method), writeln(X), fail
 ```
@@ -121,6 +127,7 @@ docall((Class, Method), 'delegateToYield', method), not((children(Class, Parent)
 
 Finding the most used functions
 -----------------------------------
+
 ```prolog
 aggregate(count, A^docall(A, B, function), Count), writeln((Count, B)), fail
 ```
@@ -129,6 +136,7 @@ then take the result of that and pipe to `| sort -rn | head -50`
 
 Finding all classes implementing an interface
 ------------------------------------------------
+
 ```prolog
 children(X, 'IInterestingInterface'), kind(X, class), writeln(X), fail
 ```
@@ -136,12 +144,14 @@ May want to pipe that to `| sort | uniq`
 
 Finding calls to new inside constructors
 ------------------------------------------
+
 ```prolog
 kind((A, '__construct'), _), docall((A, '__construct'), B, class), at((A, '__construct'), File, Line), writeln((File, A, B)), fail
 ```
 
 Listing all the calls to builtins and their count
 ----------------------------------------------------
+
 ```prolog
 docall(X, B, function), at(B, File, Col), file(File, Dir), member('PHP_STDLIB', Dir), writeln(B), fail
 ```
@@ -151,17 +161,21 @@ May want to pipe that to `| sort | uniq -c`
 
 Listing all read-only private fields
 ------------------------------------
+
 ```prolog
 kind((C,F), field), is_private((C,F)), use((C,'__construct'), F, field, write), \+ (use((C, M), F, field, write), M \= '__construct'), type((C,F),T), writeln((C,F,T)), fail
 ```
 
 Listing all private static methods in traits
 --------------------------------------------
+
 ```prolog
 kind(Trait, trait), kind((Trait, Method), method), is_private((Trait, Method)), static((Trait, Method)), writeln((Trait, Method)), fail
 ```
-Find how many children all classes have, write them to a file
--------------------------------------------------------------
+
+Find how many children all classes have, write results to a file
+----------------------------------------------------------------
+
 ```prolog
 kind(X, class), aggregate_all(count, children(_, X), Count), open('results.txt', append, Stream), write(Stream, (X, Count)), nl(Stream), close(Stream), fail.
 ```
