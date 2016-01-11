@@ -53,7 +53,7 @@ Synopsis
 
 The synopsis is::
 
-   $ codemap [-screen_size <int>] [-with_layers <dir>] [-with_info <db>] <dir>
+   $ codemap [-screen_size <int>] [-with_layers <dir>] [-with_db <db>] <dir>
 
 Make sure you have generated the ``graph_code.marshall`` is generated before hand. You can build that using the ``codegraph`` command. Please visit the [[CodeGraph | CodeGraph]] wiki for more.
 
